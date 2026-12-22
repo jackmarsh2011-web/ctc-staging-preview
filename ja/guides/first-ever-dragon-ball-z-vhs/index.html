@@ -112,12 +112,12 @@
         <p id="guide-brief-form-ja-status" class="brief-status" role="status" aria-live="polite"></p>
       <script>(function(){var f=document.getElementById("guide-brief-form-ja");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guide-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
       </section>
-      <aside class="discuss-box" aria-label="Community discussion">
+      <aside class="discuss-box" aria-label="コレクター同士の情報交換">
         <div>
-          <h2>Have a variant or collector note to add?</h2>
-          <p>Join the conversation on X with @cardtimecapsule.</p>
+          <h2>版違いやコレクターの情報がありますか？</h2>
+          <p>Xで@cardtimecapsuleとの会話に参加してください。</p>
         </div>
-        <a class="btn btn-primary" href="https://x.com/cardtimecapsule" rel="noopener noreferrer">Discuss this on X (@cardtimecapsule)</a>
+        <a class="btn btn-primary" href="https://x.com/cardtimecapsule" rel="noopener noreferrer">Xで話す (@cardtimecapsule)</a>
       </aside>
     </article>
   </main>

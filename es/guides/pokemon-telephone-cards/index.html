@@ -116,12 +116,12 @@
         <p id="guide-brief-form-es-status" class="brief-status" role="status" aria-live="polite"></p>
       <script>(function(){var f=document.getElementById("guide-brief-form-es");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guide-brief-form-es-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"Ya estabas suscrito al boletín de Time Capsule.":"Ya estás en la lista. Pronto recibirás el próximo envío de Time Capsule.";f.reset();}else{s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";}}).catch(function(){if(s)s.textContent="Introduce una dirección de correo válida e inténtalo de nuevo.";});});})();</script>
       </section>
-      <aside class="discuss-box" aria-label="Community discussion">
+      <aside class="discuss-box" aria-label="Conversación de la comunidad">
         <div>
-          <h2>Have a variant or collector note to add?</h2>
-          <p>Join the conversation on X with @cardtimecapsule.</p>
+          <h2>¿Tienes una variante o un apunte de coleccionista?</h2>
+          <p>Súmate a la conversación en X con @cardtimecapsule.</p>
         </div>
-        <a class="btn btn-primary" href="https://x.com/cardtimecapsule" rel="noopener noreferrer">Discuss this on X (@cardtimecapsule)</a>
+        <a class="btn btn-primary" href="https://x.com/cardtimecapsule" rel="noopener noreferrer">Comentar en X (@cardtimecapsule)</a>
       </aside>
     </article>
   </main>
