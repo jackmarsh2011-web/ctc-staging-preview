@@ -2362,8 +2362,12 @@ main { padding: 40px 0 72px; }
 .cutout img, .section-accent img, .prose .section-accent img, .thumb-table img, .prose .thumb-table img { background: transparent; border: none; border-radius: 0; box-shadow: none; padding: 0; margin: 0; width: auto; max-width: 100%; filter: drop-shadow(0 6px 14px rgba(0,0,0,0.85)); }
 .section-head { display: block; margin: 1.8em 0 0.7em; }
 .section-head h2, .prose .section-head h2 { margin: 0; min-width: 0; }
-.section-accent { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 14px; margin: 10px 0 0; }
-.section-accent img, .prose .section-accent img { display: block; height: 68px; }
+.section-accent { display: flex; flex-direction: column; gap: 14px; margin: 12px 0 14px; }
+.accent-row, .prose .accent-row { display: flex; align-items: center; gap: 14px; margin: 0; }
+.section-accent img, .prose .section-accent img { display: block; flex-shrink: 0; width: auto; height: auto; max-height: 130px; max-width: 220px; object-fit: contain; }
+.accent-text { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; text-align: left; }
+.accent-caption { font-size: 0.85rem; line-height: 1.4; color: var(--ink-muted); overflow-wrap: anywhere; }
+.accent-text .cutout-credit { margin: 0; }
 .cutout-credit { font-size: 0.66rem; line-height: 1.5; color: var(--ink-muted); margin: 4px 0 14px; }
 .cutout-credit a { color: inherit; text-decoration: underline; }
 .thumb-table th:last-child, .thumb-table td:last-child { text-align: right; width: 1%; }
@@ -2373,7 +2377,8 @@ main { padding: 40px 0 72px; }
 @media (max-width: 640px) {
   .thumb-table table { width: 100%; min-width: 0; table-layout: auto; font-size: 0.76rem; }
   .thumb-table th, .thumb-table td { padding: 7px 6px; white-space: normal; }
-  .section-accent img, .prose .section-accent img { height: 64px; }
+  .section-accent img, .prose .section-accent img { max-height: 120px; max-width: 170px; }
+  .accent-caption { font-size: 0.8rem; }
   .thumb-stack table, .thumb-stack tbody { display: block; }
   .thumb-stack thead { display: none; }
   .thumb-stack tr { display: grid; grid-template-columns: minmax(0, 1fr) 80px; column-gap: 8px; padding: 8px 4px; border-bottom: 1px solid var(--border); }
