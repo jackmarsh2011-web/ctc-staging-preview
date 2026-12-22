@@ -1081,6 +1081,9 @@ main { padding: 40px 0 72px; }
   gap: 10px;
 }
 .watch-card:hover { border-color: var(--gold); }
+.watch-card[hidden], .watch-empty[hidden] { display: none; }
+.watch-empty { text-align: center; color: var(--ink-muted); }
+.watch-ends-pill { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .watch-top {
   display: flex;
   flex-wrap: wrap;
@@ -1795,6 +1798,11 @@ main { padding: 40px 0 72px; }
   color: var(--ink-muted);
   letter-spacing: 0.02em;
   text-align: center;
+}
+.hof-lot-link {
+  display: inline-block;
+  padding: 6px 4px;
+  text-decoration: underline;
 }
 .hof-info {
   display: flex;
