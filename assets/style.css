@@ -2416,6 +2416,14 @@ main { padding: 40px 0 72px; }
 .accent-text .cutout-credit { margin: 0; }
 .cutout-credit { font-size: 0.66rem; line-height: 1.5; color: var(--ink-muted); margin: 4px 0 14px; }
 .cutout-credit a { color: inherit; text-decoration: underline; }
+/* Collapsed photo credits toggle at the bottom of a hub */
+.photo-credits { max-width: var(--prose-w); margin: 28px 0 0; font-size: 0.68rem; line-height: 1.5; color: var(--ink-muted); opacity: 0.75; }
+.photo-credits summary { cursor: pointer; display: inline-block; list-style: none; color: var(--ink-muted); font-size: 0.68rem; padding: 2px 0; }
+.photo-credits summary::-webkit-details-marker { display: none; }
+.photo-credits summary::before { content: "+ "; }
+.photo-credits[open] summary::before { content: "2 "; }
+.photo-credits p { margin: 4px 0 0; font-size: 0.66rem; color: var(--ink-muted); }
+.photo-credits a { color: inherit; text-decoration: underline; }
 .thumb-table th:last-child, .thumb-table td:last-child { text-align: right; width: 1%; }
 .thumb-table td { vertical-align: middle; }
 .thumb-table img, .prose .thumb-table img { display: block; height: 42px; max-width: none; margin-left: auto; }
