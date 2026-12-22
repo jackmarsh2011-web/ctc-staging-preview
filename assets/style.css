@@ -2382,6 +2382,13 @@ main { padding: 40px 0 72px; }
 /* Faint rim light so the black cassette reads on black */
 .section-accent img[src$="vhs-videocassette.png"], .prose .section-accent img[src$="vhs-videocassette.png"], .cutout-strip .cutout img[src$="vhs-videocassette.png"] { filter: drop-shadow(0 0 1.5px rgba(255,255,255,0.28)) drop-shadow(0 6px 14px rgba(0,0,0,0.85)); }
 .section-accent img[src$="sticker-dbz-1993-vhs.png"], .prose .section-accent img[src$="sticker-dbz-1993-vhs.png"] { filter: drop-shadow(0 0 1.5px rgba(255,255,255,0.28)) drop-shadow(0 6px 14px rgba(0,0,0,0.85)); }
+.fake-index-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255,255,255,0.12); }
+.fake-index-list li { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
+.fake-index-list h3 { margin: 0 0 4px; }
+.fake-index-list p { margin: 0 0 6px; color: var(--ink-muted); }
+.guide-diagram { max-width: 420px; margin: 14px auto; }
+.guide-diagram svg { display: block; width: 100%; height: auto; }
+.guide-diagram figcaption { font-size: 0.75rem; color: var(--ink-muted); margin-top: 6px; }
 .sticker-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 12px; margin: 0 0 24px; }
 .sticker-strip .cutout { margin: 0; text-align: center; }
 .sticker-strip .cutout img { display: block; height: 72px; max-width: 100%; object-fit: contain; margin: 0 auto; }
