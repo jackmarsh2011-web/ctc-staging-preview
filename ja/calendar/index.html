@@ -24,7 +24,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/ctc-staging-preview/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/ctc-staging-preview/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/ctc-staging-preview/apple-touch-icon.png">
-  <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=d0c635ae">
+  <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=e9eba752">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "フランチャイズ周年記念カレンダー", "description": "人気カード・漫画・アニメ・レトロゲームの正確な初回発売・連載開始日と、次の周年記念日までのカウントダウンを一覧で確認できます。", "url": "https://cardtimecapsule.com/ja/calendar/", "inLanguage": "ja", "dateModified": "2026-12-21"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://cardtimecapsule.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "カレンダー", "item": "https://cardtimecapsule.com/ja/calendar/"}]}</script>
 </head>
@@ -983,7 +983,18 @@
         <p id="calendar-brief-form-ja-status" class="brief-status" role="status" aria-live="polite"></p>
       <script>(function(){var f=document.getElementById("calendar-brief-form-ja");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("calendar-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
       </section>
-  </main>
+        <aside class="community-card" aria-labelledby="community-card-title">
+        <p class="community-eyebrow">コミュニティのおすすめと話題</p>
+        <h2 id="community-card-title">次に記録して、語り合いたいテーマは？</h2>
+        <p class="community-copy">忘れられた第一弾、見落としている版違い、次に取り上げてほしい作品はありますか？ボタンからコレクターの会話に参加するか、おすすめを送ってください。</p>
+        <div class="community-pills">
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E6%AC%A1%E3%81%AF%E3%81%93%E3%81%AE%E4%BD%9C%E5%93%81%E3%82%92%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%EF%BC%9A" target="_blank" rel="noopener noreferrer">作品を提案する</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E3%80%8C%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E3%80%8D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%8D%E3%81%97%E3%81%84%E7%89%88%E9%81%95%E3%81%84%E3%82%92%E5%85%B1%E6%9C%89%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A" target="_blank" rel="noopener noreferrer">珍しい版違いを共有</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E3%80%8C%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AA%9E%E3%82%8A%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A" target="_blank" rel="noopener noreferrer">コレクター談義を始める</a>
+        </div>
+        <p class="community-email">メールでも情報を受け付けています： <a href="mailto:hello@cardtimecapsule.com?subject=%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC%E6%83%85%E5%A0%B1%EF%BC%9A%E3%83%95%E3%83%A9%E3%83%B3%E3%83%81%E3%83%A3%E3%82%A4%E3%82%BA%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%82%AB%E3%83%AC%E3%83%B3%E3%83%80%E3%83%BC">hello@cardtimecapsule.com</a></p>
+      </aside>
+      </main>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">

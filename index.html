@@ -24,7 +24,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/ctc-staging-preview/assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="/ctc-staging-preview/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/ctc-staging-preview/apple-touch-icon.png">
-  <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=d0c635ae">
+  <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=e9eba752">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "inLanguage": "en", "description": "Global vintage collector archive: cards, Japanese telecards, retro games and consoles, VHS, vinyl, magazines and posters across franchises from Pokémon and Dragon Ball to Star Wars, Marvel and Disney."}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Time Capsule", "url": "https://cardtimecapsule.com/", "email": "hello@cardtimecapsule.com", "sameAs": ["https://x.com/cardtimecapsule", "https://www.youtube.com/@cardtimecapsuletv"]}</script>
 </head>
@@ -162,7 +162,18 @@
         <p id="home-brief-form-en-status" class="brief-status" role="status" aria-live="polite"></p>
       <script>(function(){var f=document.getElementById("home-brief-form-en");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("home-brief-form-en-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"You're already subscribed to the Time Capsule Brief.":"You're on the list! Watch your inbox for the next Time Capsule dispatch.";f.reset();}else{s.textContent="Please enter a valid email address and try again.";}}).catch(function(){if(s)s.textContent="Please enter a valid email address and try again.";});});})();</script>
       </section>
-  </main>
+        <aside class="community-card" aria-labelledby="community-card-title">
+        <p class="community-eyebrow">COMMUNITY PICKS &amp; DISCUSSION</p>
+        <h2 id="community-card-title">What should we archive or debate next?</h2>
+        <p class="community-copy">Got a forgotten first, a rare variant we missed, or a franchise you want covered next? Tap a prompt to jump in with collectors or send a recommendation.</p>
+        <div class="community-pills">
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20please%20cover%20this%20franchise%20next%3A%20" target="_blank" rel="noopener noreferrer">Suggest a franchise</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20here%20is%20a%20rare%20variant%20for%20%22Time%20Capsule%22%3A%20" target="_blank" rel="noopener noreferrer">Share a rare variant</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20let%27s%20debate%20this%20one%20from%20%22Time%20Capsule%22%3A%20" target="_blank" rel="noopener noreferrer">Start a collector debate</a>
+        </div>
+        <p class="community-email">Prefer email? Send a tip to <a href="mailto:hello@cardtimecapsule.com?subject=Collector%20tip%3A%20Time%20Capsule">hello@cardtimecapsule.com</a></p>
+      </aside>
+      </main>
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">

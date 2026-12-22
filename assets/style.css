@@ -1046,6 +1046,44 @@ main { padding: 40px 0 72px; }
 }
 .faq-item p { margin: 0; color: var(--ink-muted); font-size: 0.95rem; }
 
+.community-card {
+  position: relative;
+  overflow: hidden;
+  margin-top: 30px;
+  padding: 21px 20px 16px;
+  background: #101218;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.community-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold), var(--cyan));
+}
+.community-card:has(+ .discuss-box) { max-width: var(--prose-w); }
+.community-card + .discuss-box { margin-top: 14px; }
+.community-card .community-eyebrow { margin: 0 0 6px; color: var(--gold); font-size: 0.72rem; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; }
+.community-card h2 { margin: 0 0 6px; padding: 0; border: 0; font-size: 1.12rem; line-height: 1.3; color: var(--ink); }
+.community-card .community-copy { margin: 0 0 12px; color: var(--ink-muted); font-size: 0.9rem; line-height: 1.5; }
+.community-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.community-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.community-pill:hover { border-color: var(--cyan); color: #ffffff; }
+.community-card .community-email { margin: 12px 0 0; color: var(--ink-muted); font-size: 0.82rem; overflow-wrap: anywhere; }
+
 .discuss-box {
   max-width: var(--prose-w);
   margin-top: 40px;
