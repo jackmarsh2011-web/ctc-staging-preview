@@ -9,6 +9,7 @@
 
 ## Collector Guides
 
+- [Collector Picks: Vintage Cards, Telecards, VHS, Vinyl and Consoles](https://cardtimecapsule.com/guides/collector-picks/): Collector Picks from Time Capsule: cards, telephone cards, VHS, magazines, soundtrack vinyl, books, figures and consoles featured on our franchise hubs and guides.
 - [Vintage Star Wars Cards and Collectibles: 1977 Topps, Kenner, VHS and Posters Guide](https://cardtimecapsule.com/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/): Collector guide to vintage Star Wars: the 1977 Topps trading cards in five border colours, the C-3PO #207 error, UK Topps editions, the 1980 and 1983 sets, Decipher's 1995 card game, the Kenner Early Bird package, the first 1982 VHS releases and the Style A poster, with condition and authenticity checks.
 - [Vintage Retro Game and VHS Collector Quick Reference: Sealed and First-Print Checks](https://cardtimecapsule.com/guides/vintage-retro-game-vhs-collector-guide/): A quick reference for sealed retro games and VHS tapes: factory seal types, reseal tells, first-print markers, Japanese retail vs rental marks, key eras, and public auction benchmarks from 2022 to 2026.
 - [Vintage Marvel Trading Cards Collector Guide: 1966 Donruss, 1990 Impel and Marvel Masterpieces](https://cardtimecapsule.com/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/): Collector guide to vintage Marvel trading cards: the 1966 Donruss Marvel Super Heroes set, 1990 to 1994 Marvel Universe, 1992 to 1996 Marvel Masterpieces, 1994 and 1995 Marvel Flair, the 1992 Impel X-Men set and the 1994 Japanese X-Men vending cards, with condition, authenticity and grading checks.
@@ -22,6 +23,7 @@
 
 ## Localized Collector Guides (JA / ES / FR)
 
+- [JA] [コレクターズピック：ヴィンテージカード、テレカ、VHS、レコード、ゲーム機](https://cardtimecapsule.com/ja/guides/collector-picks/)
 - [JA] [ヴィンテージ・スター・ウォーズのカードとコレクタブル: 1977年Topps、ケナー、VHS、ポスターガイド](https://cardtimecapsule.com/ja/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [JA] [ヴィンテージ・レトロゲーム & VHS未開封・初版チェックガイド](https://cardtimecapsule.com/ja/guides/vintage-retro-game-vhs-collector-guide/)
 - [JA] [ヴィンテージ・マーベル・トレーディングカード コレクターガイド: 1966年ドンラス、1990年インペル、マーベル・マスターピース](https://cardtimecapsule.com/ja/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -32,6 +34,7 @@
 - [JA] [First Ever Dragon Ball Z VHS: Japanese and Western Release Guide](https://cardtimecapsule.com/ja/guides/first-ever-dragon-ball-z-vhs/)
 - [JA] [ドラゴンボール最初期カード & カードダス・プリズム真贋ガイド](https://cardtimecapsule.com/ja/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [JA] [1996年ポケモン最初期カード完全ガイド: カードダス vs 旧裏第1弾 vs トップサン](https://cardtimecapsule.com/ja/guides/1996-pokemon-first-cards-carddass-base-topsun/)
+- [ES] [Selección del coleccionista: cartas vintage, tarjetas telefónicas, VHS, vinilos y consolas](https://cardtimecapsule.com/es/guides/collector-picks/)
 - [ES] [Cartas y Coleccionables Vintage de Star Wars: Guía de Topps 1977, Kenner, VHS y Pósters](https://cardtimecapsule.com/es/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [ES] [Guía rápida de juegos retro y VHS vintage: precintos de fábrica y primeras ediciones](https://cardtimecapsule.com/es/guides/vintage-retro-game-vhs-collector-guide/)
 - [ES] [Guía del Coleccionista de Cartas Vintage de Marvel: Donruss 1966, Impel 1990 y Marvel Masterpieces](https://cardtimecapsule.com/es/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
@@ -42,6 +45,7 @@
 - [ES] [First Ever Dragon Ball Z VHS: Japanese and Western Release Guide](https://cardtimecapsule.com/es/guides/first-ever-dragon-ball-z-vhs/)
 - [ES] [Primeras cartas de Dragon Ball y guía para detectar prismas Carddass falsos](https://cardtimecapsule.com/es/guides/first-dragon-ball-cards-carddass-prism-guide/)
 - [ES] [Primeras cartas Pokémon de 1996: Carddass vs Base Set vs Topsun](https://cardtimecapsule.com/es/guides/1996-pokemon-first-cards-carddass-base-topsun/)
+- [FR] [Sélection du collectionneur : cartes vintage, télécartes, VHS, vinyles et consoles](https://cardtimecapsule.com/fr/guides/collector-picks/)
 - [FR] [Cartes et Objets de Collection Vintage Star Wars : Guide Topps 1977, Kenner, VHS et Affiches](https://cardtimecapsule.com/fr/guides/vintage-star-wars-cards-1977-topps-kenner-vhs-posters-guide/)
 - [FR] [Guide rapide jeux rétro et VHS vintage : scellés d'usine et premières éditions](https://cardtimecapsule.com/fr/guides/vintage-retro-game-vhs-collector-guide/)
 - [FR] [Guide du Collectionneur des Cartes Vintage Marvel : Donruss 1966, Impel 1990 et Marvel Masterpieces](https://cardtimecapsule.com/fr/guides/vintage-marvel-trading-cards-1966-donruss-1990-impel-masterpieces-guide/)
