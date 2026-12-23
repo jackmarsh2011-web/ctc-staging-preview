@@ -63,6 +63,7 @@
 - [Dragon Ball Vintage Carddass & Collectibles Hub](https://cardtimecapsule.com/franchises/dragon-ball/): Collector hub for vintage Dragon Ball: 1986 Nagasakiya seals, Amada PP cards, 1988 to 1997 Carddass, Jumbo Carddass cinema giveaways, Jump prize cards, telecards, Famicom games, board games and the first VHS tapes.
 - [Final Fantasy Collectibles Hub](https://cardtimecapsule.com/franchises/final-fantasy/): Final Fantasy cards, VHS, Famitsu, games, soundtracks and figures, from the 1987 Famicom original onward.
 - [Marvel Vintage Trading Cards Collector Hub](https://cardtimecapsule.com/franchises/marvel/): Collector hub for vintage Marvel: 1966 Donruss cards, 1990s Impel and Marvel Masterpieces, 1970s Mego figures, 1984 Mattel Secret Wars, 1990s Toy Biz, stickers, board games, Japanese Spider-Man and European Marvel phone cards.
+- [Metal Gear Collectibles Hub](https://cardtimecapsule.com/franchises/metal-gear/): Metal Gear cards, telephone cards, games, Famitsu, posters and soundtracks from 1987 onward.
 - [Naruto Collectibles Hub](https://cardtimecapsule.com/franchises/naruto/): Naruto QUO cards, Weekly Shonen Jump, Japanese DVD, soundtracks, figures and exhibition goods.
 - [NEC PC Engine & TurboGrafx-16 Hardware Hub](https://cardtimecapsule.com/franchises/pc-engine/): PC Engine hardware hub for collectors: the 1987 original, CoreGrafx, SuperGrafx, GT, Duo and TurboGrafx models, accessories, magazines and records.
 - [Nintendo Hardware, Consoles & Brand Ephemera Hub](https://cardtimecapsule.com/franchises/nintendo/): Nintendo hardware and brand hub: 36 consoles and handhelds from 1977 to 2025, playing card history from 1889 hanafuda to Disney cards, Satellaview, Disk System kiosks, 1990 World Championships carts, Nintendo Power prizes, forgotten collectibles.
@@ -75,12 +76,14 @@
 - [Street Fighter Collectibles Hub](https://cardtimecapsule.com/franchises/street-fighter/): Street Fighter II telecards, VHS, Gamest, arcade flyers, cabinets and soundtracks.
 - [Super Mario Collectibles Hub](https://cardtimecapsule.com/franchises/mario/): Mario cards, Japanese telecards, VHS, magazines, games, music and figures, from 1981 Donkey Kong menko to today.
 - [The Legend of Zelda Collectibles Hub](https://cardtimecapsule.com/franchises/zelda/): Zelda telecards, VHS, Famimaga, games, music and figures, from the 1986 Famicom Disk System onward.
+- [The Simpsons Collectibles Hub](https://cardtimecapsule.com/franchises/simpsons/): Simpsons trading cards, JAL telephone cards, VHS, magazines, games, music and toys from 1989 onward.
 - [Xbox Consoles, Limited Editions & Brand History Hub](https://cardtimecapsule.com/franchises/xbox/): Xbox hardware hub for collectors: original Xbox, 360, One and Series consoles, limited editions, controllers, Kinect, official magazines and records.
 - [Yu-Gi-Oh! Vintage Bandai & OCG Collector Hub](https://cardtimecapsule.com/franchises/yu-gi-oh/): Collector hub for vintage Yu-Gi-Oh!: Bandai's 1998 Carddass and promos, the Konami OCG from 4 February 1999, the theatrical Starter Box, stainless steel tournament prizes, Tokyo Dome 1999, magazine prizes, game bonus cards, telecards, Toei VHS and early toys.
 - [JA] [アタリ本体・コンピュータ・ブランド史特集](https://cardtimecapsule.com/ja/franchises/atari/)
 - [JA] [ドラゴンボールのヴィンテージカードダスとコレクション特集](https://cardtimecapsule.com/ja/franchises/dragon-ball/)
 - [JA] [ファイナルファンタジー コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/final-fantasy/)
 - [JA] [マーベルのヴィンテージ トレーディングカード特集](https://cardtimecapsule.com/ja/franchises/marvel/)
+- [JA] [メタルギア コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/metal-gear/)
 - [JA] [NARUTO コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/naruto/)
 - [JA] [PC Engine・TurboGrafx-16 ハード特集](https://cardtimecapsule.com/ja/franchises/pc-engine/)
 - [JA] [任天堂ハード・本体・ブランドアイテム特集](https://cardtimecapsule.com/ja/franchises/nintendo/)
@@ -93,12 +96,14 @@
 - [JA] [ストリートファイター コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/street-fighter/)
 - [JA] [スーパーマリオ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/mario/)
 - [JA] [ゼルダの伝説 コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/zelda/)
+- [JA] [ザ・シンプソンズ コレクタブルまとめ](https://cardtimecapsule.com/ja/franchises/simpsons/)
 - [JA] [Xbox本体・限定版・ブランド史特集](https://cardtimecapsule.com/ja/franchises/xbox/)
 - [JA] [遊☆戯☆王 ヴィンテージ バンダイ版とOCGのコレクター特集](https://cardtimecapsule.com/ja/franchises/yu-gi-oh/)
 - [ES] [Centro Atari: consolas, ordenadores e historia de la marca](https://cardtimecapsule.com/es/franchises/atari/)
 - [ES] [Centro de Carddass vintage y coleccionables de Dragon Ball](https://cardtimecapsule.com/es/franchises/dragon-ball/)
 - [ES] [Coleccionables de Final Fantasy](https://cardtimecapsule.com/es/franchises/final-fantasy/)
 - [ES] [Centro de cartas coleccionables vintage de Marvel](https://cardtimecapsule.com/es/franchises/marvel/)
+- [ES] [Coleccionables de Metal Gear](https://cardtimecapsule.com/es/franchises/metal-gear/)
 - [ES] [Coleccionables de Naruto](https://cardtimecapsule.com/es/franchises/naruto/)
 - [ES] [Centro PC Engine y TurboGrafx-16: hardware NEC](https://cardtimecapsule.com/es/franchises/pc-engine/)
 - [ES] [Centro Nintendo: hardware, consolas y recuerdos de marca](https://cardtimecapsule.com/es/franchises/nintendo/)
@@ -111,12 +116,14 @@
 - [ES] [Coleccionables de Street Fighter](https://cardtimecapsule.com/es/franchises/street-fighter/)
 - [ES] [Coleccionables de Super Mario](https://cardtimecapsule.com/es/franchises/mario/)
 - [ES] [Coleccionables de The Legend of Zelda](https://cardtimecapsule.com/es/franchises/zelda/)
+- [ES] [Coleccionables de Los Simpson](https://cardtimecapsule.com/es/franchises/simpsons/)
 - [ES] [Centro Xbox: consolas, ediciones limitadas y marca](https://cardtimecapsule.com/es/franchises/xbox/)
 - [ES] [Centro para coleccionistas de Yu-Gi-Oh! vintage: Bandai y OCG](https://cardtimecapsule.com/es/franchises/yu-gi-oh/)
 - [FR] [Hub Atari : consoles, ordinateurs et histoire de la marque](https://cardtimecapsule.com/fr/franchises/atari/)
 - [FR] [Hub des Carddass vintage et objets de collection Dragon Ball](https://cardtimecapsule.com/fr/franchises/dragon-ball/)
 - [FR] [Objets de collection Final Fantasy](https://cardtimecapsule.com/fr/franchises/final-fantasy/)
 - [FR] [Hub des cartes à collectionner Marvel vintage](https://cardtimecapsule.com/fr/franchises/marvel/)
+- [FR] [Objets de collection Metal Gear](https://cardtimecapsule.com/fr/franchises/metal-gear/)
 - [FR] [Objets de collection Naruto](https://cardtimecapsule.com/fr/franchises/naruto/)
 - [FR] [Hub PC Engine et TurboGrafx-16 : matériel NEC](https://cardtimecapsule.com/fr/franchises/pc-engine/)
 - [FR] [Hub Nintendo : matériel, consoles et objets de la marque](https://cardtimecapsule.com/fr/franchises/nintendo/)
@@ -129,6 +136,7 @@
 - [FR] [Objets de collection Street Fighter](https://cardtimecapsule.com/fr/franchises/street-fighter/)
 - [FR] [Objets de collection Super Mario](https://cardtimecapsule.com/fr/franchises/mario/)
 - [FR] [Objets de collection The Legend of Zelda](https://cardtimecapsule.com/fr/franchises/zelda/)
+- [FR] [Objets de collection Les Simpson](https://cardtimecapsule.com/fr/franchises/simpsons/)
 - [FR] [Hub Xbox : consoles, éditions limitées et marque](https://cardtimecapsule.com/fr/franchises/xbox/)
 - [FR] [Hub des collectionneurs Yu-Gi-Oh! vintage : Bandai et OCG](https://cardtimecapsule.com/fr/franchises/yu-gi-oh/)
 
