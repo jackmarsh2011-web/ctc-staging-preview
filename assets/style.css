@@ -3108,3 +3108,13 @@ main { padding: 40px 0 72px; }
   border: 1px solid rgba(229, 169, 76, 0.45);
   color: #f6cb7e;
 }
+
+.nav-drop { display: inline-flex; align-items: center; gap: 2px; }
+.nav-drop details { display: inline-block; }
+.nav-drop summary { list-style: none; cursor: pointer; color: var(--ink-muted); font-size: 0.8rem; padding: 2px 6px; }
+.nav-drop summary::-webkit-details-marker { display: none; }
+.nav-drop details[open] summary { color: var(--gold); }
+.nav-drop-panel { position: absolute; top: 100%; left: max(14px, calc(50% - 260px)); width: min(520px, calc(100% - 28px)); max-height: 70vh; overflow-y: auto; z-index: 60; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 14px; padding: 12px 16px; background: #05070a; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 14px 30px rgba(0,0,0,0.6); }
+.site-nav .nav-drop-panel a { font-size: 0.86rem; padding: 6px 0; white-space: normal; }
+.nav-drop-panel .tri-stripe, .franchise-gallery .hub-divider { grid-column: 1 / -1; }
+.nav-drop-panel .tri-stripe { margin: 8px 0; }
