@@ -29,7 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">MSX2 · PLAYSTATION</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186) scale(1.42)">
+  <g transform="translate(0,-70.0)" data-emblem-lift="70.0"><g transform="translate(490, 186) scale(1.42)">
     <rect x="-62" y="-54" width="124" height="112" rx="10" fill="#101820" stroke="#3d8f6e" stroke-width="2"/>
     <circle cx="-4" cy="0" r="42" fill="#0b1412" stroke="#3d8f6e" stroke-width="1.6"/>
     <circle cx="-4" cy="0" r="27" fill="none" stroke="#3d8f6e" stroke-opacity="0.75" stroke-width="1.2"/>
@@ -43,5 +43,5 @@
       <rect x="-4" y="-22" width="8" height="26" rx="3" fill="#ffffff"/>
       <circle cx="0" cy="14" r="4.6" fill="#ffffff"/>
     </g>
-  </g>
+  </g></g>
 </svg>

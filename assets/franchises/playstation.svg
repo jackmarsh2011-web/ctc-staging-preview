@@ -57,7 +57,7 @@
 
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Iridescent optical CD-ROM disc + 4 geometric controller symbols -->
-  <g transform="translate(494, 184)">
+  <g transform="translate(0,-17.2)" data-emblem-lift="17.2"><g transform="translate(494, 184)">
     <!-- Optical disc body -->
     <circle r="98" fill="#10131b" stroke="#29b6e8" stroke-opacity="0.65" stroke-width="2"/>
     <circle r="92" fill="url(#ps-disc)" fill-opacity="0.35"/>
@@ -81,7 +81,7 @@
     </g>
     <!-- Square (left) -->
     <rect x="-78" y="-12" width="24" height="24" rx="2" fill="none" stroke="#e6b13c" stroke-width="3.6"/>
-  </g>
+  </g></g>
 
   <!-- Clean inner archival border -->
   <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>

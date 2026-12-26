@@ -66,7 +66,7 @@
 
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Graded card-slab architectural frame -->
-  <g transform="translate(490, 186) scale(1.42)">
+  <g transform="translate(0,-24.8)" data-emblem-lift="24.8"><g transform="translate(490, 186) scale(1.42)">
     <!-- Subtle holo diagonal sheen -->
     <!-- Split-sphere energy orb -->
     <g transform="translate(0, 18)">
@@ -83,7 +83,7 @@
       <circle r="18" fill="#0d0f13" stroke="url(#pk-gold)" stroke-width="3.5"/>
       <circle r="9" fill="url(#pk-gold)"/>
     </g>
-  </g>
+  </g></g>
 
   <!-- Clean inner archival border -->
   <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>

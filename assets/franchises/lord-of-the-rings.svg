@@ -29,7 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">FIRST EDITIONS · FILM CARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(490, 186) scale(1.42)">
+  <g transform="translate(0,-17.2)" data-emblem-lift="17.2"><g transform="translate(490, 186) scale(1.42)">
     <g transform="translate(0,18)"><circle r="40" fill="none" stroke="#8a6a2a" stroke-opacity="0.35" stroke-width="16"/><circle r="40" fill="none" stroke="#e0b04a" stroke-width="11"/><circle r="45.5" fill="none" stroke="#f6dfa0" stroke-width="1.5"/><circle r="34.5" fill="none" stroke="#f6dfa0" stroke-width="1.5"/><path d="M-24,-30 A40,40 0 0 1 4,-40" fill="none" stroke="#fff6dc" stroke-width="3" stroke-linecap="round"/></g>
-  </g>
+  </g></g>
 </svg>
