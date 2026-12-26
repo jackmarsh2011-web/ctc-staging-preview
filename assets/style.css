@@ -3153,8 +3153,21 @@ main h2.trending-subhead { margin: 0 0 12px; font-size: 0.80rem; line-height: in
 .home-hubs a,.home-hubs a:visited,.home-hubs a:hover,.home-hubs a:focus{color:var(--ink);text-decoration:none}.home-hubs a,.home-hubs span{hyphens:manual;-webkit-hyphens:manual;overflow-wrap:normal;word-break:normal}.home-hubs span{color:var(--ink);text-decoration:none}
 
 .home-featured-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:8px 0 22px}
-.home-featured-card{display:flex;flex-direction:column;gap:8px;text-decoration:none}
+.home-featured-card{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;min-width:0;gap:8px;border:1px solid #2a2a2a;border-radius:10px;padding:10px;background:var(--surface)}
 .home-featured-card img{width:100%;height:140px;object-fit:contain}
+.home-featured-card,.home-featured-card:visited,.home-featured-card:hover,.home-featured-card:focus,.home-featured-card span{color:var(--ink);text-decoration:none}
+.home-featured-card span{font-weight:600;line-height:1.35;overflow-wrap:anywhere}
+.home-featured-card:hover,.home-featured-card:focus-visible{border-color:#4a4f5c}
+@media (max-width:700px){.home-featured-card img{height:120px}}
+.guide-card .card-meta a,.guide-card .card-meta a:visited,.guide-card .card-meta a:hover,.guide-card .card-meta a:focus,.guide-card-body h3 a:hover{color:var(--ink);text-decoration:none}
+/* Guides index: one clickable dark card per guide, uniform thumbnail box */
+a.guide-card,a.guide-card:visited,a.guide-card:hover,a.guide-card:focus{color:var(--ink);text-decoration:none}
+a.guide-card .guide-card-media{display:flex;align-items:center;justify-content:center;height:168px;aspect-ratio:auto;padding:10px;background:#050608;border-bottom:1px solid var(--border);overflow:hidden}
+a.guide-card .guide-card-media img{width:100%;height:100%;max-height:148px;object-fit:contain;display:block}
+a.guide-card .guide-card-title{display:block;margin:0;font-size:1.06rem;line-height:1.32;font-weight:700;color:var(--ink);text-decoration:none}
+a.guide-card .guide-card-desc{display:block;margin:0;font-size:.89rem;color:var(--ink-muted);line-height:1.52}
+a.guide-card .card-meta{display:flex}
+@media (max-width:700px){a.guide-card .guide-card-media{height:150px}a.guide-card .guide-card-media img{max-height:130px}}
 .page-byline{margin:6px 0 10px;font-size:.92rem}
 @media (max-width:700px){.home-featured-grid{grid-template-columns:1fr}}
 
