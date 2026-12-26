@@ -53,21 +53,6 @@
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Archival cartridge edge-pin silhouette + classic controller face -->
   <g transform="translate(492, 184)">
-    <!-- Cartridge silhouette behind -->
-    <rect x="-94" y="-108" width="188" height="216" rx="10" fill="#10131a" stroke="#2a3040" stroke-width="2"/>
-    <rect x="-78" y="-92" width="156" height="14" rx="3" fill="#1b202c"/>
-    <rect x="-78" y="-72" width="156" height="8" rx="2" fill="#d0001b" fill-opacity="0.85"/>
-    <!-- Gold cartridge edge connector pins at bottom -->
-    <g fill="#c07e26" fill-opacity="0.85">
-      <rect x="-68" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="-50" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="-32" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="-14" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="4" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="22" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="40" y="84" width="10" height="18" rx="1.5"/>
-      <rect x="58" y="84" width="10" height="18" rx="1.5"/>
-    </g>
     <!-- Classic controller deck overlay -->
     <rect x="-112" y="-44" width="224" height="106" rx="12" fill="#0d0f13" stroke="#e4e7ee" stroke-opacity="0.8" stroke-width="2.2"/>
     <rect x="-102" y="-34" width="204" height="86" rx="8" fill="#161a24" stroke="#2a3040" stroke-width="1.2"/>

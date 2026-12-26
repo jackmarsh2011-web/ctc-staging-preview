@@ -50,14 +50,14 @@
   </g>
 
   <g data-safe-shift="14" transform="translate(14 0)">
-  <!-- Right column: plain text wordmark badge (not an official logo) -->
-  <g transform="translate(492, 184)" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
-    <rect x="-108" y="-78" width="216" height="156" rx="16" fill="#10131a" stroke="#2a3040" stroke-width="2"/>
-    <rect x="-92" y="-62" width="184" height="124" rx="10" fill="#161a24" stroke="#d9541e" stroke-opacity="0.8" stroke-width="2"/>
-    <text x="0" y="12" text-anchor="middle" fill="#ffffff" font-size="44" font-weight="800" letter-spacing="3">ATARI</text>
-    <rect x="-28" y="30" width="56" height="3" rx="1.5" fill="#d9541e"/>
+  <g transform="translate(492, 184) scale(1.28)">
+    <rect x="-62" y="18" width="124" height="32" rx="8" fill="#0d0f13" stroke="#ff8a5c" stroke-width="2"/>
+    <rect x="-48" y="26" width="54" height="16" rx="4" fill="#1b202c"/>
+    <circle cx="36" cy="34" r="9" fill="#d9541e" stroke="#ffb199" stroke-width="1.4"/>
+    <rect x="-8" y="-28" width="16" height="50" rx="6" fill="#2a3040" stroke="#e4e7ee" stroke-width="1.6"/>
+    <circle cx="0" cy="-40" r="16" fill="#d9541e" stroke="#ffb199" stroke-width="1.6"/>
+    <circle cx="-5" cy="-45" r="4" fill="#ffffff" fill-opacity="0.35"/>
   </g>
-
   </g>
 
   <!-- Clean inner archival border -->
