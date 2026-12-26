@@ -2451,6 +2451,11 @@ main { padding: 40px 0 72px; }
 /* Faint rim light so the black cassette reads on black */
 .section-accent img[src$="vhs-videocassette.png"], .prose .section-accent img[src$="vhs-videocassette.png"], .cutout-strip .cutout img[src$="vhs-videocassette.png"] { filter: drop-shadow(0 0 1.5px rgba(255,255,255,0.28)) drop-shadow(0 6px 14px rgba(0,0,0,0.85)); }
 .section-accent img[src$="sticker-dbz-1993-vhs.png"], .prose .section-accent img[src$="sticker-dbz-1993-vhs.png"] { filter: drop-shadow(0 0 1.5px rgba(255,255,255,0.28)) drop-shadow(0 6px 14px rgba(0,0,0,0.85)); }
+
+.fake-jump-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0; padding: 0; border: 0; }
+.fake-jump-chips li { padding: 0; border: 0; }
+.fake-jump-chip { display: inline-flex; align-items: center; min-height: 36px; padding: 6px 12px; border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; color: #fff; text-decoration: none; font-weight: 700; font-size: 0.92rem; background: rgba(255,255,255,0.04); }
+.fake-jump-chip:hover, .fake-jump-chip:focus { border-color: var(--cyan-hi, #5ee7ff); color: #fff; }
 .fake-index-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255,255,255,0.12); }
 .fake-index-list li { padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.12); }
 .fake-index-list h3 { margin: 0 0 4px; }
