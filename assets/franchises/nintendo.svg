@@ -49,7 +49,7 @@
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
 
-  <g data-safe-shift="14" transform="translate(14 0)">
+  <g transform="translate(0,-45.5)" data-emblem-lift="45.5"><g data-safe-shift="14" transform="translate(14 0)">
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Archival cartridge edge-pin silhouette + classic controller face -->
   <g transform="translate(492, 184)">
@@ -78,7 +78,7 @@
     </g>
   </g>
 
-  </g>
+  </g></g>
 
   <!-- Clean inner archival border -->
   <rect x="0.5" y="0.5" width="639" height="359" fill="none" stroke="#242833" stroke-width="1"/>

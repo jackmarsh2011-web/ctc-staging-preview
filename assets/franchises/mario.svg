@@ -29,7 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">FAMICOM · VHS · TELECARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(0,-63.0)" data-emblem-lift="63.0"><g transform="translate(490, 186) scale(1.42)">
+  <g transform="translate(0,-69.0)" data-emblem-lift="69.0"><g transform="translate(490, 186) scale(1.42)">
     <rect x="-62" y="-54" width="84" height="84" rx="8" fill="#f5b700" stroke="#ffe08a" stroke-width="2"/>
     <rect x="-54" y="-46" width="68" height="68" rx="5" fill="#c07e26"/>
     <circle cx="-48" cy="-40" r="3.2" fill="#f5b700"/>

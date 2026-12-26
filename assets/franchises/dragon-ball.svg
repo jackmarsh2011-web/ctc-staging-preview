@@ -65,7 +65,7 @@
 
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Radiant 4-star orb & aura rings -->
-  <g transform="translate(0,-26.7)" data-emblem-lift="26.7"><g>
+  <g transform="translate(0,-34.2)" data-emblem-lift="34.2"><g>
     <circle cx="496" cy="182" r="112" fill="none" stroke="#c07e26" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="6 6"/>
     <circle cx="496" cy="182" r="94" fill="none" stroke="#e8941c" stroke-opacity="0.45" stroke-width="2"/>
     <circle cx="496" cy="182" r="78" fill="url(#db-orb)" stroke="#ffd54f" stroke-opacity="0.7" stroke-width="2.5"/>

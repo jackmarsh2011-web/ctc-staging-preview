@@ -29,7 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">MEGA DRIVE · SEGA GENESIS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(0,-17.2)" data-emblem-lift="17.2"><g transform="translate(490, 186) scale(1.42)">
+  <g transform="translate(0,-63.7)" data-emblem-lift="63.7"><g transform="translate(490, 186) scale(1.42)">
     <g transform="translate(0,18)"><circle r="44" fill="none" stroke="#f5b700" stroke-width="10"/><circle r="44" fill="none" stroke="#ffe580" stroke-width="2"/><polygon points="-14,-14 26,0 -14,14 -4,0" fill="#0099cb"/></g>
   </g></g>
 </svg>

@@ -29,7 +29,7 @@
     <text x="36" y="216" fill="#d7dce6" font-size="12" font-weight="600" letter-spacing="1.4">MANGA · CARDDASS · TELECARDS</text>
     <text x="36" y="324" fill="#7c8596" font-size="10.5" font-weight="600" letter-spacing="1.6">CARDTIMECAPSULE.COM</text>
   </g>
-  <g transform="translate(0,-17.2)" data-emblem-lift="17.2"><g transform="translate(490, 186) scale(1.42)">
+  <g transform="translate(0,-60.2)" data-emblem-lift="60.2"><g transform="translate(490, 186) scale(1.42)">
     <g transform="translate(0,18)"><polygon points="0,-56 9,-30 26,-22 22,10 10,40 0,50 -10,40 -22,10 -26,-22 -9,-30" fill="#1a1226" stroke="#9b6be0" stroke-width="2.5" stroke-linejoin="round"/><polygon points="-18,-8 -4,-4 -6,2 -19,-3" fill="#7ed957"/><polygon points="18,-8 4,-4 6,2 19,-3" fill="#7ed957"/><path d="M-8,22 L8,22 M-6,30 L6,30" stroke="#9b6be0" stroke-width="2"/><path d="M0,-30 L0,-6" stroke="#9b6be0" stroke-opacity="0.6" stroke-width="1.5"/></g>
   </g></g>
 </svg>

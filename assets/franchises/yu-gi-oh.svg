@@ -56,7 +56,7 @@
 
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Duel-card frame + inverted golden pyramid & archival eye crest -->
-  <g transform="translate(0,-37.2)" data-emblem-lift="37.2"><g transform="translate(494, 184) scale(1.42)">
+  <g transform="translate(0,-26.2)" data-emblem-lift="26.2"><g transform="translate(494, 184) scale(1.42)">
     <!-- Archival duel-card frame -->
     <!-- Pendant ring -->
     <circle cx="0" cy="-76" r="14" fill="none" stroke="url(#yg-gold)" stroke-width="4"/>

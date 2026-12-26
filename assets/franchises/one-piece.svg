@@ -60,7 +60,7 @@
 
   <!-- Right column: Custom geometric collector emblem -->
   <!-- Nautical golden compass rose + minimalist red-banded crest -->
-  <g transform="translate(0,-9.6)" data-emblem-lift="9.6"><g transform="translate(496, 178)">
+  <g transform="translate(0,-30.6)" data-emblem-lift="30.6"><g transform="translate(496, 178)">
     <!-- Outer compass degree rings -->
     <circle r="92" fill="#0b0e14" fill-opacity="0.72" stroke="#29b6e8" stroke-opacity="0.45" stroke-width="2"/>
     <circle r="80" fill="none" stroke="#c07e26" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 7"/>
