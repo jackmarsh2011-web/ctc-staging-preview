@@ -3168,14 +3168,16 @@ main h2.trending-subhead { margin: 0 0 12px; font-size: 0.80rem; line-height: in
 .home-featured .guide-card-media{height:200px;aspect-ratio:auto}
 .hero:has(.home-h1){padding-top:14px;padding-bottom:4px}
 .hero:has(.home-h1)+main .section:first-child{margin-top:12px;padding-top:0}
-@media (max-width:700px){.home-featured{grid-template-columns:1fr;gap:10px}
-.home-featured a.guide-card{flex-direction:row;align-items:center}
-.home-featured .guide-card-media{width:104px;height:104px;flex:0 0 104px}
-.home-featured .guide-card-media img{max-height:96px}
-.home-featured .guide-card-desc,.home-featured .card-meta{display:none}
-.home-featured .guide-card-body{padding:8px 10px;min-width:0}
+@media (max-width:700px){main .home-featured{grid-template-columns:1fr;gap:10px}
+main .home-featured a.guide-card{display:flex;flex-direction:row;align-items:center;min-height:0;height:auto}
+main .home-featured a.guide-card .guide-card-media{width:104px;height:104px;min-height:0;aspect-ratio:auto;flex:0 0 104px}
+main .home-featured a.guide-card .guide-card-media img{width:100%;height:96px;max-height:96px;object-fit:contain}
+main .home-featured a.guide-card .guide-card-desc,main .home-featured a.guide-card .card-meta{display:none}
+main .home-featured a.guide-card .guide-card-body{padding:8px 10px;min-width:0;flex:1}
 .hero .home-h1{font-size:1.2rem;margin:6px auto 2px}
-.about-panel{padding:14px 14px}}
+main .about-panel{padding:14px}
+main .about-panel h2{font-size:1.3rem}
+main .home-search{margin:0 0 6px}}
 .home-feature-hub,.home-feature-hub:visited,.home-feature-hub:hover,.home-feature-hub:focus{display:block;border:1px solid #2a2a2a;border-radius:10px;overflow:hidden;background:var(--surface);color:var(--ink);text-decoration:none}
 .home-feature-hub img{width:100%;height:auto;display:block}
 .home-lean-guides a.guide-card{display:flex}
