@@ -78,7 +78,7 @@ var form=document.querySelector('.home-search');if(!form)return;
 var inp=form.querySelector('input[type=search]');
 var box=document.getElementById('home-search-results');
 if(!inp||!box)return;
-var base=location.pathname.indexOf('/ctc-staging-preview/')===0?'/ctc-staging-preview':'';
+var base=(form.getAttribute('action')||'').replace(/\/(?:(?:ja|es|fr)\/)?franchises\/?$/,'');
 var data=null,loading=null;
 function norm(s){return (s||'').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'');}
 function load(){
