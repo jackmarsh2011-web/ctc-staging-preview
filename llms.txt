@@ -9,6 +9,7 @@
 
 ## Collector Guides
 
+- [Funko Pop Collector Guide: First Pops, Vaulted Grails, Error Boxes, Protos, Grading and Fake Spotting](https://cardtimecapsule.com/guides/funko-pop-grail-chase-stickers-buying-guide/): Complete Funko Pop collector guide: the SDCC 2010 Funko Force 2.0 debut, vaulted grails, Chase and retailer stickers, box misprints, Protos, Bitty Pop!, Vinyl SODA, Digital Pop! NFTs, PSA and AFA grading, protectors and fake spotting.
 - [Zelda Collector Guide: Famicom Disk System, Bandai Keshi Cards, Famimaga, Topps Scratch Cards, VHS and DVD](https://cardtimecapsule.com/guides/zelda-first-cards-vhs-dvd-guide/): Collector guide to The Legend of Zelda: the 1986 Famicom Disk System release, Bandai keshi and scratch cards, the February 1986 Famimaga feature, 1989 Topps scratch cards, the cartoon, first VHS and DVD, the Ocarina telecard and soundtrack.
 - [Yu-Gi-Oh! Telephone Cards and V Jump Promos](https://cardtimecapsule.com/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/): Yu-Gi-Oh! telephone cards, including the 1999 Jump Novel lottery prize printed as an OCG card, and the 1999 V Jump promos: the August 1999 Special Present sets and the V Jump Festa 1999 Secret Rare Blue-Eyes White Dragon.
 - [Yu-Gi-Oh! Collector Guide: Manga, Toei Anime, First Film, VHS and the First Video Games](https://cardtimecapsule.com/guides/yu-gi-oh-anime-games-home-video-guide/): Collector guide to Yu-Gi-Oh! beyond the cards: the 1996 manga, the 1998 Toei anime, the 1999 Toei film and pamphlet, Japanese VHS, the first English home videos, Monster Capsule and the Game Boy Duel Monsters game.
@@ -101,6 +102,7 @@
 
 ## Localized Collector Guides (JA / ES / FR)
 
+- [JA] [ファンコポップ完全コレクターガイド：初期モデル、エラー箱、プロト、グレーディングと偽物の見分け方](https://cardtimecapsule.com/ja/guides/funko-pop-grail-chase-stickers-buying-guide/)
 - [JA] [ゼルダコレクターガイド：ファミコンディスクシステム、バンダイのケシゴム、ファミマガ、トップス社製スクラッチカード、VHSとDVD](https://cardtimecapsule.com/ja/guides/zelda-first-cards-vhs-dvd-guide/)
 - [JA] [遊戯王のテレホンカードとVジャンプのプロモ](https://cardtimecapsule.com/ja/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/)
 - [JA] [遊戯王コレクターズガイド：漫画、東映アニメ、最初の映画、VHS、最初のゲーム](https://cardtimecapsule.com/ja/guides/yu-gi-oh-anime-games-home-video-guide/)
@@ -190,6 +192,7 @@
 - [JA] [アーカイブ・ショップ：ヴィンテージカード、テレカ、VHS、レコード、ゲーム機](https://cardtimecapsule.com/ja/shop/)
 - [JA] [ヴィンテージ・レトロゲーム & VHS未開封・初版チェックガイド](https://cardtimecapsule.com/ja/guides/vintage-retro-game-vhs-collector-guide/)
 - [JA] [Time Capsule コレクター用語集・リファレンスハブ](https://cardtimecapsule.com/ja/guides/collector-glossary-reference-hub/)
+- [ES] [Guía coleccionista de Funko Pop: primeros Pops, errores de caja, protos, grading y falsificaciones](https://cardtimecapsule.com/es/guides/funko-pop-grail-chase-stickers-buying-guide/)
 - [ES] [Guía para coleccionistas de Zelda: Famicom Disk System, cromos Keshi de Bandai, Famimaga, tarjetas «rasca y gana» de Topps, VHS y DVD](https://cardtimecapsule.com/es/guides/zelda-first-cards-vhs-dvd-guide/)
 - [ES] [Tarjetas telefónicas de Yu-Gi-Oh! y promociones de V Jump](https://cardtimecapsule.com/es/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/)
 - [ES] [Guía de coleccionista de Yu-Gi-Oh!: manga, anime de Toei, primera película, VHS y primeros videojuegos](https://cardtimecapsule.com/es/guides/yu-gi-oh-anime-games-home-video-guide/)
@@ -279,6 +282,7 @@
 - [ES] [La Tienda del Archivo: cartas vintage, tarjetas telefónicas, VHS, vinilos y consolas](https://cardtimecapsule.com/es/shop/)
 - [ES] [Guía rápida de juegos retro y VHS vintage: precintos de fábrica y primeras ediciones](https://cardtimecapsule.com/es/guides/vintage-retro-game-vhs-collector-guide/)
 - [ES] [Glosario y centro de referencia para coleccionistas Time Capsule](https://cardtimecapsule.com/es/guides/collector-glossary-reference-hub/)
+- [FR] [Guide collectionneur Funko Pop : premiers Pops, erreurs de boîte, protos, grading et faux](https://cardtimecapsule.com/fr/guides/funko-pop-grail-chase-stickers-buying-guide/)
 - [FR] [Guide du collectionneur Zelda : Famicom Disk System, cartes Bandai Keshi, Famimaga, cartes à gratter Topps, VHS et DVD](https://cardtimecapsule.com/fr/guides/zelda-first-cards-vhs-dvd-guide/)
 - [FR] [Cartes téléphoniques Yu-Gi-Oh! et promos V Jump](https://cardtimecapsule.com/fr/guides/yu-gi-oh-telephone-cards-v-jump-promos-guide/)
 - [FR] [Guide collector Yu-Gi-Oh! : manga, anime Toei, premier film, VHS et premiers jeux vidéo](https://cardtimecapsule.com/fr/guides/yu-gi-oh-anime-games-home-video-guide/)
