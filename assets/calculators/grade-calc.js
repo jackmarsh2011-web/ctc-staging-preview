@@ -352,7 +352,17 @@
   }
 
   function bindEvents() {
-    el("g-search").addEventListener("input", C.debounce(function (e) { state.q = e.target.value; state.limit = PAGE_SIZE; renderPresets(); }, 50));
+    el("g-search").addEventListener("input", C.debounce(function (e) {
+      state.q = e.target.value;
+      state.limit = PAGE_SIZE;
+      if (state.q.trim() && state.cat !== "all" && state.cat !== "custom") {
+        state.cat = "all";
+        state.era = "all";
+        state.ptype = "all";
+        renderTabs(); renderEras(); renderTypes();
+      }
+      renderPresets();
+    }, 50));
     el("g-grader").querySelectorAll("button").forEach(function (b) {
       b.addEventListener("click", function () {
         el("g-grader").querySelectorAll("button").forEach(function (x) { x.classList.remove("is-on"); });

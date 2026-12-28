@@ -323,7 +323,17 @@
   }
 
   function bindEvents() {
-    el("s-search").addEventListener("input", C.debounce(function (e) { state.q = e.target.value; state.limit = PAGE_SIZE; renderPresets(); }, 50));
+    el("s-search").addEventListener("input", C.debounce(function (e) {
+      state.q = e.target.value;
+      state.limit = PAGE_SIZE;
+      if (state.q.trim() && state.cat !== "all" && state.cat !== "custom") {
+        state.cat = "all";
+        state.era = "all";
+        state.fmt = "all";
+        renderTabs(); renderEras(); renderFormats();
+      }
+      renderPresets();
+    }, 50));
     el("s-cur").querySelectorAll("button").forEach(function (b) {
       b.addEventListener("click", function () {
         el("s-cur").querySelectorAll("button").forEach(function (x) { x.classList.remove("is-on"); });
