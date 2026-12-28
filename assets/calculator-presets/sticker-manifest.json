@@ -1,0 +1,41 @@
+{
+  "total_presets": 182,
+  "matched_stickers": 5,
+  "stickers": {
+    "pkm-ascended-heroes-elite-trainer-box": {
+      "url": "stickers/pkm-ascended-heroes-elite-trainer-box.webp",
+      "width": 512,
+      "height": 485,
+      "bytes": 53916,
+      "source": "pokemon-mega-evolution-ascended-heroes-etb.png"
+    },
+    "pkm-base-set-charizard-1st-edition-4": {
+      "url": "stickers/pkm-base-set-charizard-1st-edition-4.webp",
+      "width": 195,
+      "height": 264,
+      "bytes": 18148,
+      "source": "sticker-pokemon-charizard-1st-ed.webp"
+    },
+    "spt-1986-fleer-jordan-57": {
+      "url": "stickers/spt-1986-fleer-jordan-57.webp",
+      "width": 360,
+      "height": 512,
+      "bytes": 41036,
+      "source": "09-1986-87-fleer-57-michael-jordan-sticker.png"
+    },
+    "spt-1989-upper-deck-griffey-1": {
+      "url": "stickers/spt-1989-upper-deck-griffey-1.webp",
+      "width": 359,
+      "height": 512,
+      "bytes": 31054,
+      "source": "10-1989-upper-deck-1-ken-griffey-jr-sticker.png"
+    },
+    "spt-baseball-1952-topps-mickey-mantle-311": {
+      "url": "stickers/spt-baseball-1952-topps-mickey-mantle-311.webp",
+      "width": 409,
+      "height": 512,
+      "bytes": 36856,
+      "source": "07-1952-topps-311-mickey-mantle-sticker.png"
+    }
+  }
+}

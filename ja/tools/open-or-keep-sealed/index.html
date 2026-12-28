@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>開封する？未開封で残す？ボックス計算ツール | Card Time Capsule</title>
+  <meta name="description" content="ブースターボックス、ETB、パックを開封した期待値と未開封のまま売却する手取り額を比較できます。">
+  <link rel="canonical" href="https://cardtimecapsule.com/ja/tools/open-or-keep-sealed/">
+  <link rel="alternate" hreflang="en" href="https://cardtimecapsule.com/tools/open-or-keep-sealed/">
+  <link rel="alternate" hreflang="ja" href="https://cardtimecapsule.com/ja/tools/open-or-keep-sealed/">
+  <link rel="alternate" hreflang="es" href="https://cardtimecapsule.com/es/tools/open-or-keep-sealed/">
+  <link rel="alternate" hreflang="fr" href="https://cardtimecapsule.com/fr/tools/open-or-keep-sealed/">
+  <link rel="alternate" hreflang="x-default" href="https://cardtimecapsule.com/tools/open-or-keep-sealed/">
+  <meta property="og:site_name" content="Card Time Capsule">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="開封する？未開封で残す？ボックス計算ツール | Card Time Capsule">
+  <meta property="og:description" content="ブースターボックス、ETB、パックを開封した期待値と未開封のまま売却する手取り額を比較できます。">
+  <meta property="og:url" content="https://cardtimecapsule.com/ja/tools/open-or-keep-sealed/">
+  <meta property="og:image" content="https://cardtimecapsule.com/assets/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://cardtimecapsule.com/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@cardtimecapsule">
+  <meta name="twitter:title" content="開封する？未開封で残す？ボックス計算ツール | Card Time Capsule">
+  <meta name="twitter:description" content="ブースターボックス、ETB、パックを開封した期待値と未開封のまま売却する手取り額を比較できます。">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="/ctc-staging-preview/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/ctc-staging-preview/assets/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/ctc-staging-preview/assets/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/ctc-staging-preview/apple-touch-icon.png">
+  <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=394b675f">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "開封する？未開封で残す？", "description": "ブースターボックス、ETB、パックを開封した期待値と未開封のまま売却する手取り額を比較できます。", "url": "https://cardtimecapsule.com/ja/tools/open-or-keep-sealed/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "inLanguage": "ja"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://cardtimecapsule.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "鑑定ガイド", "item": "https://cardtimecapsule.com/ja/grading/"}, {"@type": "ListItem", "position": 3, "name": "開封する？未開封で残す？", "item": "https://cardtimecapsule.com/ja/tools/open-or-keep-sealed/"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ボックスは開封と未開封のどちらが得ですか？", "acceptedAnswer": {"@type": "Answer", "text": "絶版・品薄になった未開封ボックスは、多くの場合開封期待値より未開封のまま売る手取りの方が高くなります。"}}]}</script>
+<style id="compact-aff-css">p.aff-note-compact, .page-header p.aff-note-compact, main p.aff-note-compact{display:inline-block;max-width:100%;box-sizing:border-box;font-size:0.84rem;line-height:1.45;color:#d5dbe6;background:rgba(255,255,255,0.05);border:1px solid rgba(213,219,230,0.32);border-radius:10px;padding:5px 11px;margin:10px 0 12px}p.aff-note-compact a{color:#eef2f8;text-decoration:underline;text-underline-offset:2px}p.aff-note-compact a:hover{color:#ffffff}#affiliate-disclosure{scroll-margin-top:80px}</style><script id="compact-aff-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#affiliate-disclosure"]');if(!a)return;var t=document.getElementById('affiliate-disclosure');if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'instant',block:'start'});if(history.replaceState)history.replaceState(null,'','#affiliate-disclosure');});</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-top">
+        <a class="brand-link" href="/ctc-staging-preview/ja/"><img class="brand-logo" src="/ctc-staging-preview/assets/logo.png" alt="Card Time Capsule logo" width="32" height="32" decoding="async"><span>Time Capsule</span></a>
+        <span class="top-socials"><a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
+        <nav class="lang-inline" aria-label="Language"><a class="lang-link" href="/ctc-staging-preview/tools/open-or-keep-sealed/" lang="en">EN</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link is-active" href="/ctc-staging-preview/ja/tools/open-or-keep-sealed/" lang="ja" aria-current="true">日本語</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/ctc-staging-preview/es/tools/open-or-keep-sealed/" lang="es">ES</a><span class="lang-sep" aria-hidden="true">|</span><a class="lang-link" href="/ctc-staging-preview/fr/tools/open-or-keep-sealed/" lang="fr">FR</a></nav>
+      </div>
+      <nav class="site-nav" aria-label="Primary">
+        <span class="nav-drop"><a href="/ctc-staging-preview/ja/franchises/">作品</a><details><summary aria-label="作品">&#9662;</summary><div class="nav-drop-panel"><a href="/ctc-staging-preview/ja/franchises/atari/">Atari</a><a href="/ctc-staging-preview/ja/franchises/nintendo/">Nintendo</a><a href="/ctc-staging-preview/ja/franchises/pc-engine/">PC Engine</a><a href="/ctc-staging-preview/ja/franchises/playstation/">PlayStation</a><a href="/ctc-staging-preview/ja/franchises/sega/">Sega</a><a href="/ctc-staging-preview/ja/franchises/xbox/">Xbox</a><span class="tri-stripe hub-divider" aria-hidden="true"></span><a href="/ctc-staging-preview/ja/franchises/akira/">Akira</a><a href="/ctc-staging-preview/ja/franchises/back-to-the-future/">Back to the Future Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/barbie/">Barbie Collectibles Hub: 1959 No. 1 Ponytail, Takara Japan and Silkstone</a><a href="/ctc-staging-preview/ja/franchises/batman/">Batman</a><a href="/ctc-staging-preview/ja/franchises/cabbage-patch-kids/">Cabbage Patch Kids Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/chrono-trigger/">Chrono Trigger</a><a href="/ctc-staging-preview/ja/franchises/cowboy-bebop/">Cowboy Bebop</a><a href="/ctc-staging-preview/ja/franchises/demon-slayer/">Demon Slayer Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/detective-conan/">Detective Conan Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/digimon/">Digimon Collectibles Hub: Virtual Pets, Cards and Anime</a><a href="/ctc-staging-preview/ja/franchises/dragon-ball/">Dragon Ball</a><a href="/ctc-staging-preview/ja/franchises/evangelion/">Evangelion Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/final-fantasy/">Final Fantasy</a><a href="/ctc-staging-preview/ja/franchises/garbage-pail-kids/">Garbage Pail Kids</a><a href="/ctc-staging-preview/ja/franchises/ghostbusters/">Ghostbusters Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/gundam/">Gundam Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/harry-potter/">Harry Potter</a><a href="/ctc-staging-preview/ja/franchises/hello-kitty/">Hello Kitty</a><a href="/ctc-staging-preview/ja/franchises/hot-wheels/">Hot Wheels Collector Hub: 1968 Sweet Sixteen Redlines, Treasure Hunts, RLC and Records</a><a href="/ctc-staging-preview/ja/franchises/jurassic-park/">Jurassic Park Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/kirby/">Kirby Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/lego/">LEGO Collectibles Hub: 1932 Origins, 1958 Patent, Vintage Sets and Records</a><a href="/ctc-staging-preview/ja/franchises/magic-the-gathering/">Magic: The Gathering</a><a href="/ctc-staging-preview/ja/franchises/marvel/">Marvel</a><a href="/ctc-staging-preview/ja/franchises/masters-of-the-universe/">Masters of the Universe</a><a href="/ctc-staging-preview/ja/franchises/mega-man/">Mega Man</a><a href="/ctc-staging-preview/ja/franchises/metal-gear/">Metal Gear</a><a href="/ctc-staging-preview/ja/franchises/naruto/">Naruto</a><a href="/ctc-staging-preview/ja/franchises/neo-geo/">Neo Geo Hardware Hub: AES, MVS, CD and Pocket</a><a href="/ctc-staging-preview/ja/franchises/one-piece/">One Piece</a><a href="/ctc-staging-preview/ja/franchises/pokemon/">Pokémon</a><a href="/ctc-staging-preview/ja/franchises/power-rangers/">Power Rangers and Zyuranger Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/ranma/">Ranma 1/2 Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/resident-evil/">Resident Evil &amp; Biohazard Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/sailor-moon/">Sailor Moon Vintage Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/saint-seiya/">Saint Seiya</a><a href="/ctc-staging-preview/ja/franchises/slam-dunk/">Slam Dunk</a><a href="/ctc-staging-preview/ja/franchises/sonic/">Sonic the Hedgehog</a><a href="/ctc-staging-preview/ja/franchises/sports-cards/">Sports Cards</a><a href="/ctc-staging-preview/ja/franchises/star-trek/">Star Trek Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/star-wars/">Star Wars</a><a href="/ctc-staging-preview/ja/franchises/street-fighter/">Street Fighter</a><a href="/ctc-staging-preview/ja/franchises/ghibli/">Studio Ghibli Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/mario/">Super Mario</a><a href="/ctc-staging-preview/ja/franchises/tamagotchi/">Tamagotchi Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/tmnt/">Teenage Mutant Ninja Turtles</a><a href="/ctc-staging-preview/ja/franchises/zelda/">The Legend of Zelda</a><a href="/ctc-staging-preview/ja/franchises/lord-of-the-rings/">The Lord of the Rings Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/simpsons/">The Simpsons</a><a href="/ctc-staging-preview/ja/franchises/transformers/">Transformers G1 Cards &amp; Collectibles Hub</a><a href="/ctc-staging-preview/ja/franchises/wwe/">WWF / WWE Collectibles Hub: 1984 LJN, Hasbro, Jakks, Mattel and Auction Records</a><a href="/ctc-staging-preview/ja/franchises/yu-yu-hakusho/">Yu Yu Hakusho</a><a href="/ctc-staging-preview/ja/franchises/yu-gi-oh/">Yu-Gi-Oh!</a></div></details></span>
+        <a href="/ctc-staging-preview/ja/guides/">ガイド</a>
+        <a href="/ctc-staging-preview/ja/fake-spotting/">真贋</a>
+        <a href="/ctc-staging-preview/ja/calendar/">カレンダー</a>
+        <a href="/ctc-staging-preview/ja/grading/" aria-current="page">グレーディング</a>
+        <a href="/ctc-staging-preview/ja/watch/">オークション</a>
+        <a href="/ctc-staging-preview/ja/trending/">注目</a>
+        <a href="/ctc-staging-preview/ja/shop/" data-nav="shop">ショップ</a>
+        <span class="nav-socials"><a class="nav-ext nav-icon" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a><a class="nav-ext nav-icon" href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></span>
+      </nav>
+    </div>
+    <div class="tri-stripe" aria-hidden="true"></div>
+  </header>
+  <main class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/ctc-staging-preview/ja/">ホーム</a> / <a href="/ctc-staging-preview/ja/grading/">鑑定ガイド</a> / 開封する？未開封で残す？</nav>
+    <div class="page-header">
+      <span class="card-tag">コレクター計算ツール</span>
+      <h1>開封する？未開封で残す？</h1>
+<p class="aff-note-compact">アフィリエイト表記：このページの一部のリンクから、お客様の追加負担なしで当サイトが少額の紹介報酬を得ることがあります。 <a href="#affiliate-disclosure">詳細はページ下部をご覧ください。</a></p>
+<p class="checker-limit">チェッカーだけで真贋を証明することはできません。リンク先のガイドと偽物チェックとあわせて使ってください。</p>
+      <p class="lede">未開封製品を選ぶと、現在の未開封相場・発売価格・元を取るために必要な引きを比較できます。</p>
+      <p class="page-byline">Card Time Capsule 編集部</p>
+    </div>
+  <link rel="stylesheet" href="../../../assets/calculators/calc.css">
+  <div class="calc-wrap" id="sealed-calc-app" data-base="../../../" data-lang="ja" data-cur="JPY">
+    <div class="calc-left">
+      <section class="calc" aria-label="Sealed product preset and inputs">
+        <p class="block-label"><span>1. Choose a sealed product</span><span class="r" id="s-count">Loading presets...</span></p>
+        <div class="tabs" role="tablist" aria-label="Franchise" id="s-tabs"></div>
+        <div class="chips" id="s-eras" aria-label="Era filter"></div>
+        <div class="chips" id="s-formats" aria-label="Product type filter"></div>
+        <div class="search-box" id="s-search-wrap">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input id="s-search" type="search" placeholder="Search boxes, ETBs, packs (e.g. Evolving Skies, Ascended Heroes)..." autocomplete="off">
+        </div>
+        <div class="presets" id="s-presets" aria-label="Sealed product presets"></div>
+
+        <div class="loaded no-sticker" id="s-loaded">
+          <div class="thumb" id="s-thumb"></div>
+          <div>
+            <div class="tag-row" id="s-tags"></div>
+            <h2 id="s-name">Loading product...</h2>
+            <p class="meta" id="s-source"></p>
+          </div>
+        </div>
+        <div class="warn is-hidden" id="s-caveat"><span class="ic">!</span><div id="s-caveat-text"></div></div>
+
+        <p class="block-label"><span>2. Currency and selling fees</span></p>
+        <div class="row2 stack-xs">
+          <div class="field"><label>Currency</label>
+            <div class="seg" id="s-cur" role="group" aria-label="Currency">
+              <button type="button" data-cur="GBP">£</button>
+              <button type="button" data-cur="USD">$</button>
+              <button type="button" data-cur="EUR">€</button>
+              <button type="button" data-cur="JPY">¥</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="s-fee-plat">Selling fees</label>
+            <select class="inp" id="s-fee-plat">
+              <option value="ebay_uk_private">eBay UK private seller (0%)</option>
+              <option value="ebay_uk_business">eBay UK business (10.9% + fees)</option>
+              <option value="ebay_us">eBay US cards (13.25% + $0.40)</option>
+              <option value="goldin">Goldin marketplace (8.3%)</option>
+              <option value="custom">Custom %</option>
+            </select>
+          </div>
+        </div>
+        <div class="field is-hidden" id="s-custom-fee-wrap">
+          <label for="s-custom-fee">Custom selling fee %</label>
+          <input class="inp" id="s-custom-fee" type="number" min="0" max="50" step="0.1" value="10">
+        </div>
+        <p class="cur-note">Converted from USD guide prices, rates 28 Dec 2026.</p>
+
+        <p class="block-label"><span>3. Box and chase numbers</span><span class="r">Editable</span></p>
+        <div class="row2">
+          <div class="field"><label for="in-sealed">Current sealed price</label><input class="inp" id="in-sealed" type="number" min="0" step="any"></div>
+          <div class="field"><label for="in-cost">Cost paid <small>(optional)</small></label><input class="inp" id="in-cost" type="number" min="0" step="any" placeholder="Optional"></div>
+          <div class="field"><label for="in-packs">Packs inside</label><input class="inp" id="in-packs" type="number" min="1" step="1" placeholder="e.g. 36"></div>
+          <div class="field"><label for="in-chase-val">Top chase value</label><input class="inp" id="in-chase-val" type="number" min="0" step="any" placeholder="Enter value"></div>
+          <div class="field"><label for="in-odds">Chase odds <small>(1 in N packs)</small></label><input class="inp" id="in-odds" type="number" min="1" step="1" placeholder="e.g. 1440"></div>
+          <div class="field"><label for="in-other">Avg other cards / pack <small>(optional)</small></label><input class="inp" id="in-other" type="number" min="0" step="any" placeholder="Blank = chase-only"></div>
+        </div>
+        <p class="hint" id="s-odds-note"></p>
+
+        <label class="check-row"><input type="checkbox" id="in-fun"><span>I'm opening for fun (show entertainment framing if EV is negative)</span></label>
+
+        <p class="block-label"><span>4. Hold horizon projection</span><span class="r" id="s-hold-yr-lbl">3 years</span></p>
+        <div class="probs">
+          <div class="prob-row"><label for="sl-hold">Hold horizon</label><input id="sl-hold" type="range" min="1" max="5" step="1" value="3"><b id="v-hold">3 yr</b></div>
+        </div>
+        <div class="row2 stack-xs" style="align-items:end">
+          <div class="field" style="margin-bottom:4px">
+            <label for="in-cagr">Annual % change assumption <small>(optional)</small></label>
+            <input class="inp" id="in-cagr" type="number" min="-90" max="300" step="0.5" placeholder="Enter %">
+          </div>
+          <div class="field" style="margin-bottom:4px">
+            <button type="button" class="trend-btn" id="btn-past-trend">Use this product's past trend</button>
+          </div>
+        </div>
+        <p class="hint" id="s-trend-note">Past trend is derived from sourced dated guide prices where available, not a forecast.</p>
+      </section>
+    </div>
+
+    <div class="calc-right">
+      <section class="result" id="s-result" aria-live="polite">
+        <span class="verdict" id="sr-verdict">KEEP SEALED</span>
+        <h2 id="sr-headline">Keeping it sealed beats expected rip value</h2>
+        <p class="sum" id="sr-summary"></p>
+        <div class="callout" id="sr-breakeven"></div>
+        <div class="kpis">
+          <div class="kpi"><small>Guaranteed sealed net</small><b class="cy" id="sk-sealed"></b></div>
+          <div class="kpi"><small id="sk-ev-lbl">Expected rip value (EV)</small><b id="sk-ev"></b></div>
+          <div class="kpi"><small>Chance of at least one top chase</small><b class="gd" id="sk-hit"></b></div>
+          <div class="kpi"><small>Chance this product has no top chase</small><b id="sk-miss"></b></div>
+          <div class="kpi wide is-hidden" id="sk-gain-wrap"><small>Your gain if sold sealed</small><b id="sk-gain"></b></div>
+          <div class="kpi wide is-hidden" id="sk-hold-wrap"><small id="sk-hold-lbl">Projected sealed net</small><b class="cy" id="sk-hold"></b></div>
+        </div>
+        <div class="cmp">
+          <div><div class="cl"><span>Keep sealed (net)</span><b id="sc-sealed"></b></div><div class="track"><i id="sc-sealed-bar"></i></div></div>
+          <div><div class="cl"><span id="sc-ev-lbl">Open packs (expected value)</span><b id="sc-ev"></b></div><div class="track"><i id="sc-ev-bar"></i></div></div>
+        </div>
+        <p class="note" id="sr-note"></p>
+      </section>
+
+      <section class="hist is-hidden" id="s-hist">
+        <h3>Sealed price trajectory</h3>
+        <p class="sub" id="s-hist-sub"></p>
+        <svg id="s-chart" viewBox="0 0 380 190" role="img" aria-label="Sealed product price history chart"></svg>
+        <div class="legend"><span><i style="background:#29b6e8"></i>Sealed market price</span></div>
+        <p class="ctx" id="s-hist-ctx"></p>
+      </section>
+
+      <div class="share"><button type="button" id="s-share">Share this result</button></div>
+      <div class="links">
+        <a id="slnk-ebay" href="https://www.ebay.com/sch/i.html?_nkw=trading+cards&amp;LH_Sold=1&amp;LH_Complete=1&amp;mkcid=1&amp;mkevt=1&amp;toolid=80004&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339289034&amp;customid=cardtimecapsule" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="slnk-ebay-txt">eBay sealed sold listings</span><span>&rarr;</span></a>
+        <a id="slnk-amz" href="https://www.amazon.co.jp/s?k=acrylic+display+case&amp;tag=cardtimecapsu-22" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="slnk-amz-txt">Amazon: UV acrylic display cases</span><span>&rarr;</span></a>
+        <a href="../../../ja/tools/grade-or-sell-raw/"><span>シングルカードを鑑定に出すか迷っていますか？鑑定計算ツールへ</span><span>&rarr;</span></a>
+        <a href="../../../ja/grading/"><span>Grading hub: PSA, CGC and BGS fees</span><span>&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+  <section class="calc-faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>ボックスは開封と未開封のどちらが得ですか？</summary><p>絶版・品薄になった未開封ボックスは、多くの場合開封期待値より未開封のまま売る手取りの方が高くなります。</p></details>
+  </section>
+  <div class="sticky-bar" id="s-sticky" role="button" tabindex="0" aria-label="Jump to calculator verdict">
+    <div><div class="sb-v" id="ssb-verdict">KEEP SEALED</div><div class="sb-n" id="ssb-net"></div></div>
+    <span class="sb-cta">Full breakdown &uarr;</span>
+  </div>
+  <script src="../../../assets/calculators/calc-core.js" defer></script>
+  <script src="../../../assets/calculators/sealed-calc.js" defer></script>
+      
+<div class="slim-footer-stack" data-slim-footer="1">
+<nav class="slim-foot-bar slim-return" aria-label="ガイド一覧 / 作品ハブ一覧"><span class="slim-foot-label">ガイド一覧 / 作品ハブ一覧</span><a class="slim-foot-link" href="/ctc-staging-preview/ja/guides/">ガイド一覧 &rarr;</a><a class="slim-foot-link" href="/ctc-staging-preview/ja/franchises/">作品ハブ一覧 &rarr;</a></nav>
+
+<nav class="slim-foot-bar slim-find" aria-label="このページのアイテムを探す"><span class="slim-foot-label">このページのアイテムを探す</span><a class="slim-foot-link slim-foot-ebay" href="https://www.ebay.com/sch/i.html?_nkw=vintage+japanese+trading+cards&amp;mkcid=1&amp;mkevt=1&amp;toolid=80004&amp;mkrid=711-53200-19255-0&amp;siteid=0&amp;campid=5339289034&amp;customid=cardtimecapsule" target="_blank" rel="sponsored nofollow noopener noreferrer">eBay：当時物 日本のトレカ &rarr;</a><a class="slim-foot-link" href="https://www.amazon.co.jp/s?k=retro+game+vhs&amp;tag=cardtimecapsu-22" target="_blank" rel="sponsored nofollow noopener noreferrer">Amazon UK：レトロゲーム VHS &rarr;</a></nav>
+
+<aside class="community-card" aria-labelledby="community-card-title">
+        <p class="community-eyebrow">コミュニティのおすすめと話題</p>
+        <h2 id="community-card-title">次に記録して、語り合いたいテーマは？</h2>
+        <p class="community-copy">忘れられた第一弾、見落としている版違い、次に取り上げてほしい作品はありますか？ボタンからコレクターの会話に参加するか、おすすめを送ってください。</p>
+        <div class="community-pills">
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E6%AC%A1%E3%81%AF%E3%81%93%E3%81%AE%E4%BD%9C%E5%93%81%E3%82%92%E5%8F%96%E3%82%8A%E4%B8%8A%E3%81%92%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%EF%BC%9A" target="_blank" rel="noopener noreferrer">作品を提案する</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E3%80%8C%E9%96%8B%E5%B0%81%E3%81%99%E3%82%8B%EF%BC%9F%E6%9C%AA%E9%96%8B%E5%B0%81%E3%81%A7%E6%AE%8B%E3%81%99%EF%BC%9F%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E8%A8%88%E7%AE%97%E3%83%84%E3%83%BC%E3%83%AB%E3%80%8D%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E7%8F%8D%E3%81%97%E3%81%84%E7%89%88%E9%81%95%E3%81%84%E3%82%92%E5%85%B1%E6%9C%89%E3%81%97%E3%81%BE%E3%81%99%EF%BC%9A" target="_blank" rel="noopener noreferrer">珍しい版違いを共有</a>
+          <a class="community-pill" href="https://x.com/intent/tweet?text=%40cardtimecapsule%20%E3%80%8C%E9%96%8B%E5%B0%81%E3%81%99%E3%82%8B%EF%BC%9F%E6%9C%AA%E9%96%8B%E5%B0%81%E3%81%A7%E6%AE%8B%E3%81%99%EF%BC%9F%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E8%A8%88%E7%AE%97%E3%83%84%E3%83%BC%E3%83%AB%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%AA%9E%E3%82%8A%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%EF%BC%9A" target="_blank" rel="noopener noreferrer">コレクター談義を始める</a>
+        </div>
+        <p class="community-email">メールでも情報を受け付けています： <a href="mailto:hello@cardtimecapsule.com?subject=%E3%82%B3%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%BC%E6%83%85%E5%A0%B1%EF%BC%9A%E9%96%8B%E5%B0%81%E3%81%99%E3%82%8B%EF%BC%9F%E6%9C%AA%E9%96%8B%E5%B0%81%E3%81%A7%E6%AE%8B%E3%81%99%EF%BC%9F%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9%E8%A8%88%E7%AE%97%E3%83%84%E3%83%BC%E3%83%AB">hello@cardtimecapsule.com</a></p>
+      </aside>
+<section class="brief-box brief-slim" aria-labelledby="guide-brief-form-ja-heading">
+        <span class="brief-kicker">週刊ニュースレター</span>
+        <h2 id="guide-brief-form-ja-heading">週刊 Card Time Capsule ブリーフ</h2>
+        <p class="brief-desc">新しいコレクターガイド、日本版リリース史の発見、注目の公開オークション情報を週1回お届けします。</p>
+        <form id="guide-brief-form-ja" class="brief-form" action="https://subscribe.cardtimecapsule.com/api/subscribe" method="post">
+          <label class="sr-only" for="guide-brief-form-ja-email">Email</label>
+          <input id="guide-brief-form-ja-email" name="email" type="email" required autocomplete="email" placeholder="collector@example.com">
+          <input type="hidden" name="source_page" value="tools-open-or-keep-sealed">
+          <input type="hidden" name="lang" value="ja">
+          <button type="submit">無料で登録</button>
+        </form>
+        <p class="brief-privacy"><a href="/ctc-staging-preview/privacy/">プライバシーポリシー</a>（英語）</p>
+<p class="brief-note">週1回の無料アーカイブ便。いつでも解除できます。</p>
+        <p id="guide-brief-form-ja-status" class="brief-status" role="status" aria-live="polite"></p>
+      <script>(function(){var f=document.getElementById("guide-brief-form-ja");if(!f)return;var ep="https://subscribe.cardtimecapsule.com/api/subscribe";f.addEventListener("submit",function(e){e.preventDefault();var s=document.getElementById("guide-brief-form-ja-status");var em=(f.querySelector("input[name=email]")||{}).value||"";var sp=(f.querySelector("input[name=source_page]")||{}).value||"home";var lg=(f.querySelector("input[name=lang]")||{}).value||"en";if(!ep){if(s)s.textContent="Weekly Brief signups opening shortly. Email hello@cardtimecapsule.com to join early.";return;}fetch(ep,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({email:em,source_page:sp,lang:lg})}).then(function(r){return r.json();}).then(function(d){if(!s)return;if(d&&d.ok){s.textContent=d.status==="already_subscribed"?"すでに Time Capsule ニュースレターにご登録済みです。":"登録が完了しました。次回の Time Capsule ニュースレターをお待ちください。";f.reset();}else{s.textContent="有効なメールアドレスを入力してもう一度お試しください。";}}).catch(function(){if(s)s.textContent="有効なメールアドレスを入力してもう一度お試しください。";});});})();</script>
+      </section>
+<aside class="discuss-box" aria-label="コレクター同士の情報交換">
+        <div>
+          <h2>版違いやコレクターの情報がありますか？</h2>
+          <p>会話に参加するか、DMでご連絡ください。</p>
+        </div>
+        <a class="btn btn-primary" href="https://x.com/cardtimecapsule" rel="noopener noreferrer">Xで話す (@cardtimecapsule)</a>
+      </aside>
+</div>
+</main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img class="brand-logo" src="/ctc-staging-preview/assets/logo.png" alt="Card Time Capsule logo" width="28" height="28" decoding="async">
+        <span><strong>Card Time Capsule</strong> &middot; 忘れられた名作とコレクター・アーカイブ。</span>
+      </div>
+      <div class="footer-links footer-archive"><a href="/ctc-staging-preview/ja/franchises/">すべての作品ハブ</a><a href="/ctc-staging-preview/ja/guides/">コレクターガイド</a><a href="/ctc-staging-preview/ja/fake-spotting/">偽物の見分け方</a><a href="/ctc-staging-preview/ja/calendar/">記念日カレンダー</a><a href="/ctc-staging-preview/ja/shop/">アフィリエイトの厳選商品</a><a href="/ctc-staging-preview/ja/about/">運営について</a><a href="mailto:hello@cardtimecapsule.com">お問い合わせ: hello@cardtimecapsule.com</a></div>
+      <div class="footer-links footer-legal"><a href="/ctc-staging-preview/ja/about/">運営について</a><a href="/ctc-staging-preview/ja/contact/">お問い合わせ</a><a href="/ctc-staging-preview/ja/terms/">利用規約</a><a href="/ctc-staging-preview/ja/cookies/">Cookie</a><a href="/ctc-staging-preview/privacy/">プライバシー（英語）</a><a href="/ctc-staging-preview/affiliate-disclosure/">アフィリエイト開示（英語）</a></div>
+      <div class="footer-links">
+        <a href="https://x.com/cardtimecapsule" rel="noopener noreferrer">@cardtimecapsule</a>
+        <a href="https://www.youtube.com/@cardtimecapsuletv" rel="noopener noreferrer">@cardtimecapsuletv</a>
+        <a href="/ctc-staging-preview/ja/guides/collector-glossary-reference-hub/">用語集</a>
+        <a href="/ctc-staging-preview/privacy/">プライバシー</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-affiliate-disclosure" id="affiliate-disclosure">アフィリエイト開示：Card Time CapsuleはAmazonアソシエイト、eBayパートナーネットワークおよびForbidden Planetアフィリエイトプログラムに参加しています。Amazonアソシエイトとして、Card Time Capsuleは適格販売により収入を得ています。当サイトの一部のリンクはアフィリエイトリンクです。これらのリンク経由で購入された場合、お客様の追加負担なしで当サイトが報酬を得ることがあります。価格と在庫は変動するため、購入前に出品ページで現在の価格をご確認ください。オークションのロットはコレクターの参考として掲載しており、真贋、状態、落札価格を保証するものではありません。</p>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45cb6d6cb3ae497ba48a57a6d82d17b4"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
