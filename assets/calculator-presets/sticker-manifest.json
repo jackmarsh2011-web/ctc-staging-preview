@@ -1,41 +1,4129 @@
 {
-  "total_presets": 182,
-  "matched_stickers": 5,
+  "total_presets": 652,
+  "matched_stickers": 589,
   "stickers": {
-    "pkm-ascended-heroes-elite-trainer-box": {
-      "url": "stickers/pkm-ascended-heroes-elite-trainer-box.webp",
-      "width": 512,
-      "height": 485,
-      "bytes": 53916,
-      "source": "pokemon-mega-evolution-ascended-heroes-etb.png"
+    "pkm-base-charizard-4-unlimited": {
+      "url": "stickers/pkm-base-charizard-4-unlimited.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48176,
+      "source": "C5-003-charizard-unlimited-4-102.webp"
     },
-    "pkm-base-set-charizard-1st-edition-4": {
-      "url": "stickers/pkm-base-set-charizard-1st-edition-4.webp",
-      "width": 195,
-      "height": 264,
-      "bytes": 18148,
-      "source": "sticker-pokemon-charizard-1st-ed.webp"
+    "pkm-base-blastoise-2-unlimited": {
+      "url": "stickers/pkm-base-blastoise-2-unlimited.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 58454,
+      "source": "C5-006-blastoise-unlimited-2-102.webp"
+    },
+    "pkm-base-charizard-4-shadowless": {
+      "url": "stickers/pkm-base-charizard-4-shadowless.webp",
+      "width": 412,
+      "height": 600,
+      "bytes": 46102,
+      "source": "01-charizard-shadowless-4-sticker-1024.webp"
+    },
+    "pkm-neo-genesis-lugia-9": {
+      "url": "stickers/pkm-neo-genesis-lugia-9.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 44714,
+      "source": "C5-025-lugia-9-111.webp"
+    },
+    "pkm-evolving-skies-umbreon-vmax-215": {
+      "url": "stickers/pkm-evolving-skies-umbreon-vmax-215.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 66600,
+      "source": "C5-078-umbreon-vmax-215-203-moonbreon.webp"
+    },
+    "pkm-151-charizard-ex-199": {
+      "url": "stickers/pkm-151-charizard-ex-199.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 37704,
+      "source": "C5-087-charizard-ex-199-165.webp"
+    },
+    "op-op02-ace-manga-013": {
+      "url": "stickers/op-op02-ace-manga-013.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 78892,
+      "source": "C6-002-portgas-d-ace-op02-013-manga-rare-sticker.webp"
+    },
+    "op-op09-shanks-manga-004": {
+      "url": "stickers/op-op09-shanks-manga-004.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 61654,
+      "source": "C6-012-shanks-op09-004-manga-rare-sticker.webp"
     },
     "spt-1986-fleer-jordan-57": {
       "url": "stickers/spt-1986-fleer-jordan-57.webp",
-      "width": 360,
-      "height": 512,
-      "bytes": 41036,
-      "source": "09-1986-87-fleer-57-michael-jordan-sticker.png"
+      "width": 417,
+      "height": 600,
+      "bytes": 33850,
+      "source": "S01-michael-jordan-1986-sticker.webp"
     },
     "spt-1989-upper-deck-griffey-1": {
       "url": "stickers/spt-1989-upper-deck-griffey-1.webp",
-      "width": 359,
-      "height": 512,
-      "bytes": 31054,
-      "source": "10-1989-upper-deck-1-ken-griffey-jr-sticker.png"
+      "width": 440,
+      "height": 600,
+      "bytes": 25458,
+      "source": "S44-ken-griffey-jr-1989-sticker.webp"
+    },
+    "spt-2000-bowman-chrome-brady-236": {
+      "url": "stickers/spt-2000-bowman-chrome-brady-236.webp",
+      "width": 461,
+      "height": 600,
+      "bytes": 58294,
+      "source": "H1-2000-bowman-chrome-tom-brady-236-sticker.png"
+    },
+    "spt-2003-topps-chrome-lebron-111": {
+      "url": "stickers/spt-2003-topps-chrome-lebron-111.webp",
+      "width": 433,
+      "height": 600,
+      "bytes": 50926,
+      "source": "H2-2003-04-topps-chrome-lebron-james-111-sticker.png"
+    },
+    "spt-2018-prizm-luka-280": {
+      "url": "stickers/spt-2018-prizm-luka-280.webp",
+      "width": 430,
+      "height": 600,
+      "bytes": 25092,
+      "source": "S06-luka-doncic-2018-sticker.webp"
+    },
+    "op-500-years-in-the-future-boa-hancock-alternate-art-manga-op07-051": {
+      "url": "stickers/op-500-years-in-the-future-boa-hancock-alternate-art-manga-op07-051.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 78390,
+      "source": "C6-010-boa-hancock-op07-051-manga-rare-sticker.webp"
+    },
+    "op-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119": {
+      "url": "stickers/op-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 91670,
+      "source": "C6-007-monkey-d-luffy-gear-5-op05-119-manga-rare-sticker.webp"
+    },
+    "op-carrying-on-his-will-monkeydluffy-manga-op13-118": {
+      "url": "stickers/op-carrying-on-his-will-monkeydluffy-manga-op13-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 77988,
+      "source": "C6-021-monkey-d-luffy-op13-118-super-alt-art-manga-sticker.webp"
+    },
+    "op-emperors-in-the-new-world-goldroger-manga-op09-118": {
+      "url": "stickers/op-emperors-in-the-new-world-goldroger-manga-op09-118.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 79824,
+      "source": "C6-015-gol-d-roger-op09-118-gold-manga-rare-sticker.webp"
+    },
+    "op-emperors-in-the-new-world-marshalldteach-manga-op09-093": {
+      "url": "stickers/op-emperors-in-the-new-world-marshalldteach-manga-op09-093.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 80476,
+      "source": "C6-014-marshall-d-teach-op09-093-manga-rare-sticker.webp"
+    },
+    "op-fist-of-divine-speed-monkeydluffy-manga-op11-118": {
+      "url": "stickers/op-fist-of-divine-speed-monkeydluffy-manga-op11-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 81498,
+      "source": "C6-019-monkey-d-luffy-op11-118-manga-rare-sticker.webp"
+    },
+    "op-kingdoms-of-intrigue-sabo-alternate-art-manga-op04-083": {
+      "url": "stickers/op-kingdoms-of-intrigue-sabo-alternate-art-manga-op04-083.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 59900,
+      "source": "C6-004-sabo-op04-083-manga-rare-sticker.webp"
+    },
+    "op-legacy-of-the-master-jewelry-bonney-manga-op12-118": {
+      "url": "stickers/op-legacy-of-the-master-jewelry-bonney-manga-op12-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 83326,
+      "source": "C6-020-jewelry-bonney-op12-118-manga-rare-sticker.webp"
+    },
+    "op-pillars-of-strength-sogeking-alternate-art-manga-op03-122": {
+      "url": "stickers/op-pillars-of-strength-sogeking-alternate-art-manga-op03-122.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 66312,
+      "source": "C6-003-sogeking-op03-122-manga-rare-sticker.webp"
+    },
+    "op-romance-dawn-shanks-manga-alternate-art-op01-120": {
+      "url": "stickers/op-romance-dawn-shanks-manga-alternate-art-op01-120.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 59918,
+      "source": "C6-001-shanks-op01-120-manga-rare-sticker.webp"
+    },
+    "op-royal-blood-trafalgar-law-manga-op10-119": {
+      "url": "stickers/op-royal-blood-trafalgar-law-manga-op10-119.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 75222,
+      "source": "C6-017-trafalgar-law-op10-119-manga-rare-sticker.webp"
+    },
+    "op-two-legends-silvers-rayleigh-manga-op08-118": {
+      "url": "stickers/op-two-legends-silvers-rayleigh-manga-op08-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 77092,
+      "source": "C6-011-silvers-rayleigh-op08-118-manga-rare-sticker.webp"
+    },
+    "op-wings-of-the-captain-roronoa-zoro-alternate-art-manga-op06-118": {
+      "url": "stickers/op-wings-of-the-captain-roronoa-zoro-alternate-art-manga-op06-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 78222,
+      "source": "C6-008-roronoa-zoro-op06-118-manga-rare-sticker.webp"
+    },
+    "pkm-base-set-charizard-1st-edition-4": {
+      "url": "stickers/pkm-base-set-charizard-1st-edition-4.webp",
+      "width": 444,
+      "height": 600,
+      "bytes": 46224,
+      "source": "C5-001-charizard-1st-edition-shadowless-4-102.webp"
+    },
+    "pkm-base-set-venusaur-15": {
+      "url": "stickers/pkm-base-set-venusaur-15.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 45434,
+      "source": "C5-009-venusaur-unlimited-15-102.webp"
+    },
+    "pkm-crown-zenith-giratina-vstar-gg69": {
+      "url": "stickers/pkm-crown-zenith-giratina-vstar-gg69.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 87186,
+      "source": "C5-085-giratina-vstar-gg69-gg70.webp"
+    },
+    "pkm-deoxys-rayquaza-gold-star-107": {
+      "url": "stickers/pkm-deoxys-rayquaza-gold-star-107.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 42732,
+      "source": "C5-041-rayquaza-gold-star-107-107.webp"
+    },
+    "pkm-destined-rivals-team-rockets-mewtwo-ex-231": {
+      "url": "stickers/pkm-destined-rivals-team-rockets-mewtwo-ex-231.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 53882,
+      "source": "C5-095-team-rocket-s-mewtwo-ex-231-182.webp"
+    },
+    "pkm-dragon-frontiers-charizard-gold-star-100": {
+      "url": "stickers/pkm-dragon-frontiers-charizard-gold-star-100.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 44764,
+      "source": "C5-044-charizard-gold-star-100-101.webp"
+    },
+    "pkm-fossil-dragonite-4": {
+      "url": "stickers/pkm-fossil-dragonite-4.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 42154,
+      "source": "C5-018-dragonite-4-62.webp"
+    },
+    "pkm-fossil-gengar-5": {
+      "url": "stickers/pkm-fossil-gengar-5.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 47396,
+      "source": "C5-017-gengar-5-62.webp"
+    },
+    "pkm-gym-challenge-blaines-charizard-2": {
+      "url": "stickers/pkm-gym-challenge-blaines-charizard-2.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 55048,
+      "source": "C5-023-blaine-s-charizard-2-132.webp"
+    },
+    "pkm-hidden-fates-charizard-gx-sv49": {
+      "url": "stickers/pkm-hidden-fates-charizard-gx-sv49.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 51578,
+      "source": "C5-068-shiny-charizard-gx-sv49-sv94.webp"
+    },
+    "pkm-journey-together-lillies-clefairy-ex-184": {
+      "url": "stickers/pkm-journey-together-lillies-clefairy-ex-184.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 65874,
+      "source": "C5-094-lillie-s-clefairy-ex-184-159.webp"
+    },
+    "pkm-jungle-snorlax-11": {
+      "url": "stickers/pkm-jungle-snorlax-11.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 43560,
+      "source": "C5-013-snorlax-11-64.webp"
+    },
+    "pkm-lost-origin-giratina-v-186": {
+      "url": "stickers/pkm-lost-origin-giratina-v-186.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 94576,
+      "source": "C5-082-giratina-v-186-196.webp"
+    },
+    "pkm-neo-destiny-shining-charizard-107": {
+      "url": "stickers/pkm-neo-destiny-shining-charizard-107.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 43818,
+      "source": "C5-031-shining-charizard-107-105.webp"
+    },
+    "pkm-neo-discovery-espeon-1": {
+      "url": "stickers/pkm-neo-discovery-espeon-1.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 41696,
+      "source": "C5-028-espeon-1-75.webp"
+    },
+    "pkm-neo-revelation-shining-gyarados-65": {
+      "url": "stickers/pkm-neo-revelation-shining-gyarados-65.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 55650,
+      "source": "C5-029-shining-gyarados-65-64.webp"
+    },
+    "pkm-obsidian-flames-charizard-ex-223": {
+      "url": "stickers/pkm-obsidian-flames-charizard-ex-223.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 87582,
+      "source": "C5-089-charizard-ex-223-197.webp"
+    },
+    "pkm-prismatic-evolutions-umbreon-ex-161": {
+      "url": "stickers/pkm-prismatic-evolutions-umbreon-ex-161.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 89232,
+      "source": "C5-093-umbreon-ex-161-131.webp"
+    },
+    "pkm-scarlet-and-violet-151-mew-ex-205": {
+      "url": "stickers/pkm-scarlet-and-violet-151-mew-ex-205.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 43578,
+      "source": "C5-088-mew-ex-205-165.webp"
+    },
+    "pkm-skyridge-charizard-146": {
+      "url": "stickers/pkm-skyridge-charizard-146.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 56062,
+      "source": "C5-038-crystal-charizard-146-144.webp"
+    },
+    "pkm-surging-sparks-pikachu-ex-238": {
+      "url": "stickers/pkm-surging-sparks-pikachu-ex-238.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 61558,
+      "source": "C5-092-pikachu-ex-238-191.webp"
+    },
+    "pkm-team-rocket-dark-charizard-4": {
+      "url": "stickers/pkm-team-rocket-dark-charizard-4.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 41836,
+      "source": "C5-019-dark-charizard-4-82.webp"
+    },
+    "pkm-twilight-masquerade-greninja-ex-214": {
+      "url": "stickers/pkm-twilight-masquerade-greninja-ex-214.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 74838,
+      "source": "C5-091-greninja-ex-214-167.webp"
     },
     "spt-baseball-1952-topps-mickey-mantle-311": {
       "url": "stickers/spt-baseball-1952-topps-mickey-mantle-311.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 18198,
+      "source": "S43-mickey-mantle-1952-sticker.webp"
+    },
+    "spt-baseball-2011-topps-update-mike-trout-us175": {
+      "url": "stickers/spt-baseball-2011-topps-update-mike-trout-us175.webp",
+      "width": 437,
+      "height": 600,
+      "bytes": 26528,
+      "source": "S46-mike-trout-2011-sticker.webp"
+    },
+    "spt-baseball-2018-topps-update-shohei-ohtani-us1": {
+      "url": "stickers/spt-baseball-2018-topps-update-shohei-ohtani-us1.webp",
+      "width": 422,
+      "height": 600,
+      "bytes": 36570,
+      "source": "S45-shohei-ohtani-2018-sticker.webp"
+    },
+    "spt-basketball-1996-topps-chrome-kobe-bryant-138": {
+      "url": "stickers/spt-basketball-1996-topps-chrome-kobe-bryant-138.webp",
+      "width": 478,
+      "height": 600,
+      "bytes": 55260,
+      "source": "S03-kobe-bryant-1996-sticker.webp"
+    },
+    "spt-basketball-1997-topps-chrome-tim-duncan-115": {
+      "url": "stickers/spt-basketball-1997-topps-chrome-tim-duncan-115.webp",
+      "width": 476,
+      "height": 600,
+      "bytes": 52334,
+      "source": "S10-tim-duncan-1997-sticker.webp"
+    },
+    "spt-basketball-2009-topps-chrome-stephen-curry-101": {
+      "url": "stickers/spt-basketball-2009-topps-chrome-stephen-curry-101.webp",
+      "width": 429,
+      "height": 600,
+      "bytes": 21894,
+      "source": "S04-stephen-curry-2009-sticker.webp"
+    },
+    "spt-basketball-2013-panini-prizm-giannis-antetokounmpo-290": {
+      "url": "stickers/spt-basketball-2013-panini-prizm-giannis-antetokounmpo-290.webp",
+      "width": 455,
+      "height": 600,
+      "bytes": 52116,
+      "source": "S07-giannis-antetokounmpo-2013-sticker.webp"
+    },
+    "spt-football-2017-panini-prizm-patrick-mahomes-ii-269": {
+      "url": "stickers/spt-football-2017-panini-prizm-patrick-mahomes-ii-269.webp",
+      "width": 480,
+      "height": 600,
+      "bytes": 31212,
+      "source": "S23-patrick-mahomes-ii-2017-sticker.webp"
+    },
+    "spt-f1-2020-topps-chrome-formula-1-lewis-hamilton-1": {
+      "url": "stickers/spt-f1-2020-topps-chrome-formula-1-lewis-hamilton-1.webp",
+      "width": 437,
+      "height": 600,
+      "bytes": 28128,
+      "source": "S5-2020-topps-chrome-f1-1-lewis-hamilton-base-sticker.png"
+    },
+    "spt-f1-2020-topps-chrome-formula-1-max-verstappen-6": {
+      "url": "stickers/spt-f1-2020-topps-chrome-formula-1-max-verstappen-6.webp",
+      "width": 464,
+      "height": 600,
+      "bytes": 28348,
+      "source": "H4-2020-topps-chrome-f1-max-verstappen-6-sticker.png"
+    },
+    "spt-soccer-2023-panini-megacracks-la-liga-lamine-yamal-108-bis": {
+      "url": "stickers/spt-soccer-2023-panini-megacracks-la-liga-lamine-yamal-108-bis.webp",
+      "width": 412,
+      "height": 600,
+      "bytes": 24126,
+      "source": "H3-2023-24-panini-megacracks-lamine-yamal-108bis-sticker.png"
+    },
+    "pkm-promo-ancient-mew": {
+      "url": "stickers/pkm-promo-ancient-mew.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 87618,
+      "source": "C5-036-ancient-mew.webp"
+    },
+    "pkm-cosmic-eclipse-arceus-and-dialga-and-palkia-gx-221": {
+      "url": "stickers/pkm-cosmic-eclipse-arceus-and-dialga-and-palkia-gx-221.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 63610,
+      "source": "C5-074-arceus-dialga-palkia-gx-221-236.webp"
+    },
+    "pkm-base-set-blastoise-shadowless-2": {
+      "url": "stickers/pkm-base-set-blastoise-shadowless-2.webp",
+      "width": 412,
+      "height": 600,
+      "bytes": 55002,
+      "source": "02-blastoise-shadowless-2-sticker-1024.webp"
+    },
+    "pkm-base-set-blastoise-1st-edition-2": {
+      "url": "stickers/pkm-base-set-blastoise-1st-edition-2.webp",
+      "width": 444,
+      "height": 600,
+      "bytes": 54456,
+      "source": "C5-004-blastoise-1st-edition-shadowless-2-102.webp"
+    },
+    "pkm-cosmic-eclipse-charizard-and-braixen-gx-251": {
+      "url": "stickers/pkm-cosmic-eclipse-charizard-and-braixen-gx-251.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 57032,
+      "source": "C5-075-charizard-braixen-gx-251-236.webp"
+    },
+    "pkm-stormfront-charizard-103": {
+      "url": "stickers/pkm-stormfront-charizard-103.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 43112,
+      "source": "C5-048-charizard-103-100.webp"
+    },
+    "pkm-plasma-storm-charizard-136": {
+      "url": "stickers/pkm-plasma-storm-charizard-136.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 44846,
+      "source": "C5-056-charizard-136-135.webp"
+    },
+    "pkm-burning-shadows-charizard-gx-150": {
+      "url": "stickers/pkm-burning-shadows-charizard-gx-150.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 45902,
+      "source": "C5-067-charizard-gx-150-147.webp"
+    },
+    "pkm-brilliant-stars-charizard-vstar-174": {
+      "url": "stickers/pkm-brilliant-stars-charizard-vstar-174.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 47982,
+      "source": "C5-081-charizard-vstar-174-172.webp"
+    },
+    "pkm-skyridge-celebi-145": {
+      "url": "stickers/pkm-skyridge-celebi-145.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 52682,
+      "source": "C5-039-crystal-celebi-145-144.webp"
+    },
+    "pkm-skyridge-ho-oh-149": {
+      "url": "stickers/pkm-skyridge-ho-oh-149.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 52914,
+      "source": "C5-040-crystal-ho-oh-149-144.webp"
+    },
+    "pkm-aquapolis-lugia-149": {
+      "url": "stickers/pkm-aquapolis-lugia-149.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 56278,
+      "source": "C5-037-crystal-lugia-149-147.webp"
+    },
+    "pkm-destined-rivals-cynthias-garchomp-ex-232": {
+      "url": "stickers/pkm-destined-rivals-cynthias-garchomp-ex-232.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 58100,
+      "source": "C5-096-cynthia-s-garchomp-ex-232-182.webp"
+    },
+    "pkm-team-rocket-dark-blastoise-3": {
+      "url": "stickers/pkm-team-rocket-dark-blastoise-3.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 52432,
+      "source": "C5-020-dark-blastoise-3-82.webp"
+    },
+    "pkm-team-rocket-dark-dragonite-holo-5": {
+      "url": "stickers/pkm-team-rocket-dark-dragonite-holo-5.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48924,
+      "source": "C5-021-dark-dragonite-5-82.webp"
+    },
+    "pkm-team-rocket-dark-raichu-83": {
+      "url": "stickers/pkm-team-rocket-dark-raichu-83.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 47768,
+      "source": "C5-022-dark-raichu-83-82.webp"
+    },
+    "pkm-pop-series-5-espeon-gold-star-16": {
+      "url": "stickers/pkm-pop-series-5-espeon-gold-star-16.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 40484,
+      "source": "C5-043-espeon-gold-star-16-17.webp"
+    },
+    "pkm-jungle-flareon-3": {
+      "url": "stickers/pkm-jungle-flareon-3.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 43134,
+      "source": "C5-016-flareon-3-64.webp"
+    },
+    "pkm-team-up-gengar-and-mimikyu-gx-164": {
+      "url": "stickers/pkm-team-up-gengar-and-mimikyu-gx-164.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 54726,
+      "source": "C5-072-gengar-mimikyu-gx-164-181.webp"
+    },
+    "pkm-triumphant-gengar-94": {
+      "url": "stickers/pkm-triumphant-gengar-94.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 50126,
+      "source": "C5-049-gengar-prime-94-102.webp"
+    },
+    "pkm-fusion-strike-gengar-vmax-271": {
+      "url": "stickers/pkm-fusion-strike-gengar-vmax-271.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 65500,
+      "source": "C5-080-gengar-vmax-271-264.webp"
+    },
+    "pkm-lost-origin-giratina-vstar-212": {
+      "url": "stickers/pkm-lost-origin-giratina-vstar-212.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 60920,
+      "source": "C5-083-giratina-vstar-212-196.webp"
+    },
+    "pkm-base-set-gyarados-6": {
+      "url": "stickers/pkm-base-set-gyarados-6.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48880,
+      "source": "C5-012-gyarados-6-102.webp"
+    },
+    "pkm-jungle-jolteon-4": {
+      "url": "stickers/pkm-jungle-jolteon-4.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48270,
+      "source": "C5-015-jolteon-4-64.webp"
+    },
+    "pkm-team-up-latias-and-latios-gx-170": {
+      "url": "stickers/pkm-team-up-latias-and-latios-gx-170.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 58364,
+      "source": "C5-071-latias-latios-gx-170-181.webp"
+    },
+    "pkm-unseen-forces-lugia-ex-105": {
+      "url": "stickers/pkm-unseen-forces-lugia-ex-105.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 49456,
+      "source": "C5-047-lugia-ex-105-115.webp"
+    },
+    "pkm-silver-tempest-lugia-v-186": {
+      "url": "stickers/pkm-silver-tempest-lugia-v-186.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 49202,
+      "source": "C5-084-lugia-v-186-195.webp"
+    },
+    "pkm-flashfire-m-charizard-ex-107": {
+      "url": "stickers/pkm-flashfire-m-charizard-ex-107.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 70390,
+      "source": "C5-058-m-charizard-ex-107-106-mega-charizard-y.webp"
+    },
+    "pkm-flashfire-m-charizard-ex-108": {
+      "url": "stickers/pkm-flashfire-m-charizard-ex-108.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 77072,
+      "source": "C5-057-m-charizard-ex-108-106-mega-charizard-x.webp"
+    },
+    "pkm-phantom-forces-m-gengar-ex-121": {
+      "url": "stickers/pkm-phantom-forces-m-gengar-ex-121.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 60614,
+      "source": "C5-059-m-gengar-ex-121-119.webp"
+    },
+    "pkm-roaring-skies-m-rayquaza-ex-105": {
+      "url": "stickers/pkm-roaring-skies-m-rayquaza-ex-105.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 79808,
+      "source": "C5-060-m-rayquaza-ex-105-108.webp"
+    },
+    "pkm-paldea-evolved-magikarp-203": {
+      "url": "stickers/pkm-paldea-evolved-magikarp-203.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 101814,
+      "source": "C5-086-magikarp-203-193.webp"
+    },
+    "pkm-japanese-promo-mario-pikachu-294xy-p": {
+      "url": "stickers/pkm-japanese-promo-mario-pikachu-294xy-p.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 54004,
+      "source": "C5-066-mario-pikachu-294-xy-p.webp"
+    },
+    "pkm-phantasmal-flames-mega-charizard-x-ex-130": {
+      "url": "stickers/pkm-phantasmal-flames-mega-charizard-x-ex-130.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 29236,
+      "source": "C5-098-mega-charizard-x-ex-130-094.webp"
+    },
+    "pkm-ascended-heroes-mega-charizard-y-ex-294": {
+      "url": "stickers/pkm-ascended-heroes-mega-charizard-y-ex-294.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 29484,
+      "source": "C5-102-mega-charizard-y-ex-294-217.webp"
+    },
+    "pkm-ascended-heroes-mega-dragonite-ex-290": {
+      "url": "stickers/pkm-ascended-heroes-mega-dragonite-ex-290.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 78504,
+      "source": "C5-101-mega-dragonite-ex-290-217.webp"
+    },
+    "pkm-ascended-heroes-mega-gengar-ex-284": {
+      "url": "stickers/pkm-ascended-heroes-mega-gengar-ex-284.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 74872,
+      "source": "C5-099-mega-gengar-ex-284-217.webp"
+    },
+    "pkm-dragon-frontiers-mew-gold-star-101": {
+      "url": "stickers/pkm-dragon-frontiers-mew-gold-star-101.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 55738,
+      "source": "C5-045-mew-gold-star-101-101.webp"
+    },
+    "pkm-japanese-promo-mew-corocoro-151": {
+      "url": "stickers/pkm-japanese-promo-mew-corocoro-151.webp",
+      "width": 431,
+      "height": 600,
+      "bytes": 49040,
+      "source": "C5-035-mew-corocoro-glossy-promo-unnumbered-no-151.webp"
+    },
+    "pkm-base-set-mewtwo-10": {
+      "url": "stickers/pkm-base-set-mewtwo-10.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 42638,
+      "source": "C5-011-mewtwo-10-102.webp"
+    },
+    "pkm-next-destinies-mewtwo-ex-98": {
+      "url": "stickers/pkm-next-destinies-mewtwo-ex-98.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48068,
+      "source": "C5-054-mewtwo-ex-98-99.webp"
+    },
+    "pkm-team-up-pikachu-and-zekrom-gx-184": {
+      "url": "stickers/pkm-team-up-pikachu-and-zekrom-gx-184.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 58212,
+      "source": "C5-070-pikachu-zekrom-gx-184-181.webp"
+    },
+    "pkm-black-and-white-pikachu-115": {
+      "url": "stickers/pkm-black-and-white-pikachu-115.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 39446,
+      "source": "C5-053-pikachu-115-114.webp"
+    },
+    "pkm-base-set-pikachu-58": {
+      "url": "stickers/pkm-base-set-pikachu-58.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 41510,
+      "source": "C5-010-pikachu-58-102.webp"
+    },
+    "pkm-ascended-heroes-pikachu-ex-276": {
+      "url": "stickers/pkm-ascended-heroes-pikachu-ex-276.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 45346,
+      "source": "C5-100-pikachu-ex-276-217.webp"
+    },
+    "pkm-holon-phantoms-pikachu-gold-star-104": {
+      "url": "stickers/pkm-holon-phantoms-pikachu-gold-star-104.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 44474,
+      "source": "C5-046-pikachu-gold-star-104-110.webp"
+    },
+    "pkm-vivid-voltage-pikachu-vmax-188": {
+      "url": "stickers/pkm-vivid-voltage-pikachu-vmax-188.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 40470,
+      "source": "C5-076-pikachu-vmax-188-185.webp"
+    },
+    "pkm-japanese-promo-poncho-wearing-pikachu-207xy-p": {
+      "url": "stickers/pkm-japanese-promo-poncho-wearing-pikachu-207xy-p.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 55516,
+      "source": "C5-062-poncho-wearing-pikachu-mega-charizard-x-207-xy-p.webp"
+    },
+    "pkm-japanese-promo-poncho-wearing-pikachu-charizard-208xy-p": {
+      "url": "stickers/pkm-japanese-promo-poncho-wearing-pikachu-charizard-208xy-p.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 52844,
+      "source": "C5-063-poncho-wearing-pikachu-mega-charizard-y-208-xy-p.webp"
+    },
+    "pkm-japanese-promo-poncho-wearing-pikachu-230xy-p": {
+      "url": "stickers/pkm-japanese-promo-poncho-wearing-pikachu-230xy-p.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 61090,
+      "source": "C5-064-poncho-wearing-pikachu-rayquaza-230-xy-p.webp"
+    },
+    "pkm-japanese-promo-poncho-wearing-pikachu-231xy-p": {
+      "url": "stickers/pkm-japanese-promo-poncho-wearing-pikachu-231xy-p.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 54938,
+      "source": "C5-065-poncho-wearing-pikachu-shiny-rayquaza-231-xy-p.webp"
+    },
+    "pkm-dragons-exalted-rayquaza-ex-123": {
+      "url": "stickers/pkm-dragons-exalted-rayquaza-ex-123.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 68284,
+      "source": "C5-055-rayquaza-ex-123-124.webp"
+    },
+    "pkm-evolving-skies-rayquaza-vmax-218": {
+      "url": "stickers/pkm-evolving-skies-rayquaza-vmax-218.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 79330,
+      "source": "C5-079-rayquaza-vmax-218-203.webp"
+    },
+    "pkm-unbroken-bonds-reshiram-and-charizard-gx-194": {
+      "url": "stickers/pkm-unbroken-bonds-reshiram-and-charizard-gx-194.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 69984,
+      "source": "C5-073-reshiram-charizard-gx-194-214.webp"
+    },
+    "pkm-black-and-white-reshiram-113": {
+      "url": "stickers/pkm-black-and-white-reshiram-113.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 34184,
+      "source": "C5-051-reshiram-113-114.webp"
+    },
+    "pkm-gym-heroes-sabrinas-gengar-14": {
+      "url": "stickers/pkm-gym-heroes-sabrinas-gengar-14.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 53432,
+      "source": "C5-024-sabrina-s-gengar-14-132.webp"
+    },
+    "pkm-neo-revelation-shining-magikarp-66": {
+      "url": "stickers/pkm-neo-revelation-shining-magikarp-66.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 51174,
+      "source": "C5-030-shining-magikarp-66-64.webp"
+    },
+    "pkm-japanese-promo-shining-mew-corocoro-151": {
+      "url": "stickers/pkm-japanese-promo-shining-mew-corocoro-151.webp",
+      "width": 430,
+      "height": 600,
+      "bytes": 68542,
+      "source": "C5-034-shining-mew-corocoro-promo-unnumbered-no-151.webp"
+    },
+    "pkm-neo-destiny-shining-mewtwo-109": {
+      "url": "stickers/pkm-neo-destiny-shining-mewtwo-109.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 47504,
+      "source": "C5-032-shining-mewtwo-109-105.webp"
+    },
+    "pkm-neo-destiny-shining-tyranitar-113": {
+      "url": "stickers/pkm-neo-destiny-shining-tyranitar-113.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48960,
+      "source": "C5-033-shining-tyranitar-113-105.webp"
+    },
+    "pkm-paldean-fates-charizard-ex-234": {
+      "url": "stickers/pkm-paldean-fates-charizard-ex-234.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 87640,
+      "source": "C5-090-shiny-charizard-ex-234-091.webp"
+    },
+    "pkm-shining-fates-charizard-vmax-sv107": {
+      "url": "stickers/pkm-shining-fates-charizard-vmax-sv107.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 53826,
+      "source": "C5-077-shiny-charizard-vmax-sv107-sv122.webp"
+    },
+    "pkm-call-of-legends-lugia-sl7": {
+      "url": "stickers/pkm-call-of-legends-lugia-sl7.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 65304,
+      "source": "C5-050-shiny-lugia-sl7.webp"
+    },
+    "pkm-hidden-fates-umbreon-gx-sv69": {
+      "url": "stickers/pkm-hidden-fates-umbreon-gx-sv69.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 48476,
+      "source": "C5-069-shiny-umbreon-gx-sv69-sv94.webp"
+    },
+    "pkm-neo-genesis-typhlosion-17": {
+      "url": "stickers/pkm-neo-genesis-typhlosion-17.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 58610,
+      "source": "C5-026-typhlosion-17-111.webp"
+    },
+    "pkm-neo-discovery-umbreon-13": {
+      "url": "stickers/pkm-neo-discovery-umbreon-13.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 43972,
+      "source": "C5-027-umbreon-13-75.webp"
+    },
+    "pkm-fates-collide-umbreon-ex-119": {
+      "url": "stickers/pkm-fates-collide-umbreon-ex-119.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 47490,
+      "source": "C5-061-umbreon-ex-119-124.webp"
+    },
+    "pkm-pop-series-5-umbreon-gold-star-17": {
+      "url": "stickers/pkm-pop-series-5-umbreon-gold-star-17.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 35452,
+      "source": "C5-042-umbreon-gold-star-17-17.webp"
+    },
+    "pkm-jungle-vaporeon-12": {
+      "url": "stickers/pkm-jungle-vaporeon-12.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 52738,
+      "source": "C5-014-vaporeon-12-64.webp"
+    },
+    "pkm-base-set-venusaur-shadowless-15": {
+      "url": "stickers/pkm-base-set-venusaur-shadowless-15.webp",
+      "width": 412,
+      "height": 600,
+      "bytes": 44718,
+      "source": "03-venusaur-shadowless-15-sticker-1024.webp"
+    },
+    "pkm-base-set-venusaur-1st-edition-15": {
+      "url": "stickers/pkm-base-set-venusaur-1st-edition-15.webp",
+      "width": 444,
+      "height": 600,
+      "bytes": 43204,
+      "source": "C5-007-venusaur-1st-edition-shadowless-15-102.webp"
+    },
+    "pkm-black-and-white-zekrom-114": {
+      "url": "stickers/pkm-black-and-white-zekrom-114.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 52248,
+      "source": "C5-052-zekrom-114-114.webp"
+    },
+    "pkm-black-bolt-zekrom-ex-172": {
+      "url": "stickers/pkm-black-bolt-zekrom-ex-172.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 51832,
+      "source": "C5-097-zekrom-ex-172-086.webp"
+    },
+    "op-the-time-of-battle-borsalino-manga-op16-073": {
+      "url": "stickers/op-the-time-of-battle-borsalino-manga-op16-073.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 84486,
+      "source": "C6-033-borsalino-op16-073-manga-rare-sticker.webp"
+    },
+    "op-emperors-in-the-new-world-buggy-alternate-art-manga-op09-051": {
+      "url": "stickers/op-emperors-in-the-new-world-buggy-alternate-art-manga-op09-051.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 77394,
+      "source": "C6-013-buggy-op09-051-manga-rare-sticker.webp"
+    },
+    "op-worlds-strongest-warriors-charlotte-linlin-manga-op17-112": {
+      "url": "stickers/op-worlds-strongest-warriors-charlotte-linlin-manga-op17-112.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 70164,
+      "source": "C6-037-charlotte-linlin-op17-112-manga-rare-sticker.webp"
+    },
+    "op-azure-seas-seven-dracule-mihawk-manga-op14-119": {
+      "url": "stickers/op-azure-seas-seven-dracule-mihawk-manga-op14-119.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 77714,
+      "source": "C6-027-dracule-mihawk-op14-119-manga-rare-sticker.webp"
+    },
+    "op-worlds-strongest-warriors-edwardnewgate-manga-op17-005": {
+      "url": "stickers/op-worlds-strongest-warriors-edwardnewgate-manga-op17-005.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 53126,
+      "source": "C6-034-edward-newgate-op17-005-manga-rare-sticker.webp"
+    },
+    "op-adventure-on-kamis-island-enel-alternate-art-manga-op15-118": {
+      "url": "stickers/op-adventure-on-kamis-island-enel-alternate-art-manga-op15-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 80018,
+      "source": "C6-030-enel-op15-118-manga-rare-sticker.webp"
+    },
+    "op-awakening-of-the-new-era-eustasscaptainkid-alternate-art-manga-op05-074": {
+      "url": "stickers/op-awakening-of-the-new-era-eustasscaptainkid-alternate-art-manga-op05-074.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 72978,
+      "source": "C6-006-eustass-captain-kid-op05-074-manga-rare-sticker.webp"
+    },
+    "op-worlds-strongest-warriors-kaido-manga-op17-062": {
+      "url": "stickers/op-worlds-strongest-warriors-kaido-manga-op17-062.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 62138,
+      "source": "C6-036-kaido-op17-062-manga-rare-sticker.webp"
+    },
+    "op-extra-booster-eb04-koby-manga-eb04-044": {
+      "url": "stickers/op-extra-booster-eb04-koby-manga-eb04-044.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 81366,
+      "source": "C6-029-koby-eb04-044-manga-rare-sticker.webp"
+    },
+    "op-the-time-of-battle-kuzan-manga-op16-063": {
+      "url": "stickers/op-the-time-of-battle-kuzan-manga-op16-063.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 73972,
+      "source": "C6-031-kuzan-op16-063-manga-rare-sticker.webp"
+    },
+    "op-extra-booster-anime-25th-collection-monkeydluffy-manga-eb02-061": {
+      "url": "stickers/op-extra-booster-anime-25th-collection-monkeydluffy-manga-eb02-061.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 69402,
+      "source": "C6-018-monkey-d-luffy-eb02-061-manga-rare-sticker.webp"
+    },
+    "op-fist-of-divine-speed-monkeydluffy-sp-gold-op05-119": {
+      "url": "stickers/op-fist-of-divine-speed-monkeydluffy-sp-gold-op05-119.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 78254,
+      "source": "C6-049-monkey-d-luffy-op05-119-sp-gold-op-11-sticker.webp"
+    },
+    "op-emperors-in-the-new-world-monkeydluffy-manga-op09-119": {
+      "url": "stickers/op-emperors-in-the-new-world-monkeydluffy-manga-op09-119.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 78834,
+      "source": "C6-016-monkey-d-luffy-op09-119-manga-rare-sticker.webp"
+    },
+    "op-carrying-on-his-will-monkeydluffy-red-manga-op13-118": {
+      "url": "stickers/op-carrying-on-his-will-monkeydluffy-red-manga-op13-118.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 74048,
+      "source": "C6-024-monkey-d-luffy-op13-118-red-super-alt-art-manga-sticker.webp"
+    },
+    "op-starter-deck-1-straw-hat-crew-monkeydluffy-anniversary-signature-st01-012": {
+      "url": "stickers/op-starter-deck-1-straw-hat-crew-monkeydluffy-anniversary-signature-st01-012.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 76310,
+      "source": "C6-042-monkey-d-luffy-st01-012-oda-gold-stamped-signature-sticker.webp"
+    },
+    "op-romance-dawn-nami-manga-op01-016": {
+      "url": "stickers/op-romance-dawn-nami-manga-op01-016.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 71672,
+      "source": "C6-040-nami-op01-016-manga-rare-prb-01-sticker.webp"
+    },
+    "op-dominance-of-god-nico-robin-manga-op18-031": {
+      "url": "stickers/op-dominance-of-god-nico-robin-manga-op18-031.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 63196,
+      "source": "C6-039-nico-robin-op18-031-manga-rare-sticker.webp"
+    },
+    "op-500-years-in-the-future-portgasdace-top-prize-op07-119": {
+      "url": "stickers/op-500-years-in-the-future-portgasdace-top-prize-op07-119.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 62564,
+      "source": "C6-047-portgas-d-ace-op07-119-serial-numbered-promo-sticker.webp"
+    },
+    "op-carrying-on-his-will-portgasdace-red-manga-op13-119": {
+      "url": "stickers/op-carrying-on-his-will-portgasdace-red-manga-op13-119.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 73600,
+      "source": "C6-025-portgas-d-ace-op13-119-red-super-alt-art-manga-sticker.webp"
+    },
+    "op-carrying-on-his-will-portgasdace-manga-op13-119": {
+      "url": "stickers/op-carrying-on-his-will-portgasdace-manga-op13-119.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 75276,
+      "source": "C6-022-portgas-d-ace-op13-119-super-alt-art-manga-sticker.webp"
+    },
+    "op-carrying-on-his-will-sabo-red-manga-op13-120": {
+      "url": "stickers/op-carrying-on-his-will-sabo-red-manga-op13-120.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 65242,
+      "source": "C6-026-sabo-op13-120-red-super-alt-art-manga-sticker.webp"
+    },
+    "op-carrying-on-his-will-sabo-manga-op13-120": {
+      "url": "stickers/op-carrying-on-his-will-sabo-manga-op13-120.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 71262,
+      "source": "C6-023-sabo-op13-120-super-alt-art-manga-sticker.webp"
+    },
+    "op-the-time-of-battle-sakazuki-manga-op16-065": {
+      "url": "stickers/op-the-time-of-battle-sakazuki-manga-op16-065.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 80490,
+      "source": "C6-032-sakazuki-op16-065-manga-rare-sticker.webp"
+    },
+    "op-premium-booster-2-sanji-manga-op06-119": {
+      "url": "stickers/op-premium-booster-2-sanji-manga-op06-119.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 72908,
+      "source": "C6-041-sanji-op06-119-manga-rare-prb-02-sticker.webp"
+    },
+    "op-carrying-on-his-will-shanks-gold-op09-004": {
+      "url": "stickers/op-carrying-on-his-will-shanks-gold-op09-004.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 56622,
+      "source": "C6-050-shanks-op09-004-sp-gold-op-13-sticker.webp"
+    },
+    "op-worlds-strongest-warriors-shanks-manga-op17-022": {
+      "url": "stickers/op-worlds-strongest-warriors-shanks-manga-op17-022.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 56976,
+      "source": "C6-035-shanks-op17-022-manga-rare-sticker.webp"
+    },
+    "op-extra-booster-heroines-edition-vol-2-shirahoshi-manga-eb05-014": {
+      "url": "stickers/op-extra-booster-heroines-edition-vol-2-shirahoshi-manga-eb05-014.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 77118,
+      "source": "C6-038-shirahoshi-eb05-014-manga-rare-sticker.webp"
+    },
+    "op-extra-booster-memorial-collection-tony-tonychopper-alternate-art-manga-eb01-006": {
+      "url": "stickers/op-extra-booster-memorial-collection-tony-tonychopper-alternate-art-manga-eb01-006.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 71108,
+      "source": "C6-009-tony-tony-chopper-eb01-006-manga-rare-sticker.webp"
+    },
+    "op-awakening-of-the-new-era-trafalgar-law-alternate-art-manga-op05-069": {
+      "url": "stickers/op-awakening-of-the-new-era-trafalgar-law-alternate-art-manga-op05-069.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 68408,
+      "source": "C6-005-trafalgar-law-op05-069-manga-rare-sticker.webp"
+    },
+    "op-extra-booster-heroines-edition-uta-manga-eb03-061": {
+      "url": "stickers/op-extra-booster-heroines-edition-uta-manga-eb03-061.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 83348,
+      "source": "C6-028-uta-eb03-061-manga-rare-sticker.webp"
+    },
+    "spt-baseball-2017-topps-aaron-judge-287": {
+      "url": "stickers/spt-baseball-2017-topps-aaron-judge-287.webp",
+      "width": 445,
+      "height": 600,
+      "bytes": 41384,
+      "source": "S64-aaron-judge-2017-sticker.webp"
+    },
+    "spt-football-2005-topps-chrome-aaron-rodgers-190": {
+      "url": "stickers/spt-football-2005-topps-chrome-aaron-rodgers-190.webp",
+      "width": 441,
+      "height": 600,
+      "bytes": 16312,
+      "source": "S39-aaron-rodgers-2005-sticker.webp"
+    },
+    "spt-baseball-2001-topps-traded-albert-pujols-t247": {
+      "url": "stickers/spt-baseball-2001-topps-traded-albert-pujols-t247.webp",
+      "width": 469,
+      "height": 600,
+      "bytes": 53320,
+      "source": "S62-albert-pujols-2001-sticker.webp"
+    },
+    "spt-basketball-1996-topps-chrome-allen-iverson-171": {
+      "url": "stickers/spt-basketball-1996-topps-chrome-allen-iverson-171.webp",
+      "width": 451,
+      "height": 600,
+      "bytes": 67438,
+      "source": "S09-allen-iverson-1996-sticker.webp"
+    },
+    "spt-basketball-2020-panini-prizm-anthony-edwards-258": {
+      "url": "stickers/spt-basketball-2020-panini-prizm-anthony-edwards-258.webp",
+      "width": 440,
+      "height": 600,
+      "bytes": 47250,
+      "source": "S15-anthony-edwards-2020-sticker.webp"
+    },
+    "spt-baseball-1933-goudey-babe-ruth-53": {
+      "url": "stickers/spt-baseball-1933-goudey-babe-ruth-53.webp",
+      "width": 473,
+      "height": 600,
+      "bytes": 37792,
+      "source": "S51-babe-ruth-1933-sticker.webp"
+    },
+    "spt-baseball-1986-topps-traded-barry-bonds-11t": {
+      "url": "stickers/spt-baseball-1986-topps-traded-barry-bonds-11t.webp",
+      "width": 468,
+      "height": 600,
+      "bytes": 31480,
+      "source": "S59-barry-bonds-1986-sticker.webp"
+    },
+    "spt-football-1989-panini-score-barry-sanders-257": {
+      "url": "stickers/spt-football-1989-panini-score-barry-sanders-257.webp",
+      "width": 464,
+      "height": 600,
+      "bytes": 33794,
+      "source": "S33-barry-sanders-1989-sticker.webp"
+    },
+    "spt-basketball-1957-topps-bill-russell-77": {
+      "url": "stickers/spt-basketball-1957-topps-bill-russell-77.webp",
+      "width": 456,
+      "height": 600,
+      "bytes": 61312,
+      "source": "S19-bill-russell-1957-sticker.webp"
+    },
+    "spt-baseball-2022-topps-update-bobby-witt-jr-us100": {
+      "url": "stickers/spt-baseball-2022-topps-update-bobby-witt-jr-us100.webp",
+      "width": 413,
+      "height": 600,
+      "bytes": 55316,
+      "source": "S67-bobby-witt-jr-2022-sticker.webp"
+    },
+    "spt-football-1991-stadium-club-brett-favre-94": {
+      "url": "stickers/spt-football-1991-stadium-club-brett-favre-94.webp",
+      "width": 441,
+      "height": 600,
+      "bytes": 44950,
+      "source": "S38-brett-favre-1991-sticker.webp"
+    },
+    "spt-baseball-2012-topps-update-bryce-harper-us183": {
+      "url": "stickers/spt-baseball-2012-topps-update-bryce-harper-us183.webp",
+      "width": 422,
+      "height": 600,
+      "bytes": 34386,
+      "source": "S63-bryce-harper-2012-sticker.webp"
+    },
+    "spt-football-2023-panini-prizm-c-j-stroud-339": {
+      "url": "stickers/spt-football-2023-panini-prizm-c-j-stroud-339.webp",
+      "width": 426,
+      "height": 600,
+      "bytes": 50058,
+      "source": "S30-c-j-stroud-2023-sticker.webp"
+    },
+    "spt-basketball-2024-panini-prizm-wnba-caitlin-clark-145": {
+      "url": "stickers/spt-basketball-2024-panini-prizm-wnba-caitlin-clark-145.webp",
+      "width": 397,
+      "height": 600,
+      "bytes": 28582,
+      "source": "S22-caitlin-clark-2024-sticker.webp"
+    },
+    "spt-baseball-1982-topps-traded-cal-ripken-jr-98t": {
+      "url": "stickers/spt-baseball-1982-topps-traded-cal-ripken-jr-98t.webp",
+      "width": 464,
+      "height": 600,
+      "bytes": 17584,
+      "source": "S56-cal-ripken-jr-1982-sticker.webp"
+    },
+    "spt-basketball-1986-fleer-charles-barkley-7": {
+      "url": "stickers/spt-basketball-1986-fleer-charles-barkley-7.webp",
+      "width": 440,
+      "height": 600,
+      "bytes": 53314,
+      "source": "S21-charles-barkley-1986-sticker.webp"
+    },
+    "spt-f1-2020-topps-chrome-formula-1-charles-leclerc-4": {
+      "url": "stickers/spt-f1-2020-topps-chrome-formula-1-charles-leclerc-4.webp",
+      "width": 443,
+      "height": 600,
+      "bytes": 24142,
+      "source": "S80-charles-leclerc-2020-sticker.webp"
+    },
+    "spt-football-2021-panini-national-treasures-rookie-material-signature-chuba-hubbard-rms-ch": {
+      "url": "stickers/spt-football-2021-panini-national-treasures-rookie-material-signature-chuba-hubbard-rms-ch.webp",
+      "width": 404,
+      "height": 600,
+      "bytes": 50594,
+      "source": "B10-patch-hubbard-sticker.png"
+    },
+    "spt-soccer-2002-panini-sports-mega-craques-cristiano-ronaldo-137": {
+      "url": "stickers/spt-soccer-2002-panini-sports-mega-craques-cristiano-ronaldo-137.webp",
+      "width": 478,
+      "height": 600,
+      "bytes": 38574,
+      "source": "S2-2002-03-panini-mega-craques-137-cristiano-ronaldo-sticker.png"
+    },
+    "spt-soccer-1996-merlins-premier-gold-david-beckham-92": {
+      "url": "stickers/spt-soccer-1996-merlins-premier-gold-david-beckham-92.webp",
+      "width": 506,
+      "height": 600,
+      "bytes": 37880,
+      "source": "S75-david-beckham-1997-sticker.webp"
+    },
+    "spt-baseball-1993-sp-derek-jeter-foil-279": {
+      "url": "stickers/spt-baseball-1993-sp-derek-jeter-foil-279.webp",
+      "width": 465,
+      "height": 600,
+      "bytes": 14594,
+      "source": "S60-derek-jeter-1993-sticker.webp"
+    },
+    "spt-soccer-1979-panini-calciatori-maradona-312": {
+      "url": "stickers/spt-soccer-1979-panini-calciatori-maradona-312.webp",
+      "width": 482,
+      "height": 600,
+      "bytes": 26022,
+      "source": "S73-diego-maradona-1979-sticker.webp"
+    },
+    "spt-basketball-1998-topps-chrome-dirk-nowitzki-154": {
+      "url": "stickers/spt-basketball-1998-topps-chrome-dirk-nowitzki-154.webp",
+      "width": 398,
+      "height": 600,
+      "bytes": 34780,
+      "source": "S12-dirk-nowitzki-1998-sticker.webp"
+    },
+    "spt-baseball-1984-donruss-don-mattingly-248": {
+      "url": "stickers/spt-baseball-1984-donruss-don-mattingly-248.webp",
+      "width": 467,
+      "height": 600,
+      "bytes": 20526,
+      "source": "S58-don-mattingly-1984-sticker.webp"
+    },
+    "spt-baseball-1975-topps-george-brett-228": {
+      "url": "stickers/spt-baseball-1975-topps-george-brett-228.webp",
+      "width": 465,
+      "height": 600,
+      "bytes": 33810,
+      "source": "S55-george-brett-1975-sticker.webp"
+    },
+    "spt-baseball-1959-topps-hank-aaron-380": {
+      "url": "stickers/spt-baseball-1959-topps-hank-aaron-380.webp",
+      "width": 421,
+      "height": 600,
+      "bytes": 37212,
+      "source": "S48-hank-aaron-1954-sticker.webp"
+    },
+    "spt-baseball-2001-upper-deck-ichiro-271": {
+      "url": "stickers/spt-baseball-2001-upper-deck-ichiro-271.webp",
+      "width": 471,
+      "height": 600,
+      "bytes": 51762,
+      "source": "S61-ichiro-suzuki-2001-sticker.webp"
+    },
+    "spt-football-2021-panini-prizm-jamarr-chase-337": {
+      "url": "stickers/spt-football-2021-panini-prizm-jamarr-chase-337.webp",
+      "width": 452,
+      "height": 600,
+      "bytes": 33648,
+      "source": "S42-ja-marr-chase-2021-sticker.webp"
+    },
+    "spt-baseball-1952-topps-jackie-robinson-312": {
+      "url": "stickers/spt-baseball-1952-topps-jackie-robinson-312.webp",
+      "width": 452,
+      "height": 600,
+      "bytes": 28864,
+      "source": "S50-jackie-robinson-1952-sticker.webp"
+    },
+    "spt-football-2024-panini-prizm-jayden-daniels-347": {
+      "url": "stickers/spt-football-2024-panini-prizm-jayden-daniels-347.webp",
+      "width": 433,
+      "height": 600,
+      "bytes": 29638,
+      "source": "S31-jayden-daniels-2024-sticker.webp"
+    },
+    "spt-basketball-2017-panini-prizm-jayson-tatum-16": {
+      "url": "stickers/spt-basketball-2017-panini-prizm-jayson-tatum-16.webp",
+      "width": 452,
+      "height": 600,
+      "bytes": 52228,
+      "source": "S14-jayson-tatum-2017-sticker.webp"
+    },
+    "spt-football-1986-topps-jerry-rice-161": {
+      "url": "stickers/spt-football-1986-topps-jerry-rice-161.webp",
+      "width": 438,
+      "height": 600,
+      "bytes": 42826,
+      "source": "S32-jerry-rice-1986-sticker.webp"
+    },
+    "spt-football-1958-topps-jim-brown-62": {
+      "url": "stickers/spt-football-1958-topps-jim-brown-62.webp",
+      "width": 427,
+      "height": 600,
+      "bytes": 27042,
+      "source": "S35-jim-brown-1958-sticker.webp"
+    },
+    "spt-football-2020-panini-prizm-joe-burrow-307": {
+      "url": "stickers/spt-football-2020-panini-prizm-joe-burrow-307.webp",
+      "width": 433,
+      "height": 584,
+      "bytes": 19672,
+      "source": "S27-joe-burrow-2020-sticker.webp"
+    },
+    "spt-football-1981-topps-joe-montana-216": {
+      "url": "stickers/spt-football-1981-topps-joe-montana-216.webp",
       "width": 409,
-      "height": 512,
-      "bytes": 36856,
-      "source": "07-1952-topps-311-mickey-mantle-sticker.png"
+      "height": 572,
+      "bytes": 23748,
+      "source": "S24-joe-montana-1981-sticker.webp"
+    },
+    "spt-football-1965-topps-joe-namath-122": {
+      "url": "stickers/spt-football-1965-topps-joe-namath-122.webp",
+      "width": 338,
+      "height": 600,
+      "bytes": 25932,
+      "source": "S37-joe-namath-1965-sticker.webp"
+    },
+    "spt-football-1957-topps-john-unitas-138": {
+      "url": "stickers/spt-football-1957-topps-john-unitas-138.webp",
+      "width": 600,
+      "height": 435,
+      "bytes": 26752,
+      "source": "S36-johnny-unitas-1957-sticker.webp"
+    },
+    "spt-football-2018-panini-prizm-josh-allen-205": {
+      "url": "stickers/spt-football-2018-panini-prizm-josh-allen-205.webp",
+      "width": 507,
+      "height": 600,
+      "bytes": 55256,
+      "source": "S26-josh-allen-2018-sticker.webp"
+    },
+    "spt-baseball-2018-topps-update-juan-soto-us300": {
+      "url": "stickers/spt-baseball-2018-topps-update-juan-soto-us300.webp",
+      "width": 467,
+      "height": 600,
+      "bytes": 35726,
+      "source": "S65-juan-soto-2018-sticker.webp"
+    },
+    "spt-soccer-2020-topps-chrome-bundesliga-jude-bellingham-31": {
+      "url": "stickers/spt-soccer-2020-topps-chrome-bundesliga-jude-bellingham-31.webp",
+      "width": 422,
+      "height": 600,
+      "bytes": 35048,
+      "source": "S76-jude-bellingham-2020-sticker.webp"
+    },
+    "spt-basketball-1972-topps-julius-erving-195": {
+      "url": "stickers/spt-basketball-1972-topps-julius-erving-195.webp",
+      "width": 452,
+      "height": 600,
+      "bytes": 32072,
+      "source": "S20-julius-erving-1972-sticker.webp"
+    },
+    "spt-football-2020-panini-prizm-justin-herbert-325": {
+      "url": "stickers/spt-football-2020-panini-prizm-justin-herbert-325.webp",
+      "width": 461,
+      "height": 600,
+      "bytes": 34150,
+      "source": "S28-justin-herbert-2020-sticker.webp"
+    },
+    "spt-football-2020-panini-prizm-justin-jefferson-398": {
+      "url": "stickers/spt-football-2020-panini-prizm-justin-jefferson-398.webp",
+      "width": 452,
+      "height": 600,
+      "bytes": 39412,
+      "source": "S41-justin-jefferson-2020-sticker.webp"
+    },
+    "spt-basketball-1969-topps-lew-alcindor-25": {
+      "url": "stickers/spt-basketball-1969-topps-lew-alcindor-25.webp",
+      "width": 329,
+      "height": 600,
+      "bytes": 25998,
+      "source": "S17-kareem-abdul-jabbar-1969-sticker.webp"
+    },
+    "spt-basketball-1995-finest-kevin-garnett-115": {
+      "url": "stickers/spt-basketball-1995-finest-kevin-garnett-115.webp",
+      "width": 438,
+      "height": 600,
+      "bytes": 37316,
+      "source": "S11-kevin-garnett-1995-sticker.webp"
+    },
+    "spt-f1-2025-topps-chrome-formula-1-kimi-antonelli-8": {
+      "url": "stickers/spt-f1-2025-topps-chrome-formula-1-kimi-antonelli-8.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 44608,
+      "source": "S7-2025-topps-chrome-formula-1-8-kimi-antonelli-rookie-sticker.png"
+    },
+    "spt-football-2018-panini-prizm-lamar-jackson-212": {
+      "url": "stickers/spt-football-2018-panini-prizm-lamar-jackson-212.webp",
+      "width": 432,
+      "height": 600,
+      "bytes": 52266,
+      "source": "S29-lamar-jackson-2018-sticker.webp"
+    },
+    "spt-f1-2020-topps-chrome-formula-1-lando-norris-7": {
+      "url": "stickers/spt-f1-2020-topps-chrome-formula-1-lando-norris-7.webp",
+      "width": 438,
+      "height": 600,
+      "bytes": 32272,
+      "source": "S81-lando-norris-2020-sticker.webp"
+    },
+    "spt-basketball-1980-topps-larry-bird-julius-erving-magic-johnson-34-139-174": {
+      "url": "stickers/spt-basketball-1980-topps-larry-bird-julius-erving-magic-johnson-34-139-174.webp",
+      "width": 600,
+      "height": 460,
+      "bytes": 43996,
+      "source": "S16-larry-bird-magic-johnson-1980-sticker.webp"
+    },
+    "spt-soccer-2004-panini-sports-mega-cracks-lionel-messi-71": {
+      "url": "stickers/spt-soccer-2004-panini-sports-mega-cracks-lionel-messi-71.webp",
+      "width": 448,
+      "height": 600,
+      "bytes": 34736,
+      "source": "S69-lionel-messi-2004-sticker.webp"
+    },
+    "spt-basketball-1984-star-michael-jordan-288": {
+      "url": "stickers/spt-basketball-1984-star-michael-jordan-288.webp",
+      "width": 445,
+      "height": 600,
+      "bytes": 36718,
+      "source": "S02-michael-jordan-1984-sticker.webp"
+    },
+    "spt-basketball-2015-panini-prizm-nikola-jokic-335": {
+      "url": "stickers/spt-basketball-2015-panini-prizm-nikola-jokic-335.webp",
+      "width": 507,
+      "height": 600,
+      "bytes": 42832,
+      "source": "S13-nikola-jokic-2015-sticker.webp"
+    },
+    "spt-baseball-1968-topps-mets-rookie-stars-nolan-ryan-177": {
+      "url": "stickers/spt-baseball-1968-topps-mets-rookie-stars-nolan-ryan-177.webp",
+      "width": 455,
+      "height": 600,
+      "bytes": 43264,
+      "source": "S53-nolan-ryan-1968-sticker.webp"
+    },
+    "spt-baseball-2024-topps-update-paul-skenes-us100": {
+      "url": "stickers/spt-baseball-2024-topps-update-paul-skenes-us100.webp",
+      "width": 446,
+      "height": 600,
+      "bytes": 18992,
+      "source": "S47-paul-skenes-2024-sticker.webp"
+    },
+    "spt-soccer-1958-alifabolaget-pele-635": {
+      "url": "stickers/spt-soccer-1958-alifabolaget-pele-635.webp",
+      "width": 487,
+      "height": 600,
+      "bytes": 19522,
+      "source": "S68-pele-1958-sticker.webp"
+    },
+    "spt-baseball-1963-topps-pedro-gonzalez-ken-mcmullen-pete-rose-al-weis-537": {
+      "url": "stickers/spt-baseball-1963-topps-pedro-gonzalez-ken-mcmullen-pete-rose-al-weis-537.webp",
+      "width": 457,
+      "height": 600,
+      "bytes": 32088,
+      "source": "S54-pete-rose-1963-sticker.webp"
+    },
+    "spt-football-1998-topps-chrome-peyton-manning-165": {
+      "url": "stickers/spt-football-1998-topps-chrome-peyton-manning-165.webp",
+      "width": 456,
+      "height": 600,
+      "bytes": 35320,
+      "source": "S25-peyton-manning-1998-sticker.webp"
+    },
+    "spt-football-1998-topps-chrome-randy-moss-35": {
+      "url": "stickers/spt-football-1998-topps-chrome-randy-moss-35.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 25294,
+      "source": "S40-randy-moss-1998-sticker.webp"
+    },
+    "spt-baseball-2018-topps-update-ronald-acuna-jr-us250": {
+      "url": "stickers/spt-baseball-2018-topps-update-ronald-acuna-jr-us250.webp",
+      "width": 434,
+      "height": 600,
+      "bytes": 36404,
+      "source": "S66-ronald-acuna-jr-2018-sticker.webp"
+    },
+    "spt-basketball-1992-upper-deck-shaquille-oneal-1": {
+      "url": "stickers/spt-basketball-1992-upper-deck-shaquille-oneal-1.webp",
+      "width": 442,
+      "height": 600,
+      "bytes": 29028,
+      "source": "S08-shaquille-o-neal-1992-sticker.webp"
+    },
+    "spt-baseball-2013-bbm-1st-version-shohei-ohtani-183": {
+      "url": "stickers/spt-baseball-2013-bbm-1st-version-shohei-ohtani-183.webp",
+      "width": 336,
+      "height": 600,
+      "bytes": 18102,
+      "source": "B03-bbm-ohtani-sticker.png"
+    },
+    "spt-baseball-1983-topps-tony-gwynn-482": {
+      "url": "stickers/spt-baseball-1983-topps-tony-gwynn-482.webp",
+      "width": 492,
+      "height": 600,
+      "bytes": 28188,
+      "source": "S57-tony-gwynn-1982-sticker.webp"
+    },
+    "spt-basketball-2023-topps-chrome-victor-wembanyama-1": {
+      "url": "stickers/spt-basketball-2023-topps-chrome-victor-wembanyama-1.webp",
+      "width": 448,
+      "height": 600,
+      "bytes": 26698,
+      "source": "S05-victor-wembanyama-2023-sticker.webp"
+    },
+    "spt-football-1976-topps-walter-payton-148": {
+      "url": "stickers/spt-football-1976-topps-walter-payton-148.webp",
+      "width": 432,
+      "height": 600,
+      "bytes": 36848,
+      "source": "S34-walter-payton-1976-sticker.webp"
+    },
+    "spt-hockey-1979-o-pee-chee-wayne-gretzky-18": {
+      "url": "stickers/spt-hockey-1979-o-pee-chee-wayne-gretzky-18.webp",
+      "width": 499,
+      "height": 600,
+      "bytes": 36700,
+      "source": "08-1979-80-o-pee-chee-18-wayne-gretzky-sticker.png"
+    },
+    "spt-baseball-1952-topps-willie-mays-261": {
+      "url": "stickers/spt-baseball-1952-topps-willie-mays-261.webp",
+      "width": 414,
+      "height": 580,
+      "bytes": 38480,
+      "source": "01-willie-mays-1952-topps-261-sticker.webp"
+    },
+    "spt-basketball-1961-fleer-wilt-chamberlain-8": {
+      "url": "stickers/spt-basketball-1961-fleer-wilt-chamberlain-8.webp",
+      "width": 433,
+      "height": 600,
+      "bytes": 24894,
+      "source": "S18-wilt-chamberlain-1961-sticker.webp"
+    },
+    "pkm-base-booster-pack": {
+      "url": "stickers/pkm-base-booster-pack.webp",
+      "width": 359,
+      "height": 596,
+      "bytes": 46424,
+      "source": "C1-49-base-set-unlimited-booster-pack-sticker.webp"
+    },
+    "pkm-evolving-skies-booster-box": {
+      "url": "stickers/pkm-evolving-skies-booster-box.webp",
+      "width": 599,
+      "height": 600,
+      "bytes": 67370,
+      "source": "C2-16-evolving-skies-booster-box-sticker.webp"
+    },
+    "pkm-151-etb": {
+      "url": "stickers/pkm-151-etb.webp",
+      "width": 600,
+      "height": 503,
+      "bytes": 41352,
+      "source": "V02-151-elite-trainer-box-sticker.png"
+    },
+    "pkm-151-upc": {
+      "url": "stickers/pkm-151-upc.webp",
+      "width": 600,
+      "height": 435,
+      "bytes": 31720,
+      "source": "V04-151-ultra-premium-collection-sticker.png"
+    },
+    "op-op01-booster-pack": {
+      "url": "stickers/op-op01-booster-pack.webp",
+      "width": 375,
+      "height": 600,
+      "bytes": 47024,
+      "source": "C3-025-op-01-romance-dawn-english-single-booster-pack-sticker.webp"
+    },
+    "op-op05-booster-box": {
+      "url": "stickers/op-op05-booster-box.webp",
+      "width": 600,
+      "height": 438,
+      "bytes": 46714,
+      "source": "C3-005-op-05-awakening-of-the-new-era-english-booster-box-sticker.webp"
+    },
+    "op-op09-booster-box": {
+      "url": "stickers/op-op09-booster-box.webp",
+      "width": 600,
+      "height": 432,
+      "bytes": 42636,
+      "source": "C3-009-op-09-emperors-in-the-new-world-english-booster-box-sticker.webp"
+    },
+    "op-op13-booster-box": {
+      "url": "stickers/op-op13-booster-box.webp",
+      "width": 600,
+      "height": 523,
+      "bytes": 36800,
+      "source": "C3-013-op-13-carrying-on-his-will-english-booster-box-sticker.webp"
+    },
+    "spt-1986-fleer-basketball-wax-box": {
+      "url": "stickers/spt-1986-fleer-basketball-wax-box.webp",
+      "width": 600,
+      "height": 435,
+      "bytes": 50830,
+      "source": "S001-1986-87-fleer-basketball-wax-box-sticker.webp"
+    },
+    "spt-2003-topps-chrome-basketball-hobby-box": {
+      "url": "stickers/spt-2003-topps-chrome-basketball-hobby-box.webp",
+      "width": 600,
+      "height": 544,
+      "bytes": 37890,
+      "source": "S009-2003-04-topps-chrome-basketball-hobby-box-sticker.webp"
+    },
+    "spt-2024-topps-chrome-f1-hobby-box": {
+      "url": "stickers/spt-2024-topps-chrome-f1-hobby-box.webp",
+      "width": 600,
+      "height": 523,
+      "bytes": 59572,
+      "source": "S048-2024-topps-chrome-formula-1-hobby-box-sticker.webp"
+    },
+    "pkm-fossil-booster-pack": {
+      "url": "stickers/pkm-fossil-booster-pack.webp",
+      "width": 361,
+      "height": 600,
+      "bytes": 39838,
+      "source": "C1-51-fossil-booster-pack-sticker.webp"
+    },
+    "pkm-jungle-booster-box": {
+      "url": "stickers/pkm-jungle-booster-box.webp",
+      "width": 600,
+      "height": 519,
+      "bytes": 46478,
+      "source": "C1-03-jungle-booster-box-sticker.webp"
+    },
+    "op-500-years-in-the-future-booster-box": {
+      "url": "stickers/op-500-years-in-the-future-booster-box.webp",
+      "width": 600,
+      "height": 403,
+      "bytes": 32828,
+      "source": "C3-007-op-07-500-years-in-the-future-english-booster-box-sticker.webp"
+    },
+    "op-azure-seas-seven-booster-box": {
+      "url": "stickers/op-azure-seas-seven-booster-box.webp",
+      "width": 600,
+      "height": 415,
+      "bytes": 37022,
+      "source": "C3-014-op-14-the-azure-sea-s-seven-english-booster-box-sticker.webp"
+    },
+    "op-fist-of-divine-speed-booster-box": {
+      "url": "stickers/op-fist-of-divine-speed-booster-box.webp",
+      "width": 600,
+      "height": 433,
+      "bytes": 53682,
+      "source": "C3-011-op-11-a-fist-of-divine-speed-english-booster-box-sticker.webp"
+    },
+    "op-japanese-carrying-on-his-will-booster-box": {
+      "url": "stickers/op-japanese-carrying-on-his-will-booster-box.webp",
+      "width": 375,
+      "height": 600,
+      "bytes": 43346,
+      "source": "C3-024-op-13-carrying-on-his-will-japanese-booster-box-sticker.webp"
+    },
+    "op-japanese-emperors-in-the-new-world-booster-box": {
+      "url": "stickers/op-japanese-emperors-in-the-new-world-booster-box.webp",
+      "width": 369,
+      "height": 600,
+      "bytes": 56114,
+      "source": "C3-023-op-09-emperors-in-the-new-world-japanese-booster-box-sticker.webp"
+    },
+    "op-japanese-paramount-war-booster-box": {
+      "url": "stickers/op-japanese-paramount-war-booster-box.webp",
+      "width": 367,
+      "height": 600,
+      "bytes": 52976,
+      "source": "C3-020-op-02-paramount-war-japanese-booster-box-sticker.webp"
+    },
+    "op-japanese-romance-dawn-booster-box": {
+      "url": "stickers/op-japanese-romance-dawn-booster-box.webp",
+      "width": 367,
+      "height": 600,
+      "bytes": 48112,
+      "source": "C3-019-op-01-romance-dawn-japanese-booster-box-sticker.webp"
+    },
+    "op-kingdoms-of-intrigue-booster-box": {
+      "url": "stickers/op-kingdoms-of-intrigue-booster-box.webp",
+      "width": 600,
+      "height": 489,
+      "bytes": 48942,
+      "source": "C3-004-op-04-kingdoms-of-intrigue-english-booster-box-sticker.webp"
+    },
+    "op-legacy-of-the-master-booster-box": {
+      "url": "stickers/op-legacy-of-the-master-booster-box.webp",
+      "width": 600,
+      "height": 463,
+      "bytes": 36776,
+      "source": "C3-012-op-12-legacy-of-the-master-english-booster-box-sticker.webp"
+    },
+    "op-paramount-war-booster-box": {
+      "url": "stickers/op-paramount-war-booster-box.webp",
+      "width": 600,
+      "height": 549,
+      "bytes": 52896,
+      "source": "C3-002-op-02-paramount-war-english-booster-box-sticker.webp"
+    },
+    "op-pillars-of-strength-booster-box": {
+      "url": "stickers/op-pillars-of-strength-booster-box.webp",
+      "width": 600,
+      "height": 545,
+      "bytes": 48522,
+      "source": "C3-003-op-03-pillars-of-strength-english-booster-box-sticker.webp"
+    },
+    "op-royal-blood-booster-box": {
+      "url": "stickers/op-royal-blood-booster-box.webp",
+      "width": 600,
+      "height": 513,
+      "bytes": 43318,
+      "source": "C3-010-op-10-royal-blood-english-booster-box-sticker.webp"
+    },
+    "op-two-legends-booster-box": {
+      "url": "stickers/op-two-legends-booster-box.webp",
+      "width": 600,
+      "height": 525,
+      "bytes": 49960,
+      "source": "C3-008-op-08-two-legends-english-booster-box-sticker.webp"
+    },
+    "op-wings-of-the-captain-booster-box": {
+      "url": "stickers/op-wings-of-the-captain-booster-box.webp",
+      "width": 600,
+      "height": 533,
+      "bytes": 47968,
+      "source": "C3-006-op-06-wings-of-the-captain-english-booster-box-sticker.webp"
+    },
+    "pkm-ascended-heroes-elite-trainer-box": {
+      "url": "stickers/pkm-ascended-heroes-elite-trainer-box.webp",
+      "width": 600,
+      "height": 568,
+      "bytes": 53100,
+      "source": "pokemon-mega-evolution-ascended-heroes-etb.png"
+    },
+    "pkm-base-set-booster-box": {
+      "url": "stickers/pkm-base-set-booster-box.webp",
+      "width": 380,
+      "height": 328,
+      "bytes": 27770,
+      "source": "C1-02-base-set-unlimited-booster-box-sticker.webp"
+    },
+    "pkm-brilliant-stars-booster-box": {
+      "url": "stickers/pkm-brilliant-stars-booster-box.webp",
+      "width": 539,
+      "height": 475,
+      "bytes": 66110,
+      "source": "C2-18-brilliant-stars-booster-box-sticker.webp"
+    },
+    "pkm-celebrations-ultra-premium-collection-box": {
+      "url": "stickers/pkm-celebrations-ultra-premium-collection-box.webp",
+      "width": 600,
+      "height": 424,
+      "bytes": 20826,
+      "source": "C03-celebrations-ultra-premium-collection-sticker.png"
+    },
+    "pkm-crown-zenith-elite-trainer-box": {
+      "url": "stickers/pkm-crown-zenith-elite-trainer-box.webp",
+      "width": 600,
+      "height": 492,
+      "bytes": 34466,
+      "source": "Z02-crown-zenith-elite-trainer-box-sticker.png"
+    },
+    "pkm-destined-rivals-booster-box": {
+      "url": "stickers/pkm-destined-rivals-booster-box.webp",
+      "width": 448,
+      "height": 600,
+      "bytes": 46742,
+      "source": "C2-30-destined-rivals-booster-box-sticker.webp"
+    },
+    "pkm-destined-rivals-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-destined-rivals-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 574,
+      "bytes": 31708,
+      "source": "C2-62-destined-rivals-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-destined-rivals-elite-trainer-box": {
+      "url": "stickers/pkm-destined-rivals-elite-trainer-box.webp",
+      "width": 443,
+      "height": 422,
+      "bytes": 21418,
+      "source": "C2-61-destined-rivals-elite-trainer-box-sticker.webp"
+    },
+    "pkm-fusion-strike-booster-box": {
+      "url": "stickers/pkm-fusion-strike-booster-box.webp",
+      "width": 600,
+      "height": 557,
+      "bytes": 62470,
+      "source": "C2-17-fusion-strike-booster-box-sticker.webp"
+    },
+    "pkm-journey-together-elite-trainer-box": {
+      "url": "stickers/pkm-journey-together-elite-trainer-box.webp",
+      "width": 482,
+      "height": 425,
+      "bytes": 33406,
+      "source": "C2-59-journey-together-elite-trainer-box-sticker.webp"
+    },
+    "pkm-jungle-booster-pack": {
+      "url": "stickers/pkm-jungle-booster-pack.webp",
+      "width": 424,
+      "height": 600,
+      "bytes": 50888,
+      "source": "C1-50-jungle-booster-pack-sticker.webp"
+    },
+    "pkm-lost-origin-booster-box": {
+      "url": "stickers/pkm-lost-origin-booster-box.webp",
+      "width": 392,
+      "height": 508,
+      "bytes": 58078,
+      "source": "C2-19-lost-origin-booster-box-sticker.webp"
+    },
+    "pkm-mega-evolution-elite-trainer-box-mega-gardevoir": {
+      "url": "stickers/pkm-mega-evolution-elite-trainer-box-mega-gardevoir.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 45350,
+      "source": "C2-63-mega-evolution-elite-trainer-box-mega-gardevoir-sticker.webp"
+    },
+    "pkm-neo-genesis-booster-pack": {
+      "url": "stickers/pkm-neo-genesis-booster-pack.webp",
+      "width": 358,
+      "height": 600,
+      "bytes": 55560,
+      "source": "C1-55-neo-genesis-booster-pack-sticker.webp"
+    },
+    "pkm-obsidian-flames-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-obsidian-flames-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 27646,
+      "source": "C2-54-obsidian-flames-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-obsidian-flames-elite-trainer-box": {
+      "url": "stickers/pkm-obsidian-flames-elite-trainer-box.webp",
+      "width": 600,
+      "height": 574,
+      "bytes": 33134,
+      "source": "C2-53-obsidian-flames-elite-trainer-box-charmander-sticker.webp"
+    },
+    "pkm-paldea-evolved-elite-trainer-box": {
+      "url": "stickers/pkm-paldea-evolved-elite-trainer-box.webp",
+      "width": 600,
+      "height": 573,
+      "bytes": 40810,
+      "source": "C2-51-paldea-evolved-elite-trainer-box-sticker.webp"
+    },
+    "pkm-paradox-rift-elite-trainer-box-roaring-moon": {
+      "url": "stickers/pkm-paradox-rift-elite-trainer-box-roaring-moon.webp",
+      "width": 600,
+      "height": 531,
+      "bytes": 37312,
+      "source": "C2-55-paradox-rift-elite-trainer-box-roaring-moon-sticker.webp"
+    },
+    "pkm-phantasmal-flames-elite-trainer-box": {
+      "url": "stickers/pkm-phantasmal-flames-elite-trainer-box.webp",
+      "width": 600,
+      "height": 574,
+      "bytes": 42628,
+      "source": "C2-66-phantasmal-flames-elite-trainer-box-mega-charizard-x-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-151-booster-bundle": {
+      "url": "stickers/pkm-scarlet-and-violet-151-booster-bundle.webp",
+      "width": 453,
+      "height": 600,
+      "bytes": 50012,
+      "source": "V05-151-booster-bundle-sticker.png"
+    },
+    "pkm-scarlet-and-violet-151-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-scarlet-and-violet-151-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 496,
+      "bytes": 46406,
+      "source": "V03-151-pokemon-center-elite-trainer-box-sticker.png"
+    },
+    "pkm-scarlet-and-violet-elite-trainer-box-koraidon": {
+      "url": "stickers/pkm-scarlet-and-violet-elite-trainer-box-koraidon.webp",
+      "width": 578,
+      "height": 550,
+      "bytes": 45310,
+      "source": "C2-47-scarlet-violet-elite-trainer-box-koraidon-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-elite-trainer-box-miraidon": {
+      "url": "stickers/pkm-scarlet-and-violet-elite-trainer-box-miraidon.webp",
+      "width": 600,
+      "height": 571,
+      "bytes": 48890,
+      "source": "C2-49-scarlet-violet-elite-trainer-box-miraidon-sticker.webp"
+    },
+    "pkm-silver-tempest-booster-box": {
+      "url": "stickers/pkm-silver-tempest-booster-box.webp",
+      "width": 562,
+      "height": 569,
+      "bytes": 59568,
+      "source": "C2-20-silver-tempest-booster-box-sticker.webp"
+    },
+    "pkm-surging-sparks-booster-box": {
+      "url": "stickers/pkm-surging-sparks-booster-box.webp",
+      "width": 600,
+      "height": 538,
+      "bytes": 60008,
+      "source": "C2-28-surging-sparks-booster-box-sticker.webp"
+    },
+    "pkm-surging-sparks-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-surging-sparks-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 56558,
+      "source": "C2-58-surging-sparks-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-surging-sparks-elite-trainer-box": {
+      "url": "stickers/pkm-surging-sparks-elite-trainer-box.webp",
+      "width": 429,
+      "height": 409,
+      "bytes": 42094,
+      "source": "C2-57-surging-sparks-elite-trainer-box-pikachu-sticker.webp"
+    },
+    "pkm-team-rocket-booster-pack": {
+      "url": "stickers/pkm-team-rocket-booster-pack.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 42976,
+      "source": "C1-52-team-rocket-booster-pack-sticker.webp"
+    },
+    "spt-basketball-1996-topps-chrome-hobby-box": {
+      "url": "stickers/spt-basketball-1996-topps-chrome-hobby-box.webp",
+      "width": 600,
+      "height": 389,
+      "bytes": 31408,
+      "source": "S007-1996-97-topps-chrome-basketball-hobby-box-sticker.webp"
+    },
+    "spt-basketball-2018-panini-prizm-hobby-box": {
+      "url": "stickers/spt-basketball-2018-panini-prizm-hobby-box.webp",
+      "width": 600,
+      "height": 500,
+      "bytes": 62556,
+      "source": "S012-2018-19-panini-prizm-basketball-hobby-box-sticker.webp"
+    },
+    "spt-basketball-2023-panini-prizm-mega-box": {
+      "url": "stickers/spt-basketball-2023-panini-prizm-mega-box.webp",
+      "width": 599,
+      "height": 600,
+      "bytes": 53364,
+      "source": "S015-2023-24-panini-prizm-basketball-mega-box-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-151-binder-collection": {
+      "url": "stickers/pkm-scarlet-and-violet-151-binder-collection.webp",
+      "width": 506,
+      "height": 600,
+      "bytes": 62472,
+      "source": "V07-151-binder-collection-sticker.png"
+    },
+    "pkm-scarlet-and-violet-151-alakazam-ex-collection": {
+      "url": "stickers/pkm-scarlet-and-violet-151-alakazam-ex-collection.webp",
+      "width": 488,
+      "height": 600,
+      "bytes": 61056,
+      "source": "V08-151-ex-box-alakazam-ex-sticker.png"
+    },
+    "pkm-scarlet-and-violet-151-zapdos-ex-collection": {
+      "url": "stickers/pkm-scarlet-and-violet-151-zapdos-ex-collection.webp",
+      "width": 600,
+      "height": 442,
+      "bytes": 58810,
+      "source": "V09-151-ex-box-zapdos-ex-sticker.png"
+    },
+    "pkm-scarlet-and-violet-151-151-mini-tin": {
+      "url": "stickers/pkm-scarlet-and-violet-151-151-mini-tin.webp",
+      "width": 307,
+      "height": 462,
+      "bytes": 18870,
+      "source": "V10-151-mini-tin-representative-design-sticker.png"
+    },
+    "pkm-scarlet-and-violet-151-sealed-poster-collection": {
+      "url": "stickers/pkm-scarlet-and-violet-151-sealed-poster-collection.webp",
+      "width": 405,
+      "height": 441,
+      "bytes": 39442,
+      "source": "V06-151-poster-collection-sticker.png"
+    },
+    "pkm-30th-celebration-2-pack-blister": {
+      "url": "stickers/pkm-30th-celebration-2-pack-blister.webp",
+      "width": 600,
+      "height": 539,
+      "bytes": 44692,
+      "source": "T12-30th-celebration-2-pack-blister-sticker.png"
+    },
+    "pkm-30th-celebration-battle-deck-espeon-ex": {
+      "url": "stickers/pkm-30th-celebration-battle-deck-espeon-ex.webp",
+      "width": 495,
+      "height": 395,
+      "bytes": 37978,
+      "source": "T16-30th-celebration-battle-deck-espeon-ex-sticker.png"
+    },
+    "pkm-30th-celebration-battle-deck-umbreon-ex": {
+      "url": "stickers/pkm-30th-celebration-battle-deck-umbreon-ex.webp",
+      "width": 600,
+      "height": 556,
+      "bytes": 53016,
+      "source": "T17-30th-celebration-battle-deck-umbreon-ex-sticker.png"
+    },
+    "pkm-30th-celebration-binder-collection": {
+      "url": "stickers/pkm-30th-celebration-binder-collection.webp",
+      "width": 445,
+      "height": 600,
+      "bytes": 53996,
+      "source": "T09-30th-celebration-binder-collection-sticker.png"
+    },
+    "pkm-30th-celebration-booster-bundle": {
+      "url": "stickers/pkm-30th-celebration-booster-bundle.webp",
+      "width": 373,
+      "height": 600,
+      "bytes": 28216,
+      "source": "T06-30th-celebration-booster-bundle-sticker.png"
+    },
+    "pkm-30th-celebration-booster-pack": {
+      "url": "stickers/pkm-30th-celebration-booster-pack.webp",
+      "width": 315,
+      "height": 600,
+      "bytes": 26036,
+      "source": "T01-30th-celebration-booster-pack-sticker.png"
+    },
+    "pkm-30th-celebration-ditto-premium-collection": {
+      "url": "stickers/pkm-30th-celebration-ditto-premium-collection.webp",
+      "width": 600,
+      "height": 423,
+      "bytes": 54062,
+      "source": "T18-30th-celebration-ditto-premium-collection-sticker.png"
+    },
+    "pkm-30th-celebration-elite-trainer-box": {
+      "url": "stickers/pkm-30th-celebration-elite-trainer-box.webp",
+      "width": 600,
+      "height": 525,
+      "bytes": 48574,
+      "source": "T02-30th-celebration-elite-trainer-box-sticker.png"
+    },
+    "pkm-30th-celebration-greninja-ex-box": {
+      "url": "stickers/pkm-30th-celebration-greninja-ex-box.webp",
+      "width": 555,
+      "height": 496,
+      "bytes": 47602,
+      "source": "T15-30th-celebration-ex-box-greninja-ex-sticker.png"
+    },
+    "pkm-30th-celebration-sylveon-ex-box": {
+      "url": "stickers/pkm-30th-celebration-sylveon-ex-box.webp",
+      "width": 422,
+      "height": 378,
+      "bytes": 35504,
+      "source": "T14-30th-celebration-ex-box-sylveon-ex-sticker.png"
+    },
+    "pkm-30th-celebration-sealed-tin-greninja-ex": {
+      "url": "stickers/pkm-30th-celebration-sealed-tin-greninja-ex.webp",
+      "width": 461,
+      "height": 600,
+      "bytes": 42664,
+      "source": "T22-30th-celebration-ex-tin-greninja-ex-sticker.png"
+    },
+    "pkm-30th-celebration-sealed-tin-sylveon-ex": {
+      "url": "stickers/pkm-30th-celebration-sealed-tin-sylveon-ex.webp",
+      "width": 600,
+      "height": 493,
+      "bytes": 40606,
+      "source": "T21-30th-celebration-ex-tin-sylveon-ex-sticker.png"
+    },
+    "pkm-30th-celebration-figure-collection-mew": {
+      "url": "stickers/pkm-30th-celebration-figure-collection-mew.webp",
+      "width": 600,
+      "height": 441,
+      "bytes": 47870,
+      "source": "T19-30th-celebration-figure-collection-mew-sticker.png"
+    },
+    "pkm-30th-celebration-figure-collection-mewtwo": {
+      "url": "stickers/pkm-30th-celebration-figure-collection-mewtwo.webp",
+      "width": 600,
+      "height": 429,
+      "bytes": 55260,
+      "source": "T20-30th-celebration-figure-collection-mewtwo-sticker.png"
+    },
+    "pkm-30th-celebration-knock-out-collection": {
+      "url": "stickers/pkm-30th-celebration-knock-out-collection.webp",
+      "width": 316,
+      "height": 600,
+      "bytes": 34198,
+      "source": "T13-30th-celebration-knock-out-collection-sticker.png"
+    },
+    "pkm-30th-celebration-mini-tin-lapras": {
+      "url": "stickers/pkm-30th-celebration-mini-tin-lapras.webp",
+      "width": 397,
+      "height": 600,
+      "bytes": 35900,
+      "source": "T07-30th-celebration-mini-tin-representative-design-sticker.png"
+    },
+    "pkm-30th-celebration-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-30th-celebration-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 40832,
+      "source": "T03-30th-celebration-pokemon-center-elite-trainer-box-sticker.png"
+    },
+    "pkm-30th-celebration-poster-collection": {
+      "url": "stickers/pkm-30th-celebration-poster-collection.webp",
+      "width": 577,
+      "height": 468,
+      "bytes": 58938,
+      "source": "T08-30th-celebration-poster-collection-sticker.png"
+    },
+    "pkm-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
+      "url": "stickers/pkm-30th-celebration-tech-sticker-collection-alolan-exeggutor.webp",
+      "width": 600,
+      "height": 546,
+      "bytes": 72716,
+      "source": "T10-30th-celebration-tech-sticker-collection-alolan-exeggutor-sticker.png"
+    },
+    "pkm-30th-celebration-tech-sticker-collection-lucario": {
+      "url": "stickers/pkm-30th-celebration-tech-sticker-collection-lucario.webp",
+      "width": 518,
+      "height": 479,
+      "bytes": 42716,
+      "source": "T11-30th-celebration-tech-sticker-collection-lucario-sticker.png"
+    },
+    "pkm-30th-celebration-ultra-premium-collection-day": {
+      "url": "stickers/pkm-30th-celebration-ultra-premium-collection-day.webp",
+      "width": 600,
+      "height": 502,
+      "bytes": 30580,
+      "source": "T04-30th-celebration-ultra-premium-collection-day-sticker.png"
+    },
+    "pkm-30th-celebration-ultra-premium-collection-night": {
+      "url": "stickers/pkm-30th-celebration-ultra-premium-collection-night.webp",
+      "width": 453,
+      "height": 373,
+      "bytes": 20680,
+      "source": "T05-30th-celebration-ultra-premium-collection-night-sticker.png"
+    },
+    "pkm-aquapolis-booster-box": {
+      "url": "stickers/pkm-aquapolis-booster-box.webp",
+      "width": 600,
+      "height": 559,
+      "bytes": 49884,
+      "source": "C1-15-aquapolis-booster-box-sticker.webp"
+    },
+    "pkm-ascended-heroes-booster-pack": {
+      "url": "stickers/pkm-ascended-heroes-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 55492,
+      "source": "D64-ascended-heroes-booster-pack.png"
+    },
+    "pkm-base-set-booster-box-1st-edition": {
+      "url": "stickers/pkm-base-set-booster-box-1st-edition.webp",
+      "width": 600,
+      "height": 557,
+      "bytes": 41254,
+      "source": "C1-01-base-set-1st-edition-booster-box-sticker.webp"
+    },
+    "pkm-base-set-booster-pack-1st-edition": {
+      "url": "stickers/pkm-base-set-booster-pack-1st-edition.webp",
+      "width": 369,
+      "height": 600,
+      "bytes": 39028,
+      "source": "C1-48-base-set-1st-edition-booster-pack-sticker.webp"
+    },
+    "pkm-base-set-2-booster-box": {
+      "url": "stickers/pkm-base-set-2-booster-box.webp",
+      "width": 600,
+      "height": 499,
+      "bytes": 40580,
+      "source": "C1-05-base-set-2-booster-box-sticker.webp"
+    },
+    "pkm-battle-styles-jolteon-3-pack-blister": {
+      "url": "stickers/pkm-battle-styles-jolteon-3-pack-blister.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 82378,
+      "source": "D37-battle-styles-3-pack-blister.png"
+    },
+    "pkm-black-and-white-booster-box": {
+      "url": "stickers/pkm-black-and-white-booster-box.webp",
+      "width": 600,
+      "height": 556,
+      "bytes": 64190,
+      "source": "C2-01-black-white-booster-box-sticker.webp"
+    },
+    "pkm-black-bolt-booster-pack": {
+      "url": "stickers/pkm-black-bolt-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 52590,
+      "source": "D58-black-bolt-booster-pack.png"
+    },
+    "pkm-black-and-white-booster-pack": {
+      "url": "stickers/pkm-black-and-white-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 45452,
+      "source": "D01-black-white-booster-pack.png"
+    },
+    "pkm-brilliant-stars-booster-pack": {
+      "url": "stickers/pkm-brilliant-stars-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 44070,
+      "source": "D41-brilliant-stars-booster-pack.png"
+    },
+    "pkm-brilliant-stars-elite-trainer-box": {
+      "url": "stickers/pkm-brilliant-stars-elite-trainer-box.webp",
+      "width": 547,
+      "height": 493,
+      "bytes": 38426,
+      "source": "C2-43-brilliant-stars-elite-trainer-box-arceus-sticker.webp"
+    },
+    "pkm-brilliant-stars-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-brilliant-stars-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 561,
+      "bytes": 26662,
+      "source": "C2-44-brilliant-stars-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-burning-shadows-booster-box": {
+      "url": "stickers/pkm-burning-shadows-booster-box.webp",
+      "width": 600,
+      "height": 527,
+      "bytes": 55132,
+      "source": "C2-10-burning-shadows-booster-box-sticker.webp"
+    },
+    "pkm-burning-shadows-sleeved-booster-pack": {
+      "url": "stickers/pkm-burning-shadows-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 48554,
+      "source": "D22-burning-shadows-sleeved-booster-pack.png"
+    },
+    "pkm-celebrations-booster-pack": {
+      "url": "stickers/pkm-celebrations-booster-pack.webp",
+      "width": 345,
+      "height": 600,
+      "bytes": 36496,
+      "source": "C04-celebrations-booster-pack-4-card-sticker.png"
+    },
+    "pkm-celebrations-dark-sylveon-v-box": {
+      "url": "stickers/pkm-celebrations-dark-sylveon-v-box.webp",
+      "width": 600,
+      "height": 451,
+      "bytes": 56420,
+      "source": "C07-celebrations-collection-dark-sylveon-v-sticker.png"
+    },
+    "pkm-celebrations-dragapult-prime-box": {
+      "url": "stickers/pkm-celebrations-dragapult-prime-box.webp",
+      "width": 600,
+      "height": 416,
+      "bytes": 40350,
+      "source": "C05-celebrations-collection-dragapult-prime-sticker.png"
+    },
+    "pkm-celebrations-lances-charizard-v-box": {
+      "url": "stickers/pkm-celebrations-lances-charizard-v-box.webp",
+      "width": 600,
+      "height": 520,
+      "bytes": 54716,
+      "source": "C06-celebrations-collection-lance-s-charizard-v-sticker.png"
+    },
+    "pkm-celebrations-collector-chest": {
+      "url": "stickers/pkm-celebrations-collector-chest.webp",
+      "width": 591,
+      "height": 600,
+      "bytes": 54206,
+      "source": "C12-celebrations-collector-chest-sticker.png"
+    },
+    "pkm-celebrations-deluxe-pin-collection-box": {
+      "url": "stickers/pkm-celebrations-deluxe-pin-collection-box.webp",
+      "width": 600,
+      "height": 483,
+      "bytes": 58502,
+      "source": "C08-celebrations-deluxe-pin-collection-sticker.png"
+    },
+    "pkm-celebrations-elite-trainer-box": {
+      "url": "stickers/pkm-celebrations-elite-trainer-box.webp",
+      "width": 344,
+      "height": 328,
+      "bytes": 10904,
+      "source": "C01-celebrations-elite-trainer-box-sticker.png"
+    },
+    "pkm-celebrations-mini-tin-kanto": {
+      "url": "stickers/pkm-celebrations-mini-tin-kanto.webp",
+      "width": 385,
+      "height": 600,
+      "bytes": 30990,
+      "source": "C11-celebrations-mini-tin-representative-design-sticker.png"
+    },
+    "pkm-celebrations-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-celebrations-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 552,
+      "bytes": 29222,
+      "source": "C02-celebrations-pokemon-center-elite-trainer-box-sticker.png"
+    },
+    "pkm-celebrations-premium-figure-collection-pikachu-vmax-box": {
+      "url": "stickers/pkm-celebrations-premium-figure-collection-pikachu-vmax-box.webp",
+      "width": 600,
+      "height": 405,
+      "bytes": 47078,
+      "source": "C10-celebrations-premium-figure-collection-pikachu-vmax-sticker.png"
+    },
+    "pkm-celebrations-special-collection-pikachu-v-union-box": {
+      "url": "stickers/pkm-celebrations-special-collection-pikachu-v-union-box.webp",
+      "width": 600,
+      "height": 453,
+      "bytes": 52444,
+      "source": "C09-celebrations-special-collection-pikachu-v-union-sticker.png"
+    },
+    "pkm-champions-path-booster-pack": {
+      "url": "stickers/pkm-champions-path-booster-pack.webp",
+      "width": 360,
+      "height": 600,
+      "bytes": 49796,
+      "source": "P01-champion-s-path-booster-pack-sticker.png"
+    },
+    "pkm-champions-path-sealed-collection-dubwool-v": {
+      "url": "stickers/pkm-champions-path-sealed-collection-dubwool-v.webp",
+      "width": 600,
+      "height": 565,
+      "bytes": 68412,
+      "source": "P03-champion-s-path-collection-dubwool-v-sticker.png"
+    },
+    "pkm-champions-path-sealed-collection-hatterene-v": {
+      "url": "stickers/pkm-champions-path-sealed-collection-hatterene-v.webp",
+      "width": 600,
+      "height": 467,
+      "bytes": 46818,
+      "source": "P04-champion-s-path-collection-hatterene-v-sticker.png"
+    },
+    "pkm-champions-path-elite-trainer-box": {
+      "url": "stickers/pkm-champions-path-elite-trainer-box.webp",
+      "width": 596,
+      "height": 576,
+      "bytes": 46934,
+      "source": "P02-champion-s-path-elite-trainer-box-sticker.png"
+    },
+    "pkm-champions-path-sealed-pin-collection-turffield-gym": {
+      "url": "stickers/pkm-champions-path-sealed-pin-collection-turffield-gym.webp",
+      "width": 370,
+      "height": 388,
+      "bytes": 34248,
+      "source": "P06-champion-s-path-pin-collection-turffield-gym-representative-sticker.png"
+    },
+    "pkm-champions-path-premium-collection-marnie": {
+      "url": "stickers/pkm-champions-path-premium-collection-marnie.webp",
+      "width": 600,
+      "height": 393,
+      "bytes": 62918,
+      "source": "P05-champion-s-path-premium-collection-marnie-sticker.png"
+    },
+    "pkm-champions-path-special-pin-collection-stow-on-side": {
+      "url": "stickers/pkm-champions-path-special-pin-collection-stow-on-side.webp",
+      "width": 600,
+      "height": 450,
+      "bytes": 64148,
+      "source": "P07-champion-s-path-special-pin-collection-stow-on-side-representative-sticker.png"
+    },
+    "pkm-chaos-rising-booster-box": {
+      "url": "stickers/pkm-chaos-rising-booster-box.webp",
+      "width": 299,
+      "height": 292,
+      "bytes": 17170,
+      "source": "C2-09-chaos-rising-booster-box-sticker.webp"
+    },
+    "pkm-chaos-rising-booster-pack": {
+      "url": "stickers/pkm-chaos-rising-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 41646,
+      "source": "D66-chaos-rising-booster-pack.png"
+    },
+    "pkm-chaos-rising-elite-trainer-box": {
+      "url": "stickers/pkm-chaos-rising-elite-trainer-box.webp",
+      "width": 600,
+      "height": 506,
+      "bytes": 45278,
+      "source": "C2-72-chaos-rising-elite-trainer-box-sticker.webp"
+    },
+    "pkm-sword-and-shield-ultra-premium-collection-box-charizard": {
+      "url": "stickers/pkm-sword-and-shield-ultra-premium-collection-box-charizard.webp",
+      "width": 600,
+      "height": 367,
+      "bytes": 35130,
+      "source": "C2-68-charizard-ultra-premium-collection-sticker.webp"
+    },
+    "pkm-chilling-reign-sleeved-booster-pack": {
+      "url": "stickers/pkm-chilling-reign-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 33100,
+      "source": "D38-chilling-reign-sleeved-booster-pack.png"
+    },
+    "pkm-cosmic-eclipse-3-pack-blister": {
+      "url": "stickers/pkm-cosmic-eclipse-3-pack-blister.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 53828,
+      "source": "D30-cosmic-eclipse-3-pack-blister.png"
+    },
+    "pkm-cosmic-eclipse-booster-box": {
+      "url": "stickers/pkm-cosmic-eclipse-booster-box.webp",
+      "width": 600,
+      "height": 547,
+      "bytes": 52244,
+      "source": "C2-13-cosmic-eclipse-booster-box-sticker.webp"
+    },
+    "pkm-cosmic-eclipse-elite-trainer-box": {
+      "url": "stickers/pkm-cosmic-eclipse-elite-trainer-box.webp",
+      "width": 600,
+      "height": 377,
+      "bytes": 23876,
+      "source": "C2-39-cosmic-eclipse-elite-trainer-box-sticker.webp"
+    },
+    "pkm-crown-zenith-booster-bundle": {
+      "url": "stickers/pkm-crown-zenith-booster-bundle.webp",
+      "width": 600,
+      "height": 554,
+      "bytes": 59490,
+      "source": "Z04-crown-zenith-booster-bundle-sticker.png"
+    },
+    "pkm-crown-zenith-booster-pack": {
+      "url": "stickers/pkm-crown-zenith-booster-pack.webp",
+      "width": 364,
+      "height": 600,
+      "bytes": 47402,
+      "source": "Z01-crown-zenith-booster-pack-sticker.png"
+    },
+    "pkm-crown-zenith-regidrago-v-collection": {
+      "url": "stickers/pkm-crown-zenith-regidrago-v-collection.webp",
+      "width": 536,
+      "height": 391,
+      "bytes": 47740,
+      "source": "Z06-crown-zenith-collection-regidrago-v-sticker.png"
+    },
+    "pkm-crown-zenith-regieleki-v-collection": {
+      "url": "stickers/pkm-crown-zenith-regieleki-v-collection.webp",
+      "width": 501,
+      "height": 455,
+      "bytes": 55384,
+      "source": "Z05-crown-zenith-collection-regieleki-v-sticker.png"
+    },
+    "pkm-crown-zenith-mini-tin-bede": {
+      "url": "stickers/pkm-crown-zenith-mini-tin-bede.webp",
+      "width": 336,
+      "height": 547,
+      "bytes": 27284,
+      "source": "Z07-crown-zenith-mini-tin-representative-design-sticker.png"
+    },
+    "pkm-crown-zenith-pin-collection-rillaboom": {
+      "url": "stickers/pkm-crown-zenith-pin-collection-rillaboom.webp",
+      "width": 600,
+      "height": 543,
+      "bytes": 70222,
+      "source": "Z10-crown-zenith-pin-collection-rillaboom-representative-sticker.png"
+    },
+    "pkm-crown-zenith-elite-trainer-box-plus": {
+      "url": "stickers/pkm-crown-zenith-elite-trainer-box-plus.webp",
+      "width": 548,
+      "height": 420,
+      "bytes": 49896,
+      "source": "Z03-crown-zenith-pokemon-center-elite-trainer-box-plus-sticker.png"
+    },
+    "pkm-crown-zenith-shiny-zacian-premium-figure-collection-box": {
+      "url": "stickers/pkm-crown-zenith-shiny-zacian-premium-figure-collection-box.webp",
+      "width": 600,
+      "height": 492,
+      "bytes": 64102,
+      "source": "Z12-crown-zenith-premium-figure-collection-shiny-zacian-sticker.png"
+    },
+    "pkm-crown-zenith-shiny-zamazenta-premium-figure-collection-box": {
+      "url": "stickers/pkm-crown-zenith-shiny-zamazenta-premium-figure-collection-box.webp",
+      "width": 600,
+      "height": 492,
+      "bytes": 66382,
+      "source": "Z13-crown-zenith-premium-figure-collection-shiny-zamazenta-sticker.png"
+    },
+    "pkm-crown-zenith-morpeko-v-union-premium-playmat-collection-box": {
+      "url": "stickers/pkm-crown-zenith-morpeko-v-union-premium-playmat-collection-box.webp",
+      "width": 600,
+      "height": 439,
+      "bytes": 71300,
+      "source": "Z11-crown-zenith-premium-playmat-collection-morpeko-v-union-sticker.png"
+    },
+    "pkm-crown-zenith-pikachu-vmax-special-collection": {
+      "url": "stickers/pkm-crown-zenith-pikachu-vmax-special-collection.webp",
+      "width": 452,
+      "height": 333,
+      "bytes": 38284,
+      "source": "Z08-crown-zenith-special-collection-pikachu-vmax-sticker.png"
+    },
+    "pkm-crown-zenith-lugia-v-and-unown-v-special-collection": {
+      "url": "stickers/pkm-crown-zenith-lugia-v-and-unown-v-special-collection.webp",
+      "width": 600,
+      "height": 476,
+      "bytes": 71926,
+      "source": "Z14-crown-zenith-special-collection-unown-v-and-lugia-v-sticker.png"
+    },
+    "pkm-crown-zenith-galarian-articuno-tin": {
+      "url": "stickers/pkm-crown-zenith-galarian-articuno-tin.webp",
+      "width": 401,
+      "height": 498,
+      "bytes": 47768,
+      "source": "Z09-crown-zenith-tin-galarian-articuno-representative-sticker.png"
+    },
+    "pkm-dark-explorers-booster-pack": {
+      "url": "stickers/pkm-dark-explorers-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 38058,
+      "source": "D04-dark-explorers-booster-pack.png"
+    },
+    "pkm-darkness-ablaze-sleeved-booster-pack": {
+      "url": "stickers/pkm-darkness-ablaze-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 31450,
+      "source": "D33-darkness-ablaze-sleeved-booster-pack.png"
+    },
+    "pkm-delta-reign-booster-box": {
+      "url": "stickers/pkm-delta-reign-booster-box.webp",
+      "width": 451,
+      "height": 600,
+      "bytes": 53234,
+      "source": "C2-26-delta-reign-booster-box-sticker.webp"
+    },
+    "pkm-delta-reign-booster-pack": {
+      "url": "stickers/pkm-delta-reign-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 39518,
+      "source": "D69-delta-reign-booster-pack.png"
+    },
+    "pkm-delta-reign-elite-trainer-box": {
+      "url": "stickers/pkm-delta-reign-elite-trainer-box.webp",
+      "width": 600,
+      "height": 530,
+      "bytes": 64658,
+      "source": "C2-74-delta-reign-elite-trainer-box-sticker.webp"
+    },
+    "pkm-delta-reign-sleeved-booster-pack": {
+      "url": "stickers/pkm-delta-reign-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 42736,
+      "source": "D61-delta-reign-sleeved-booster-pack.png"
+    },
+    "pkm-destined-rivals-3-pack-blister-zebstrika": {
+      "url": "stickers/pkm-destined-rivals-3-pack-blister-zebstrika.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 50056,
+      "source": "D57-destined-rivals-3-pack-blister.png"
+    },
+    "pkm-destined-rivals-booster-bundle": {
+      "url": "stickers/pkm-destined-rivals-booster-bundle.webp",
+      "width": 454,
+      "height": 600,
+      "bytes": 49474,
+      "source": "C2-78-destined-rivals-booster-bundle-sticker.webp"
+    },
+    "pkm-diamond-and-pearl-booster-box": {
+      "url": "stickers/pkm-diamond-and-pearl-booster-box.webp",
+      "width": 503,
+      "height": 600,
+      "bytes": 45382,
+      "source": "C1-33-diamond-pearl-booster-box-sticker.webp"
+    },
+    "pkm-legends-awakened-booster-box": {
+      "url": "stickers/pkm-legends-awakened-booster-box.webp",
+      "width": 600,
+      "height": 502,
+      "bytes": 34864,
+      "source": "C1-38-diamond-pearl-legends-awakened-booster-box-sticker.webp"
+    },
+    "pkm-majestic-dawn-booster-box": {
+      "url": "stickers/pkm-majestic-dawn-booster-box.webp",
+      "width": 524,
+      "height": 600,
+      "bytes": 55924,
+      "source": "C1-37-diamond-pearl-majestic-dawn-booster-box-sticker.webp"
+    },
+    "pkm-mysterious-treasures-booster-box": {
+      "url": "stickers/pkm-mysterious-treasures-booster-box.webp",
+      "width": 600,
+      "height": 527,
+      "bytes": 57706,
+      "source": "C1-34-diamond-pearl-mysterious-treasures-booster-box-sticker.webp"
+    },
+    "pkm-secret-wonders-booster-box": {
+      "url": "stickers/pkm-secret-wonders-booster-box.webp",
+      "width": 584,
+      "height": 600,
+      "bytes": 50680,
+      "source": "C1-35-diamond-pearl-secret-wonders-booster-box-sticker.webp"
+    },
+    "pkm-stormfront-booster-box": {
+      "url": "stickers/pkm-stormfront-booster-box.webp",
+      "width": 600,
+      "height": 536,
+      "bytes": 72720,
+      "source": "C1-39-diamond-pearl-stormfront-booster-box-sticker.webp"
+    },
+    "pkm-dragon-majesty-booster-pack": {
+      "url": "stickers/pkm-dragon-majesty-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 29604,
+      "source": "D27-dragon-majesty-booster-pack.png"
+    },
+    "pkm-dragons-exalted-booster-pack": {
+      "url": "stickers/pkm-dragons-exalted-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 57258,
+      "source": "D05-dragons-exalted-booster-pack.png"
+    },
+    "pkm-evolutions-booster-box": {
+      "url": "stickers/pkm-evolutions-booster-box.webp",
+      "width": 600,
+      "height": 538,
+      "bytes": 48058,
+      "source": "C2-07-evolutions-booster-box-sticker.webp"
+    },
+    "pkm-evolutions-booster-pack": {
+      "url": "stickers/pkm-evolutions-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 41924,
+      "source": "D18-evolutions-booster-pack.png"
+    },
+    "pkm-evolutions-elite-trainer-box-charizard": {
+      "url": "stickers/pkm-evolutions-elite-trainer-box-charizard.webp",
+      "width": 600,
+      "height": 417,
+      "bytes": 18590,
+      "source": "C2-36-evolutions-elite-trainer-box-mega-charizard-y-sticker.webp"
+    },
+    "pkm-evolving-skies-elite-trainer-box-vaporeon": {
+      "url": "stickers/pkm-evolving-skies-elite-trainer-box-vaporeon.webp",
+      "width": 388,
+      "height": 364,
+      "bytes": 24474,
+      "source": "C2-41-evolving-skies-elite-trainer-box-sticker.webp"
+    },
+    "pkm-evolving-skies-elite-trainer-box-vaporeon-pokemon-center": {
+      "url": "stickers/pkm-evolving-skies-elite-trainer-box-vaporeon-pokemon-center.webp",
+      "width": 534,
+      "height": 600,
+      "bytes": 49826,
+      "source": "C2-42-evolving-skies-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-evolving-skies-sleeved-booster-pack": {
+      "url": "stickers/pkm-evolving-skies-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 42124,
+      "source": "D39-evolving-skies-sleeved-booster-pack.png"
+    },
+    "pkm-crystal-guardians-booster-box": {
+      "url": "stickers/pkm-crystal-guardians-booster-box.webp",
+      "width": 600,
+      "height": 483,
+      "bytes": 43810,
+      "source": "C1-30-ex-crystal-guardians-booster-box-sticker.webp"
+    },
+    "pkm-deoxys-booster-box": {
+      "url": "stickers/pkm-deoxys-booster-box.webp",
+      "width": 600,
+      "height": 445,
+      "bytes": 35866,
+      "source": "C1-24-ex-deoxys-booster-box-sticker.webp"
+    },
+    "pkm-dragon-frontiers-booster-box": {
+      "url": "stickers/pkm-dragon-frontiers-booster-box.webp",
+      "width": 469,
+      "height": 426,
+      "bytes": 44356,
+      "source": "C1-31-ex-dragon-frontiers-booster-box-sticker.webp"
+    },
+    "pkm-dragon-frontiers-booster-pack": {
+      "url": "stickers/pkm-dragon-frontiers-booster-pack.webp",
+      "width": 359,
+      "height": 600,
+      "bytes": 42070,
+      "source": "C1-60-ex-dragon-frontiers-booster-pack-sticker.webp"
+    },
+    "pkm-emerald-booster-box": {
+      "url": "stickers/pkm-emerald-booster-box.webp",
+      "width": 600,
+      "height": 457,
+      "bytes": 36924,
+      "source": "C1-25-ex-emerald-booster-box-sticker.webp"
+    },
+    "pkm-hidden-legends-booster-box": {
+      "url": "stickers/pkm-hidden-legends-booster-box.webp",
+      "width": 600,
+      "height": 487,
+      "bytes": 39760,
+      "source": "C1-21-ex-hidden-legends-booster-box-sticker.webp"
+    },
+    "pkm-holon-phantoms-booster-box": {
+      "url": "stickers/pkm-holon-phantoms-booster-box.webp",
+      "width": 600,
+      "height": 511,
+      "bytes": 44814,
+      "source": "C1-29-ex-holon-phantoms-booster-box-sticker.webp"
+    },
+    "pkm-legend-maker-booster-box": {
+      "url": "stickers/pkm-legend-maker-booster-box.webp",
+      "width": 600,
+      "height": 326,
+      "bytes": 33088,
+      "source": "C1-28-ex-legend-maker-booster-box-sticker.webp"
+    },
+    "pkm-power-keepers-booster-box": {
+      "url": "stickers/pkm-power-keepers-booster-box.webp",
+      "width": 600,
+      "height": 541,
+      "bytes": 55830,
+      "source": "C1-32-ex-power-keepers-booster-box-sticker.webp"
+    },
+    "pkm-ruby-and-sapphire-booster-box": {
+      "url": "stickers/pkm-ruby-and-sapphire-booster-box.webp",
+      "width": 600,
+      "height": 462,
+      "bytes": 35312,
+      "source": "C1-17-ex-ruby-sapphire-booster-box-sticker.webp"
+    },
+    "pkm-sandstorm-booster-box": {
+      "url": "stickers/pkm-sandstorm-booster-box.webp",
+      "width": 600,
+      "height": 545,
+      "bytes": 60608,
+      "source": "C1-18-ex-sandstorm-booster-box-sticker.webp"
+    },
+    "pkm-team-magma-and-team-aqua-booster-box": {
+      "url": "stickers/pkm-team-magma-and-team-aqua-booster-box.webp",
+      "width": 600,
+      "height": 517,
+      "bytes": 50394,
+      "source": "C1-20-ex-team-magma-vs-team-aqua-booster-box-sticker.webp"
+    },
+    "pkm-team-rocket-returns-booster-box": {
+      "url": "stickers/pkm-team-rocket-returns-booster-box.webp",
+      "width": 600,
+      "height": 528,
+      "bytes": 44774,
+      "source": "C1-23-ex-team-rocket-returns-booster-box-sticker.webp"
+    },
+    "pkm-team-rocket-returns-booster-pack": {
+      "url": "stickers/pkm-team-rocket-returns-booster-pack.webp",
+      "width": 288,
+      "height": 480,
+      "bytes": 35248,
+      "source": "C1-59-ex-team-rocket-returns-booster-pack-sticker.webp"
+    },
+    "pkm-unseen-forces-booster-box": {
+      "url": "stickers/pkm-unseen-forces-booster-box.webp",
+      "width": 600,
+      "height": 506,
+      "bytes": 45658,
+      "source": "C1-26-ex-unseen-forces-booster-box-sticker.webp"
+    },
+    "pkm-expedition-booster-box": {
+      "url": "stickers/pkm-expedition-booster-box.webp",
+      "width": 408,
+      "height": 338,
+      "bytes": 33074,
+      "source": "C1-14-expedition-base-set-booster-box-sticker.webp"
+    },
+    "pkm-flashfire-booster-box": {
+      "url": "stickers/pkm-flashfire-booster-box.webp",
+      "width": 477,
+      "height": 600,
+      "bytes": 68922,
+      "source": "C2-05-flashfire-booster-box-sticker.webp"
+    },
+    "pkm-flashfire-booster-pack": {
+      "url": "stickers/pkm-flashfire-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 49980,
+      "source": "D11-flashfire-booster-pack.png"
+    },
+    "pkm-fossil-booster-box": {
+      "url": "stickers/pkm-fossil-booster-box.webp",
+      "width": 600,
+      "height": 582,
+      "bytes": 38320,
+      "source": "C1-04-fossil-booster-box-sticker.webp"
+    },
+    "pkm-furious-fists-slurpuff-3-pack-blister": {
+      "url": "stickers/pkm-furious-fists-slurpuff-3-pack-blister.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 85778,
+      "source": "D12-furious-fists-3-pack-blister.png"
+    },
+    "pkm-generations-booster-pack": {
+      "url": "stickers/pkm-generations-booster-pack.webp",
+      "width": 317,
+      "height": 549,
+      "bytes": 30902,
+      "source": "G01-generations-booster-pack-sticker.png"
+    },
+    "pkm-generations-elite-trainer-box": {
+      "url": "stickers/pkm-generations-elite-trainer-box.webp",
+      "width": 570,
+      "height": 600,
+      "bytes": 50506,
+      "source": "G02-generations-elite-trainer-box-sticker.png"
+    },
+    "pkm-generations-mew-mythical-collection-box": {
+      "url": "stickers/pkm-generations-mew-mythical-collection-box.webp",
+      "width": 383,
+      "height": 522,
+      "bytes": 44808,
+      "source": "G04-generations-mythical-pokemon-collection-mew-representative-sticker.png"
+    },
+    "pkm-generations-blastoise-ex-red-and-blue-collection": {
+      "url": "stickers/pkm-generations-blastoise-ex-red-and-blue-collection.webp",
+      "width": 600,
+      "height": 412,
+      "bytes": 51266,
+      "source": "G06-generations-red-and-blue-collection-blastoise-ex-sticker.png"
+    },
+    "pkm-generations-charizard-ex-red-and-blue-collection": {
+      "url": "stickers/pkm-generations-charizard-ex-red-and-blue-collection.webp",
+      "width": 600,
+      "height": 516,
+      "bytes": 61330,
+      "source": "G05-generations-red-and-blue-collection-charizard-ex-sticker.png"
+    },
+    "pkm-generations-pikachu-ex-red-and-blue-collection": {
+      "url": "stickers/pkm-generations-pikachu-ex-red-and-blue-collection.webp",
+      "width": 526,
+      "height": 396,
+      "bytes": 48604,
+      "source": "G08-generations-red-and-blue-collection-pikachu-ex-sticker.png"
+    },
+    "pkm-generations-venusaur-ex-red-and-blue-collection": {
+      "url": "stickers/pkm-generations-venusaur-ex-red-and-blue-collection.webp",
+      "width": 600,
+      "height": 514,
+      "bytes": 63874,
+      "source": "G07-generations-red-and-blue-collection-venusaur-ex-sticker.png"
+    },
+    "pkm-generations-super-premium-collection-box-mew-and-mewtwo": {
+      "url": "stickers/pkm-generations-super-premium-collection-box-mew-and-mewtwo.webp",
+      "width": 600,
+      "height": 464,
+      "bytes": 35822,
+      "source": "G03-generations-super-premium-collection-mew-and-mewtwo-sticker.png"
+    },
+    "pkm-guardians-rising-3-pack-blister-turtonator": {
+      "url": "stickers/pkm-guardians-rising-3-pack-blister-turtonator.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 85284,
+      "source": "D21-guardians-rising-3-pack-blister.png"
+    },
+    "pkm-gym-challenge-booster-box": {
+      "url": "stickers/pkm-gym-challenge-booster-box.webp",
+      "width": 600,
+      "height": 551,
+      "bytes": 41300,
+      "source": "C1-08-gym-challenge-booster-box-sticker.webp"
+    },
+    "pkm-gym-challenge-booster-pack": {
+      "url": "stickers/pkm-gym-challenge-booster-pack.webp",
+      "width": 362,
+      "height": 600,
+      "bytes": 40770,
+      "source": "C1-54-gym-challenge-booster-pack-sticker.webp"
+    },
+    "pkm-gym-heroes-booster-box": {
+      "url": "stickers/pkm-gym-heroes-booster-box.webp",
+      "width": 600,
+      "height": 527,
+      "bytes": 45364,
+      "source": "C1-07-gym-heroes-booster-box-sticker.webp"
+    },
+    "pkm-gym-heroes-booster-pack": {
+      "url": "stickers/pkm-gym-heroes-booster-pack.webp",
+      "width": 354,
+      "height": 600,
+      "bytes": 36340,
+      "source": "C1-53-gym-heroes-booster-pack-sticker.webp"
+    },
+    "pkm-heartgold-and-soulsilver-booster-box": {
+      "url": "stickers/pkm-heartgold-and-soulsilver-booster-box.webp",
+      "width": 600,
+      "height": 526,
+      "bytes": 81002,
+      "source": "C1-44-heartgold-soulsilver-booster-box-sticker.webp"
+    },
+    "pkm-heartgold-and-soulsilver-booster-pack": {
+      "url": "stickers/pkm-heartgold-and-soulsilver-booster-pack.webp",
+      "width": 350,
+      "height": 600,
+      "bytes": 46430,
+      "source": "C1-61-heartgold-soulsilver-booster-pack-sticker.webp"
+    },
+    "pkm-hidden-fates-booster-pack": {
+      "url": "stickers/pkm-hidden-fates-booster-pack.webp",
+      "width": 287,
+      "height": 464,
+      "bytes": 36908,
+      "source": "H01-hidden-fates-booster-pack-sticker.png"
+    },
+    "pkm-hidden-fates-hidden-fates-collection-charizard-gx": {
+      "url": "stickers/pkm-hidden-fates-hidden-fates-collection-charizard-gx.webp",
+      "width": 462,
+      "height": 359,
+      "bytes": 37588,
+      "source": "H12-hidden-fates-collection-charizard-gx-representative-sticker.png"
+    },
+    "pkm-hidden-fates-elite-trainer-box": {
+      "url": "stickers/pkm-hidden-fates-elite-trainer-box.webp",
+      "width": 600,
+      "height": 496,
+      "bytes": 40488,
+      "source": "H02-hidden-fates-elite-trainer-box-sticker.png"
+    },
+    "pkm-hidden-fates-sealed-great-ball-collection": {
+      "url": "stickers/pkm-hidden-fates-sealed-great-ball-collection.webp",
+      "width": 600,
+      "height": 410,
+      "bytes": 41226,
+      "source": "H09-hidden-fates-great-ball-collection-shiny-zoroark-gx-sticker.png"
+    },
+    "pkm-hidden-fates-premium-powers-collection": {
+      "url": "stickers/pkm-hidden-fates-premium-powers-collection.webp",
+      "width": 600,
+      "height": 455,
+      "bytes": 59882,
+      "source": "H11-hidden-fates-premium-powers-collection-sticker.png"
+    },
+    "pkm-hidden-fates-charizard-gx-tin": {
+      "url": "stickers/pkm-hidden-fates-charizard-gx-tin.webp",
+      "width": 467,
+      "height": 600,
+      "bytes": 48640,
+      "source": "H06-hidden-fates-tin-charizard-gx-sticker.png"
+    },
+    "pkm-hidden-fates-gyarados-gx-tin": {
+      "url": "stickers/pkm-hidden-fates-gyarados-gx-tin.webp",
+      "width": 487,
+      "height": 600,
+      "bytes": 48828,
+      "source": "H07-hidden-fates-tin-gyarados-gx-sticker.png"
+    },
+    "pkm-hidden-fates-raichu-gx-hidden-fates-tin": {
+      "url": "stickers/pkm-hidden-fates-raichu-gx-hidden-fates-tin.webp",
+      "width": 488,
+      "height": 600,
+      "bytes": 46954,
+      "source": "H08-hidden-fates-tin-raichu-gx-sticker.png"
+    },
+    "pkm-hidden-fates-ultra-ball-collection": {
+      "url": "stickers/pkm-hidden-fates-ultra-ball-collection.webp",
+      "width": 600,
+      "height": 424,
+      "bytes": 47884,
+      "source": "H10-hidden-fates-ultra-ball-collection-shiny-metagross-gx-sticker.png"
+    },
+    "pkm-hidden-fates-ultra-premium-collection-box": {
+      "url": "stickers/pkm-hidden-fates-ultra-premium-collection-box.webp",
+      "width": 600,
+      "height": 354,
+      "bytes": 49994,
+      "source": "H03-hidden-fates-ultra-premium-collection-sticker.png"
+    },
+    "pkm-triumphant-booster-box": {
+      "url": "stickers/pkm-triumphant-booster-box.webp",
+      "width": 513,
+      "height": 600,
+      "bytes": 56398,
+      "source": "C1-47-hs-triumphant-booster-box-sticker.webp"
+    },
+    "pkm-undaunted-booster-box": {
+      "url": "stickers/pkm-undaunted-booster-box.webp",
+      "width": 600,
+      "height": 306,
+      "bytes": 32808,
+      "source": "C1-46-hs-undaunted-booster-box-sticker.webp"
+    },
+    "pkm-unleashed-booster-box": {
+      "url": "stickers/pkm-unleashed-booster-box.webp",
+      "width": 482,
+      "height": 459,
+      "bytes": 65306,
+      "source": "C1-45-hs-unleashed-booster-box-sticker.webp"
+    },
+    "pkm-journey-together-booster-box": {
+      "url": "stickers/pkm-journey-together-booster-box.webp",
+      "width": 445,
+      "height": 600,
+      "bytes": 57554,
+      "source": "C2-29-journey-together-booster-box-sticker.webp"
+    },
+    "pkm-journey-together-booster-bundle": {
+      "url": "stickers/pkm-journey-together-booster-bundle.webp",
+      "width": 483,
+      "height": 600,
+      "bytes": 57044,
+      "source": "C2-77-journey-together-booster-bundle-sticker.webp"
+    },
+    "pkm-journey-together-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-journey-together-elite-trainer-box-pokemon-center.webp",
+      "width": 580,
+      "height": 553,
+      "bytes": 38716,
+      "source": "C2-60-journey-together-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-journey-together-sleeved-booster-pack": {
+      "url": "stickers/pkm-journey-together-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 39374,
+      "source": "D56-journey-together-sleeved-booster-pack.png"
+    },
+    "pkm-legendary-collection-booster-box": {
+      "url": "stickers/pkm-legendary-collection-booster-box.webp",
+      "width": 600,
+      "height": 551,
+      "bytes": 46106,
+      "source": "C1-13-legendary-collection-booster-box-sticker.webp"
+    },
+    "pkm-legendary-collection-booster-pack": {
+      "url": "stickers/pkm-legendary-collection-booster-pack.webp",
+      "width": 367,
+      "height": 600,
+      "bytes": 52468,
+      "source": "C1-57-legendary-collection-booster-pack-sticker.webp"
+    },
+    "pkm-legendary-treasures-booster-pack": {
+      "url": "stickers/pkm-legendary-treasures-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 39014,
+      "source": "D09-legendary-treasures-booster-pack.png"
+    },
+    "pkm-lost-origin-3-pack-blister": {
+      "url": "stickers/pkm-lost-origin-3-pack-blister.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 58850,
+      "source": "D42-lost-origin-3-pack-blister.png"
+    },
+    "pkm-lost-origin-elite-trainer-box": {
+      "url": "stickers/pkm-lost-origin-elite-trainer-box.webp",
+      "width": 600,
+      "height": 557,
+      "bytes": 40780,
+      "source": "C2-45-lost-origin-elite-trainer-box-giratina-sticker.webp"
+    },
+    "pkm-lost-origin-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-lost-origin-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 531,
+      "bytes": 59238,
+      "source": "C2-46-lost-origin-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-sword-and-shield-marnie-premium-tournament-collection": {
+      "url": "stickers/pkm-sword-and-shield-marnie-premium-tournament-collection.webp",
+      "width": 320,
+      "height": 600,
+      "bytes": 32746,
+      "source": "P08-marnie-premium-tournament-collection-sticker.png"
+    },
+    "pkm-phantasmal-flames-mega-charizard-x-ex-ultra-premium-collection": {
+      "url": "stickers/pkm-phantasmal-flames-mega-charizard-x-ex-ultra-premium-collection.webp",
+      "width": 384,
+      "height": 280,
+      "bytes": 23338,
+      "source": "C2-70-mega-charizard-x-ex-ultra-premium-collection-sticker.webp"
+    },
+    "pkm-mega-evolution-booster-bundle": {
+      "url": "stickers/pkm-mega-evolution-booster-bundle.webp",
+      "width": 457,
+      "height": 600,
+      "bytes": 60456,
+      "source": "C2-79-mega-evolution-booster-bundle-sticker.webp"
+    },
+    "pkm-mega-evolution-booster-pack": {
+      "url": "stickers/pkm-mega-evolution-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 41498,
+      "source": "D60-mega-evolution-booster-pack.png"
+    },
+    "pkm-mega-evolution-elite-trainer-box-pokemon-center-gardevoir": {
+      "url": "stickers/pkm-mega-evolution-elite-trainer-box-pokemon-center-gardevoir.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 49868,
+      "source": "C2-64-mega-evolution-pokemon-center-elite-trainer-box-mega-gardevoir-sticker.webp"
+    },
+    "pkm-neo-destiny-booster-box": {
+      "url": "stickers/pkm-neo-destiny-booster-box.webp",
+      "width": 475,
+      "height": 463,
+      "bytes": 33992,
+      "source": "C1-12-neo-destiny-booster-box-sticker.webp"
+    },
+    "pkm-neo-destiny-booster-pack": {
+      "url": "stickers/pkm-neo-destiny-booster-pack.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 42408,
+      "source": "C1-56-neo-destiny-booster-pack-sticker.webp"
+    },
+    "pkm-neo-genesis-booster-box": {
+      "url": "stickers/pkm-neo-genesis-booster-box.webp",
+      "width": 413,
+      "height": 372,
+      "bytes": 30720,
+      "source": "C1-09-neo-genesis-booster-box-sticker.webp"
+    },
+    "pkm-neo-revelation-booster-box": {
+      "url": "stickers/pkm-neo-revelation-booster-box.webp",
+      "width": 600,
+      "height": 564,
+      "bytes": 50080,
+      "source": "C1-11-neo-revelation-booster-box-sticker.webp"
+    },
+    "pkm-next-destinies-booster-pack": {
+      "url": "stickers/pkm-next-destinies-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 41134,
+      "source": "D03-next-destinies-booster-pack.png"
+    },
+    "pkm-obsidian-flames-booster-box": {
+      "url": "stickers/pkm-obsidian-flames-booster-box.webp",
+      "width": 600,
+      "height": 539,
+      "bytes": 62004,
+      "source": "C2-23-obsidian-flames-booster-box-sticker.webp"
+    },
+    "pkm-obsidian-flames-booster-bundle": {
+      "url": "stickers/pkm-obsidian-flames-booster-bundle.webp",
+      "width": 235,
+      "height": 307,
+      "bytes": 22606,
+      "source": "C2-73-obsidian-flames-booster-bundle-sticker.webp"
+    },
+    "pkm-obsidian-flames-sleeved-booster-pack": {
+      "url": "stickers/pkm-obsidian-flames-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 40932,
+      "source": "D47-obsidian-flames-sleeved-booster-pack.png"
+    },
+    "pkm-paldea-evolved-booster-box": {
+      "url": "stickers/pkm-paldea-evolved-booster-box.webp",
+      "width": 600,
+      "height": 523,
+      "bytes": 56578,
+      "source": "C2-22-paldea-evolved-booster-box-sticker.webp"
+    },
+    "pkm-paldea-evolved-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-paldea-evolved-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 488,
+      "bytes": 48666,
+      "source": "C2-52-paldea-evolved-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-paldea-evolved-sleeved-booster-pack": {
+      "url": "stickers/pkm-paldea-evolved-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 29382,
+      "source": "D46-paldea-evolved-sleeved-booster-pack.png"
+    },
+    "pkm-paldean-fates-booster-pack": {
+      "url": "stickers/pkm-paldean-fates-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 44598,
+      "source": "D50-paldean-fates-booster-pack.png"
+    },
+    "pkm-paradox-rift-3-pack-blister": {
+      "url": "stickers/pkm-paradox-rift-3-pack-blister.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 64214,
+      "source": "D49-paradox-rift-3-pack-blister.png"
+    },
+    "pkm-paradox-rift-booster-box": {
+      "url": "stickers/pkm-paradox-rift-booster-box.webp",
+      "width": 600,
+      "height": 421,
+      "bytes": 31040,
+      "source": "C2-24-paradox-rift-booster-box-sticker.webp"
+    },
+    "pkm-paradox-rift-elite-trainer-box-roaring-moon-pokemon-center": {
+      "url": "stickers/pkm-paradox-rift-elite-trainer-box-roaring-moon-pokemon-center.webp",
+      "width": 600,
+      "height": 570,
+      "bytes": 37500,
+      "source": "C2-56-paradox-rift-pokemon-center-elite-trainer-box-roaring-moon-sticker.webp"
+    },
+    "pkm-perfect-order-booster-box": {
+      "url": "stickers/pkm-perfect-order-booster-box.webp",
+      "width": 600,
+      "height": 585,
+      "bytes": 40174,
+      "source": "C2-03-perfect-order-booster-box-sticker.webp"
+    },
+    "pkm-perfect-order-booster-pack": {
+      "url": "stickers/pkm-perfect-order-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 34944,
+      "source": "D65-perfect-order-booster-pack.png"
+    },
+    "pkm-perfect-order-elite-trainer-box": {
+      "url": "stickers/pkm-perfect-order-elite-trainer-box.webp",
+      "width": 600,
+      "height": 528,
+      "bytes": 53938,
+      "source": "C2-65-perfect-order-elite-trainer-box-sticker.webp"
+    },
+    "pkm-perfect-order-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-perfect-order-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 554,
+      "bytes": 52464,
+      "source": "C2-75-perfect-order-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-phantasmal-flames-3-pack-blister-weavile": {
+      "url": "stickers/pkm-phantasmal-flames-3-pack-blister-weavile.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 56684,
+      "source": "D63-phantasmal-flames-3-pack-blister.png"
+    },
+    "pkm-phantasmal-flames-booster-box": {
+      "url": "stickers/pkm-phantasmal-flames-booster-box.webp",
+      "width": 450,
+      "height": 600,
+      "bytes": 44496,
+      "source": "C2-32-phantasmal-flames-booster-box-sticker.webp"
+    },
+    "pkm-phantasmal-flames-booster-bundle": {
+      "url": "stickers/pkm-phantasmal-flames-booster-bundle.webp",
+      "width": 277,
+      "height": 361,
+      "bytes": 28800,
+      "source": "C2-80-phantasmal-flames-booster-bundle-sticker.webp"
+    },
+    "pkm-phantasmal-flames-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-phantasmal-flames-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 568,
+      "bytes": 43844,
+      "source": "C2-67-phantasmal-flames-pokemon-center-elite-trainer-box-sticker.webp"
+    },
+    "pkm-phantasmal-flames-sleeved-booster-pack": {
+      "url": "stickers/pkm-phantasmal-flames-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 40100,
+      "source": "D62-phantasmal-flames-sleeved-booster-pack.png"
+    },
+    "pkm-phantom-forces-booster-pack": {
+      "url": "stickers/pkm-phantom-forces-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 44876,
+      "source": "D13-phantom-forces-booster-pack.png"
+    },
+    "pkm-pitch-black-booster-box": {
+      "url": "stickers/pkm-pitch-black-booster-box.webp",
+      "width": 449,
+      "height": 600,
+      "bytes": 47982,
+      "source": "C2-11-pitch-black-booster-box-sticker.webp"
+    },
+    "pkm-pitch-black-booster-pack": {
+      "url": "stickers/pkm-pitch-black-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 47262,
+      "source": "D67-pitch-black-booster-pack.png"
+    },
+    "pkm-plasma-storm-booster-box": {
+      "url": "stickers/pkm-plasma-storm-booster-box.webp",
+      "width": 480,
+      "height": 600,
+      "bytes": 74690,
+      "source": "C2-02-plasma-storm-booster-box-sticker.webp"
+    },
+    "pkm-plasma-storm-booster-pack": {
+      "url": "stickers/pkm-plasma-storm-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 48410,
+      "source": "D07-plasma-storm-booster-pack.png"
+    },
+    "pkm-plasma-storm-elite-trainer-box": {
+      "url": "stickers/pkm-plasma-storm-elite-trainer-box.webp",
+      "width": 569,
+      "height": 600,
+      "bytes": 30262,
+      "source": "C2-33-plasma-storm-elite-trainer-box-lugia-sticker.webp"
+    },
+    "pkm-arceus-booster-box": {
+      "url": "stickers/pkm-arceus-booster-box.webp",
+      "width": 390,
+      "height": 403,
+      "bytes": 37016,
+      "source": "C1-43-platinum-arceus-booster-box-sticker.webp"
+    },
+    "pkm-platinum-booster-box": {
+      "url": "stickers/pkm-platinum-booster-box.webp",
+      "width": 600,
+      "height": 475,
+      "bytes": 51636,
+      "source": "C1-40-platinum-booster-box-sticker.webp"
+    },
+    "pkm-rising-rivals-booster-box": {
+      "url": "stickers/pkm-rising-rivals-booster-box.webp",
+      "width": 499,
+      "height": 517,
+      "bytes": 47048,
+      "source": "C1-41-platinum-rising-rivals-booster-box-sticker.webp"
+    },
+    "pkm-supreme-victors-booster-box": {
+      "url": "stickers/pkm-supreme-victors-booster-box.webp",
+      "width": 575,
+      "height": 600,
+      "bytes": 35470,
+      "source": "C1-42-platinum-supreme-victors-booster-box-sticker.webp"
+    },
+    "pkm-primal-clash-sleeved-booster-pack": {
+      "url": "stickers/pkm-primal-clash-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 35610,
+      "source": "D14-primal-clash-sleeved-booster-pack.png"
+    },
+    "pkm-prismatic-evolutions-booster-pack": {
+      "url": "stickers/pkm-prismatic-evolutions-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 54072,
+      "source": "D55-prismatic-evolutions-booster-pack.png"
+    },
+    "pkm-rebel-clash-sleeved-booster-pack": {
+      "url": "stickers/pkm-rebel-clash-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 37258,
+      "source": "D32-rebel-clash-sleeved-booster-pack.png"
+    },
+    "pkm-roaring-skies-3-pack-blister": {
+      "url": "stickers/pkm-roaring-skies-3-pack-blister.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 62944,
+      "source": "D15-roaring-skies-3-pack-blister.png"
+    },
+    "pkm-roaring-skies-booster-box": {
+      "url": "stickers/pkm-roaring-skies-booster-box.webp",
+      "width": 473,
+      "height": 600,
+      "bytes": 56442,
+      "source": "C2-06-roaring-skies-booster-box-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-base-set-booster-box": {
+      "url": "stickers/pkm-scarlet-and-violet-base-set-booster-box.webp",
+      "width": 460,
+      "height": 600,
+      "bytes": 54176,
+      "source": "C2-21-scarlet-violet-booster-box-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-base-booster-bundle": {
+      "url": "stickers/pkm-scarlet-and-violet-base-booster-bundle.webp",
+      "width": 456,
+      "height": 600,
+      "bytes": 59060,
+      "source": "C2-71-scarlet-violet-booster-bundle-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-elite-trainer-box-koraidon-pokemon-center": {
+      "url": "stickers/pkm-scarlet-and-violet-elite-trainer-box-koraidon-pokemon-center.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 36932,
+      "source": "C2-48-scarlet-violet-pokemon-center-elite-trainer-box-koraidon-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-elite-trainer-box-miraidon-pokemon-center": {
+      "url": "stickers/pkm-scarlet-and-violet-elite-trainer-box-miraidon-pokemon-center.webp",
+      "width": 600,
+      "height": 571,
+      "bytes": 34174,
+      "source": "C2-50-scarlet-violet-pokemon-center-elite-trainer-box-miraidon-sticker.webp"
+    },
+    "pkm-scarlet-and-violet-151-booster-pack": {
+      "url": "stickers/pkm-scarlet-and-violet-151-booster-pack.webp",
+      "width": 255,
+      "height": 441,
+      "bytes": 27166,
+      "source": "V01-scarlet-and-violet-151-booster-pack-sticker.png"
+    },
+    "pkm-scarlet-and-violet-sleeved-booster-pack": {
+      "url": "stickers/pkm-scarlet-and-violet-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 38470,
+      "source": "D45-scarlet-violet-sleeved-booster-pack.png"
+    },
+    "pkm-shining-fates-booster-pack": {
+      "url": "stickers/pkm-shining-fates-booster-pack.webp",
+      "width": 353,
+      "height": 600,
+      "bytes": 38620,
+      "source": "S01-shining-fates-booster-pack-sticker.png"
+    },
+    "pkm-shining-fates-pikachu-v-collection-box": {
+      "url": "stickers/pkm-shining-fates-pikachu-v-collection-box.webp",
+      "width": 600,
+      "height": 495,
+      "bytes": 67320,
+      "source": "S03-shining-fates-collection-pikachu-v-sticker.png"
+    },
+    "pkm-shining-fates-boltund-v-tin": {
+      "url": "stickers/pkm-shining-fates-boltund-v-tin.webp",
+      "width": 600,
+      "height": 462,
+      "bytes": 61312,
+      "source": "S09-shining-fates-collection-shiny-boltund-v-representative-sticker.png"
+    },
+    "pkm-shining-fates-elite-trainer-box": {
+      "url": "stickers/pkm-shining-fates-elite-trainer-box.webp",
+      "width": 600,
+      "height": 535,
+      "bytes": 58144,
+      "source": "S02-shining-fates-elite-trainer-box-sticker.png"
+    },
+    "pkm-shining-fates-shining-fates-mini-tin": {
+      "url": "stickers/pkm-shining-fates-shining-fates-mini-tin.webp",
+      "width": 252,
+      "height": 388,
+      "bytes": 19002,
+      "source": "S08-shining-fates-mini-tin-representative-design-sticker.png"
+    },
+    "pkm-shining-fates-premium-collection-box-crobat": {
+      "url": "stickers/pkm-shining-fates-premium-collection-box-crobat.webp",
+      "width": 600,
+      "height": 375,
+      "bytes": 65062,
+      "source": "S04-shining-fates-premium-collection-shiny-crobat-vmax-sticker.png"
+    },
+    "pkm-shining-fates-premium-collection-box-dragapult": {
+      "url": "stickers/pkm-shining-fates-premium-collection-box-dragapult.webp",
+      "width": 600,
+      "height": 372,
+      "bytes": 64310,
+      "source": "S05-shining-fates-premium-collection-shiny-dragapult-vmax-sticker.png"
+    },
+    "pkm-shining-fates-cramorant-v-tin": {
+      "url": "stickers/pkm-shining-fates-cramorant-v-tin.webp",
+      "width": 327,
+      "height": 271,
+      "bytes": 21884,
+      "source": "S06-shining-fates-v-tin-cramorant-v-representative-sticker.png"
+    },
+    "pkm-shining-legends-booster-pack": {
+      "url": "stickers/pkm-shining-legends-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 35598,
+      "source": "D23-shining-legends-booster-pack.png"
+    },
+    "pkm-shrouded-fable-booster-pack": {
+      "url": "stickers/pkm-shrouded-fable-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 53956,
+      "source": "D53-shrouded-fable-booster-pack.png"
+    },
+    "pkm-silver-tempest-sleeved-booster-pack": {
+      "url": "stickers/pkm-silver-tempest-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 39884,
+      "source": "D43-silver-tempest-sleeved-booster-pack.png"
+    },
+    "pkm-skyridge-booster-box": {
+      "url": "stickers/pkm-skyridge-booster-box.webp",
+      "width": 600,
+      "height": 536,
+      "bytes": 53364,
+      "source": "C1-16-skyridge-booster-box-sticker.webp"
+    },
+    "pkm-skyridge-booster-pack": {
+      "url": "stickers/pkm-skyridge-booster-pack.webp",
+      "width": 352,
+      "height": 600,
+      "bytes": 33850,
+      "source": "C1-58-skyridge-booster-pack-sticker.webp"
+    },
+    "pkm-stellar-crown-booster-box": {
+      "url": "stickers/pkm-stellar-crown-booster-box.webp",
+      "width": 353,
+      "height": 475,
+      "bytes": 44420,
+      "source": "C2-27-stellar-crown-booster-box-sticker.webp"
+    },
+    "pkm-sun-and-moon-booster-box": {
+      "url": "stickers/pkm-sun-and-moon-booster-box.webp",
+      "width": 600,
+      "height": 560,
+      "bytes": 83614,
+      "source": "C2-08-sun-moon-booster-box-sticker.webp"
+    },
+    "pkm-sun-and-moon-elite-trainer-box-lunala": {
+      "url": "stickers/pkm-sun-and-moon-elite-trainer-box-lunala.webp",
+      "width": 570,
+      "height": 600,
+      "bytes": 45014,
+      "source": "C2-38-sun-moon-elite-trainer-box-lunala-sticker.webp"
+    },
+    "pkm-sun-and-moon-elite-trainer-box-solgaleo": {
+      "url": "stickers/pkm-sun-and-moon-elite-trainer-box-solgaleo.webp",
+      "width": 600,
+      "height": 502,
+      "bytes": 43534,
+      "source": "C2-37-sun-moon-elite-trainer-box-solgaleo-sticker.webp"
+    },
+    "pkm-sun-and-moon-booster-pack": {
+      "url": "stickers/pkm-sun-and-moon-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 47576,
+      "source": "D20-sun-moon-booster-pack.png"
+    },
+    "pkm-surging-sparks-booster-bundle": {
+      "url": "stickers/pkm-surging-sparks-booster-bundle.webp",
+      "width": 527,
+      "height": 600,
+      "bytes": 54384,
+      "source": "C2-76-surging-sparks-booster-bundle-sticker.webp"
+    },
+    "pkm-surging-sparks-sleeved-booster-pack": {
+      "url": "stickers/pkm-surging-sparks-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 35686,
+      "source": "D54-surging-sparks-sleeved-booster-pack.png"
+    },
+    "pkm-sword-and-shield-booster-box-base-set": {
+      "url": "stickers/pkm-sword-and-shield-booster-box-base-set.webp",
+      "width": 471,
+      "height": 600,
+      "bytes": 61488,
+      "source": "C2-14-sword-shield-booster-box-sticker.webp"
+    },
+    "pkm-sword-and-shield-elite-trainer-box-zacian": {
+      "url": "stickers/pkm-sword-and-shield-elite-trainer-box-zacian.webp",
+      "width": 600,
+      "height": 499,
+      "bytes": 21024,
+      "source": "C2-40-sword-shield-elite-trainer-box-zacian-sticker.webp"
+    },
+    "pkm-sword-and-shield-sleeved-booster-pack": {
+      "url": "stickers/pkm-sword-and-shield-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 34030,
+      "source": "D31-sword-shield-sleeved-booster-pack.png"
+    },
+    "pkm-team-rocket-booster-box": {
+      "url": "stickers/pkm-team-rocket-booster-box.webp",
+      "width": 600,
+      "height": 520,
+      "bytes": 35130,
+      "source": "C1-06-team-rocket-booster-box-sticker.webp"
+    },
+    "pkm-team-up-booster-box": {
+      "url": "stickers/pkm-team-up-booster-box.webp",
+      "width": 600,
+      "height": 481,
+      "bytes": 59544,
+      "source": "C2-12-team-up-booster-box-sticker.webp"
+    },
+    "pkm-team-up-booster-pack": {
+      "url": "stickers/pkm-team-up-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 49582,
+      "source": "D28-team-up-booster-pack.png"
+    },
+    "pkm-temporal-forces-booster-box": {
+      "url": "stickers/pkm-temporal-forces-booster-box.webp",
+      "width": 458,
+      "height": 600,
+      "bytes": 58754,
+      "source": "C2-25-temporal-forces-booster-box-sticker.webp"
+    },
+    "pkm-temporal-forces-sleeved-booster-pack": {
+      "url": "stickers/pkm-temporal-forces-sleeved-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 43838,
+      "source": "D51-temporal-forces-sleeved-booster-pack.png"
+    },
+    "pkm-promo-terapagos-ex-ultra-premium-collection-box": {
+      "url": "stickers/pkm-promo-terapagos-ex-ultra-premium-collection-box.webp",
+      "width": 600,
+      "height": 453,
+      "bytes": 20566,
+      "source": "C2-69-terapagos-ex-ultra-premium-collection-sticker.webp"
+    },
+    "pkm-twilight-masquerade-premium-checklane-blister-horsea": {
+      "url": "stickers/pkm-twilight-masquerade-premium-checklane-blister-horsea.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 42216,
+      "source": "D52-twilight-masquerade-checklane-blister.png"
+    },
+    "pkm-vivid-voltage-booster-box": {
+      "url": "stickers/pkm-vivid-voltage-booster-box.webp",
+      "width": 600,
+      "height": 523,
+      "bytes": 45482,
+      "source": "C2-15-vivid-voltage-booster-box-sticker.webp"
+    },
+    "pkm-white-flare-booster-pack": {
+      "url": "stickers/pkm-white-flare-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 36714,
+      "source": "D59-white-flare-booster-pack.png"
+    },
+    "pkm-xy-booster-box": {
+      "url": "stickers/pkm-xy-booster-box.webp",
+      "width": 415,
+      "height": 387,
+      "bytes": 30930,
+      "source": "C2-04-xy-booster-box-sticker.webp"
+    },
+    "pkm-xy-booster-pack": {
+      "url": "stickers/pkm-xy-booster-pack.webp",
+      "width": 600,
+      "height": 600,
+      "bytes": 54316,
+      "source": "D10-xy-booster-pack.png"
+    },
+    "pkm-xy-elite-trainer-box-xerneas": {
+      "url": "stickers/pkm-xy-elite-trainer-box-xerneas.webp",
+      "width": 496,
+      "height": 471,
+      "bytes": 25054,
+      "source": "C2-34-xy-elite-trainer-box-xerneas-sticker.webp"
+    },
+    "pkm-xy-elite-trainer-box-yveltal": {
+      "url": "stickers/pkm-xy-elite-trainer-box-yveltal.webp",
+      "width": 577,
+      "height": 498,
+      "bytes": 32838,
+      "source": "C2-35-xy-elite-trainer-box-yveltal-sticker.webp"
+    },
+    "op-starter-deck-14-3d2y-sealed-deck": {
+      "url": "stickers/op-starter-deck-14-3d2y-sealed-deck.webp",
+      "width": 324,
+      "height": 600,
+      "bytes": 51646,
+      "source": "C3-044-st-14-3d2y-english-starter-deck-sticker.webp"
+    },
+    "op-starter-deck-6-absolute-justice-sealed-deck": {
+      "url": "stickers/op-starter-deck-6-absolute-justice-sealed-deck.webp",
+      "width": 333,
+      "height": 600,
+      "bytes": 52332,
+      "source": "C3-040-st-06-absolute-justice-english-starter-deck-sticker.webp"
+    },
+    "op-adventure-on-kamis-island-booster-box": {
+      "url": "stickers/op-adventure-on-kamis-island-booster-box.webp",
+      "width": 600,
+      "height": 508,
+      "bytes": 40838,
+      "source": "C3-015-op-15-adventure-on-kami-s-island-english-booster-box-sticker.webp"
+    },
+    "op-starter-deck-4-animal-kingdom-pirates-sealed-deck": {
+      "url": "stickers/op-starter-deck-4-animal-kingdom-pirates-sealed-deck.webp",
+      "width": 321,
+      "height": 600,
+      "bytes": 47952,
+      "source": "C3-038-st-04-animal-kingdom-pirates-english-starter-deck-sticker.webp"
+    },
+    "op-extra-booster-anime-25th-collection-booster-box": {
+      "url": "stickers/op-extra-booster-anime-25th-collection-booster-box.webp",
+      "width": 600,
+      "height": 497,
+      "bytes": 38358,
+      "source": "C3-030-eb-02-anime-25th-collection-english-booster-box-sticker.webp"
+    },
+    "op-awakening-of-the-new-era-booster-pack": {
+      "url": "stickers/op-awakening-of-the-new-era-booster-pack.webp",
+      "width": 381,
+      "height": 600,
+      "bytes": 58674,
+      "source": "C3-026-op-05-awakening-of-the-new-era-english-single-booster-pack-sticker.webp"
+    },
+    "op-japanese-awakening-of-the-new-era-booster-box": {
+      "url": "stickers/op-japanese-awakening-of-the-new-era-booster-box.webp",
+      "width": 377,
+      "height": 600,
+      "bytes": 41424,
+      "source": "C3-022-op-05-awakening-of-the-new-era-japanese-booster-box-sticker.webp"
+    },
+    "op-starter-deck-7-big-mom-pirates-sealed-deck": {
+      "url": "stickers/op-starter-deck-7-big-mom-pirates-sealed-deck.webp",
+      "width": 353,
+      "height": 600,
+      "bytes": 47082,
+      "source": "C3-041-st-07-big-mom-pirates-english-starter-deck-sticker.webp"
+    },
+    "op-emperors-in-the-new-world-booster-pack": {
+      "url": "stickers/op-emperors-in-the-new-world-booster-pack.webp",
+      "width": 374,
+      "height": 600,
+      "bytes": 57818,
+      "source": "C3-027-op-09-emperors-in-the-new-world-english-single-booster-pack-sticker.webp"
+    },
+    "op-starter-deck-21-gear5-sealed-deck": {
+      "url": "stickers/op-starter-deck-21-gear5-sealed-deck.webp",
+      "width": 391,
+      "height": 600,
+      "bytes": 60522,
+      "source": "C3-045-st-21-gear-5-starter-deck-ex-english-starter-deck-sticker.webp"
+    },
+    "op-extra-booster-memorial-collection-sealed-booster-box": {
+      "url": "stickers/op-extra-booster-memorial-collection-sealed-booster-box.webp",
+      "width": 600,
+      "height": 493,
+      "bytes": 43256,
+      "source": "C3-029-eb-01-memorial-collection-english-booster-box-sticker.webp"
+    },
+    "op-premium-booster-premium-booster-display-prb01": {
+      "url": "stickers/op-premium-booster-premium-booster-display-prb01.webp",
+      "width": 600,
+      "height": 431,
+      "bytes": 39134,
+      "source": "C3-033-prb-01-one-piece-card-the-best-english-booster-box-sticker.webp"
+    },
+    "op-premium-booster-2-booster-box": {
+      "url": "stickers/op-premium-booster-2-booster-box.webp",
+      "width": 600,
+      "height": 409,
+      "bytes": 41334,
+      "source": "C3-034-prb-02-one-piece-card-the-best-vol-2-english-booster-box-sticker.webp"
+    },
+    "op-starter-deck-5-film-edition-sealed-deck": {
+      "url": "stickers/op-starter-deck-5-film-edition-sealed-deck.webp",
+      "width": 346,
+      "height": 600,
+      "bytes": 42790,
+      "source": "C3-039-st-05-one-piece-film-edition-english-starter-deck-sticker.webp"
+    },
+    "op-extra-booster-heroines-edition-booster-box": {
+      "url": "stickers/op-extra-booster-heroines-edition-booster-box.webp",
+      "width": 600,
+      "height": 515,
+      "bytes": 51914,
+      "source": "C3-031-eb-03-one-piece-heroines-edition-english-booster-box-sticker.webp"
+    },
+    "op-extra-booster-heroines-edition-vol-2-booster-box": {
+      "url": "stickers/op-extra-booster-heroines-edition-vol-2-booster-box.webp",
+      "width": 600,
+      "height": 400,
+      "bytes": 28732,
+      "source": "C3-032-eb-05-one-piece-heroines-edition-vol-2-english-booster-box-sticker.webp"
+    },
+    "op-japanese-pillars-of-strength-booster-box": {
+      "url": "stickers/op-japanese-pillars-of-strength-booster-box.webp",
+      "width": 347,
+      "height": 600,
+      "bytes": 53422,
+      "source": "C3-021-op-03-pillars-of-strength-japanese-booster-box-sticker.webp"
+    },
+    "op-starter-deck-23-red-shanks-sealed-deck": {
+      "url": "stickers/op-starter-deck-23-red-shanks-sealed-deck.webp",
+      "width": 332,
+      "height": 600,
+      "bytes": 45766,
+      "source": "C3-046-st-23-red-shanks-english-starter-deck-sticker.webp"
+    },
+    "op-japanese-romance-dawn-booster-pack": {
+      "url": "stickers/op-japanese-romance-dawn-booster-pack.webp",
+      "width": 306,
+      "height": 600,
+      "bytes": 48746,
+      "source": "C3-028-op-01-romance-dawn-japanese-single-booster-pack-sticker.webp"
+    },
+    "op-starter-deck-1-straw-hat-crew-sealed-deck": {
+      "url": "stickers/op-starter-deck-1-straw-hat-crew-sealed-deck.webp",
+      "width": 338,
+      "height": 600,
+      "bytes": 46578,
+      "source": "C3-035-st-01-straw-hat-crew-english-starter-deck-sticker.webp"
+    },
+    "op-starter-deck-37-desert-princess-and-the-pirates-sealed-deck": {
+      "url": "stickers/op-starter-deck-37-desert-princess-and-the-pirates-sealed-deck.webp",
+      "width": 330,
+      "height": 600,
+      "bytes": 55538,
+      "source": "C3-047-st-37-the-desert-princess-and-the-pirates-english-starter-deck-sticker.webp"
+    },
+    "op-dominance-of-god-booster-box": {
+      "url": "stickers/op-dominance-of-god-booster-box.webp",
+      "width": 600,
+      "height": 403,
+      "bytes": 34392,
+      "source": "C3-018-op-18-the-dominance-of-god-english-booster-box-sticker.webp"
+    },
+    "op-starter-deck-3-the-seven-warlords-of-the-sea-sealed-deck": {
+      "url": "stickers/op-starter-deck-3-the-seven-warlords-of-the-sea-sealed-deck.webp",
+      "width": 342,
+      "height": 600,
+      "bytes": 42206,
+      "source": "C3-037-st-03-the-seven-warlords-of-the-sea-english-starter-deck-sticker.webp"
+    },
+    "op-ultra-deck-the-three-brothers-sealed-deck": {
+      "url": "stickers/op-ultra-deck-the-three-brothers-sealed-deck.webp",
+      "width": 373,
+      "height": 600,
+      "bytes": 52606,
+      "source": "C3-043-st-13-the-three-brothers-ultra-deck-english-starter-deck-sticker.webp"
+    },
+    "op-ultra-deck-the-three-captains-sealed-deck": {
+      "url": "stickers/op-ultra-deck-the-three-captains-sealed-deck.webp",
+      "width": 386,
+      "height": 600,
+      "bytes": 47748,
+      "source": "C3-042-st-10-the-three-captains-ultra-deck-english-starter-deck-sticker.webp"
+    },
+    "op-the-time-of-battle-booster-box": {
+      "url": "stickers/op-the-time-of-battle-booster-box.webp",
+      "width": 600,
+      "height": 561,
+      "bytes": 63528,
+      "source": "C3-016-op-16-the-time-of-battle-english-booster-box-sticker.webp"
+    },
+    "op-worlds-strongest-warriors-booster-box": {
+      "url": "stickers/op-worlds-strongest-warriors-booster-box.webp",
+      "width": 600,
+      "height": 518,
+      "bytes": 65616,
+      "source": "C3-017-op-17-the-world-s-strongest-warriors-english-booster-box-sticker.webp"
+    },
+    "op-starter-deck-2-worst-generation-sealed-deck": {
+      "url": "stickers/op-starter-deck-2-worst-generation-sealed-deck.webp",
+      "width": 320,
+      "height": 600,
+      "bytes": 56438,
+      "source": "C3-036-st-02-worst-generation-english-starter-deck-sticker.webp"
+    },
+    "spt-basketball-1990-fleer-hobby-box": {
+      "url": "stickers/spt-basketball-1990-fleer-hobby-box.webp",
+      "width": 536,
+      "height": 600,
+      "bytes": 62516,
+      "source": "S006-1990-91-fleer-basketball-wax-box-sticker.webp"
+    },
+    "spt-basketball-1997-topps-chrome-hobby-box": {
+      "url": "stickers/spt-basketball-1997-topps-chrome-hobby-box.webp",
+      "width": 471,
+      "height": 290,
+      "bytes": 23140,
+      "source": "S008-1997-98-topps-chrome-basketball-hobby-box-sticker.webp"
+    },
+    "spt-baseball-2001-topps-chrome-hobby-box": {
+      "url": "stickers/spt-baseball-2001-topps-chrome-hobby-box.webp",
+      "width": 210,
+      "height": 309,
+      "bytes": 17308,
+      "source": "S031-2001-topps-chrome-baseball-series-2-hobby-box-sticker.webp"
+    },
+    "spt-baseball-2011-topps-update-retail-box": {
+      "url": "stickers/spt-baseball-2011-topps-update-retail-box.webp",
+      "width": 600,
+      "height": 344,
+      "bytes": 35152,
+      "source": "S032-2011-topps-update-baseball-retail-box-sticker.webp"
+    },
+    "spt-football-2012-panini-prizm-hobby-box": {
+      "url": "stickers/spt-football-2012-panini-prizm-hobby-box.webp",
+      "width": 600,
+      "height": 519,
+      "bytes": 57408,
+      "source": "S019-2012-panini-prizm-football-hobby-box-sticker.webp"
+    },
+    "spt-basketball-2012-panini-prizm-hobby-box": {
+      "url": "stickers/spt-basketball-2012-panini-prizm-hobby-box.webp",
+      "width": 600,
+      "height": 540,
+      "bytes": 49770,
+      "source": "S011-2012-13-panini-prizm-basketball-hobby-box-sticker.webp"
+    },
+    "spt-soccer-2014-panini-prizm-world-cup-hobby-box": {
+      "url": "stickers/spt-soccer-2014-panini-prizm-world-cup-hobby-box.webp",
+      "width": 520,
+      "height": 320,
+      "bytes": 24300,
+      "source": "S037-2014-panini-prizm-world-cup-hobby-box-sticker.webp"
+    },
+    "spt-football-2017-panini-prizm-hobby-box": {
+      "url": "stickers/spt-football-2017-panini-prizm-hobby-box.webp",
+      "width": 600,
+      "height": 535,
+      "bytes": 48738,
+      "source": "S020-2017-panini-prizm-football-hobby-box-sticker.webp"
+    },
+    "spt-soccer-2017-topps-chrome-uefa-champions-league-hobby-box": {
+      "url": "stickers/spt-soccer-2017-topps-chrome-uefa-champions-league-hobby-box.webp",
+      "width": 318,
+      "height": 581,
+      "bytes": 35250,
+      "source": "S040-2017-18-topps-chrome-ucl-hobby-box-sticker.webp"
+    },
+    "spt-soccer-2018-panini-prizm-world-cup-hobby-box": {
+      "url": "stickers/spt-soccer-2018-panini-prizm-world-cup-hobby-box.webp",
+      "width": 600,
+      "height": 447,
+      "bytes": 28472,
+      "source": "S038-2018-panini-prizm-world-cup-hobby-box-sticker.webp"
+    },
+    "spt-baseball-2018-topps-chrome-update-mega-box": {
+      "url": "stickers/spt-baseball-2018-topps-chrome-update-mega-box.webp",
+      "width": 514,
+      "height": 600,
+      "bytes": 80200,
+      "source": "S033-2018-topps-chrome-update-mega-box-sticker.webp"
+    },
+    "spt-baseball-2019-bowman-chrome-hobby-box": {
+      "url": "stickers/spt-baseball-2019-bowman-chrome-hobby-box.webp",
+      "width": 546,
+      "height": 600,
+      "bytes": 50390,
+      "source": "S034-2019-bowman-chrome-baseball-hobby-box-sticker.webp"
+    },
+    "spt-basketball-2019-panini-prizm-hobby-box": {
+      "url": "stickers/spt-basketball-2019-panini-prizm-hobby-box.webp",
+      "width": 410,
+      "height": 530,
+      "bytes": 30242,
+      "source": "S013-2019-20-panini-prizm-basketball-hobby-box-sticker.webp"
+    },
+    "spt-soccer-2019-topps-chrome-uefa-champions-league-hobby-box": {
+      "url": "stickers/spt-soccer-2019-topps-chrome-uefa-champions-league-hobby-box.webp",
+      "width": 369,
+      "height": 600,
+      "bytes": 30084,
+      "source": "S041-2019-20-topps-chrome-ucl-hobby-box-sticker.webp"
+    },
+    "spt-baseball-2020-bowman-chrome-hobby-box": {
+      "url": "stickers/spt-baseball-2020-bowman-chrome-hobby-box.webp",
+      "width": 436,
+      "height": 478,
+      "bytes": 35174,
+      "source": "S035-2020-bowman-chrome-baseball-hobby-box-sticker.webp"
+    },
+    "spt-football-2020-panini-prizm-hobby-box": {
+      "url": "stickers/spt-football-2020-panini-prizm-hobby-box.webp",
+      "width": 600,
+      "height": 366,
+      "bytes": 46904,
+      "source": "S021-2020-panini-prizm-football-hobby-box-sticker.webp"
+    },
+    "spt-f1-2020-topps-chrome-formula-1-hobby-box": {
+      "url": "stickers/spt-f1-2020-topps-chrome-formula-1-hobby-box.webp",
+      "width": 330,
+      "height": 577,
+      "bytes": 43554,
+      "source": "S044-2020-topps-chrome-formula-1-hobby-box-sticker.webp"
+    },
+    "spt-f1-2020-topps-chrome-formula-1-hobby-box-sapphire": {
+      "url": "stickers/spt-f1-2020-topps-chrome-formula-1-hobby-box-sapphire.webp",
+      "width": 600,
+      "height": 521,
+      "bytes": 38344,
+      "source": "S045-2020-topps-chrome-sapphire-edition-formula-1-hobby-box-sticker.webp"
+    },
+    "spt-basketball-2020-panini-prizm-blaster-box": {
+      "url": "stickers/spt-basketball-2020-panini-prizm-blaster-box.webp",
+      "width": 470,
+      "height": 600,
+      "bytes": 61648,
+      "source": "S014-2020-21-panini-prizm-basketball-blaster-box-sticker.webp"
+    },
+    "spt-football-2021-panini-donruss-optic-hobby-box": {
+      "url": "stickers/spt-football-2021-panini-donruss-optic-hobby-box.webp",
+      "width": 569,
+      "height": 407,
+      "bytes": 17024,
+      "source": "S023-2021-panini-optic-football-hobby-box-sticker.webp"
+    },
+    "spt-f1-2021-topps-chrome-formula-1-hobby-box": {
+      "url": "stickers/spt-f1-2021-topps-chrome-formula-1-hobby-box.webp",
+      "width": 600,
+      "height": 541,
+      "bytes": 43754,
+      "source": "S046-2021-topps-chrome-formula-1-hobby-box-sticker.webp"
+    },
+    "spt-soccer-2022-panini-prizm-world-cup-hobby-box": {
+      "url": "stickers/spt-soccer-2022-panini-prizm-world-cup-hobby-box.webp",
+      "width": 600,
+      "height": 506,
+      "bytes": 54374,
+      "source": "S039-2022-panini-prizm-world-cup-hobby-box-sticker.webp"
+    },
+    "spt-f1-2022-topps-chrome-formula-1-hobby-box": {
+      "url": "stickers/spt-f1-2022-topps-chrome-formula-1-hobby-box.webp",
+      "width": 374,
+      "height": 600,
+      "bytes": 37066,
+      "source": "S047-2022-topps-chrome-formula-1-hobby-box-sticker.webp"
+    },
+    "spt-soccer-2022-topps-chrome-uefa-club-competitions-hobby-box-lite": {
+      "url": "stickers/spt-soccer-2022-topps-chrome-uefa-club-competitions-hobby-box-lite.webp",
+      "width": 600,
+      "height": 445,
+      "bytes": 29156,
+      "source": "S042-2022-23-topps-chrome-ucl-hobby-lite-box-sticker.webp"
+    },
+    "spt-football-2023-panini-prizm-blaster-box": {
+      "url": "stickers/spt-football-2023-panini-prizm-blaster-box.webp",
+      "width": 465,
+      "height": 600,
+      "bytes": 52354,
+      "source": "S024-2023-panini-prizm-football-blaster-box-sticker.webp"
+    },
+    "spt-football-2024-panini-prizm-mega-box": {
+      "url": "stickers/spt-football-2024-panini-prizm-mega-box.webp",
+      "width": 444,
+      "height": 600,
+      "bytes": 53410,
+      "source": "S025-2024-panini-prizm-football-mega-box-sticker.webp"
+    },
+    "spt-baseball-2024-topps-chrome-hobby-box": {
+      "url": "stickers/spt-baseball-2024-topps-chrome-hobby-box.webp",
+      "width": 406,
+      "height": 600,
+      "bytes": 49880,
+      "source": "S036-2024-topps-chrome-baseball-hobby-box-sticker.webp"
     }
   }
 }
