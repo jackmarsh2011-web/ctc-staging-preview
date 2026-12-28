@@ -219,7 +219,7 @@
   }
 
   function loadCalcData(basePath, dataFile) {
-    var root = (basePath || "../../").replace(/\/+$/, "") + "/ctc-staging-preview/assets/calculator-presets/";
+    var root = (basePath || "../../").replace(/\/+$/, "") + "/" + "assets/calculator-presets/";
     var pData = fetch(root + dataFile).then(function (r) {
       if (!r.ok) throw new Error("Failed to load " + dataFile + " (" + r.status + ")");
       return r.json();
