@@ -148,7 +148,7 @@
         "<span class=\"pn\">" + C.escapeHtml(p.name) + "</span>" +
         "<span class=\"pe\">" + C.escapeHtml(sub) + "</span>" +
         "<span class=\"pp\"><span><small>Raw</small>" + C.fmtMoney(p.prices_usd.raw, state.cur, CUR_META) + "</span>" +
-        "<span><small>PSA 10</small>" + C.fmtMoney(p.prices_usd.psa10, state.cur, CUR_META) + "</span></span>" +
+        "<span><small>PSA 10</small>" + C.fmtMoney(p.prices_usd.psa10, state.cur, CUR_META) + (isEstimate(p, "psa10") ? " <span class='est-mark'>Estimate</span>" : "") + "</span></span>" +
         C.sparkSvg(pts) + "</button>";
     }).join("");
     if (list.length > shown.length) {
@@ -198,6 +198,78 @@
     el("lbl-tier-name").textContent = "(" + t.tier + ")";
   }
 
+
+  function isEstimate(p, field) {
+    return !!(p && p.estimate_fields && p.estimate_fields.indexOf(field) !== -1);
+  }
+
+  function ensureEstimateUi() {
+    [["in-raw", "est-raw"], ["in-g8", "est-g8"], ["in-g9", "est-g9"], ["in-g10", "est-g10"]].forEach(function (pair) {
+      var input = el(pair[0]);
+      if (!input || el(pair[1])) return;
+      var label = input.parentNode.querySelector("label");
+      if (!label) return;
+      var mark = document.createElement("span");
+      mark.id = pair[1];
+      mark.className = "est-mark is-hidden";
+      mark.textContent = "Estimate";
+      label.appendChild(document.createTextNode(" "));
+      label.appendChild(mark);
+    });
+    var row = el("in-raw") && el("in-raw").closest(".row2");
+    if (row && !el("g-estimate-note")) {
+      var note = document.createElement("p");
+      note.id = "g-estimate-note";
+      note.className = "hint is-hidden";
+      note.textContent = "Estimate: this is the source's estimate, with no recorded sales at that grade.";
+      row.parentNode.insertBefore(note, row.nextSibling);
+    }
+    var summary = el("r-summary");
+    if (summary && !el("r-estimate-note")) {
+      var near = document.createElement("p");
+      near.id = "r-estimate-note";
+      near.className = "hint is-hidden";
+      near.textContent = "This result uses an estimated guide price.";
+      summary.parentNode.insertBefore(near, summary.nextSibling);
+    }
+  }
+
+  function fieldStillPreset(current, presetValue) {
+    if (current === null || presetValue === null || presetValue === undefined) return false;
+    return Math.abs(Number(current) - Number(presetValue)) < 0.011;
+  }
+
+  function updateEstimateMarks() {
+    ensureEstimateUi();
+    var p = state.cat === "custom" ? null : currentPreset();
+    var g10Key = state.grader === "CGC" ? "cgc10" : (state.grader === "BGS" ? "bgs10" : "psa10");
+    var checks = [
+      ["est-raw", "raw", state.rawUsd, p && p.prices_usd ? p.prices_usd.raw : null],
+      ["est-g8", "grade8", state.g8Usd, p && p.prices_usd ? p.prices_usd.grade8 : null],
+      ["est-g9", "grade9", state.g9Usd, p && p.prices_usd ? p.prices_usd.grade9 : null],
+      ["est-g10", g10Key, state.g10Usd, p && p.prices_usd ? p.prices_usd[g10Key] : null]
+    ];
+    var any = false;
+    var used = false;
+    checks.forEach(function (c) {
+      var on = !!(p && isEstimate(p, c[1]) && fieldStillPreset(c[2], c[3]));
+      var node = el(c[0]);
+      if (node) node.classList.toggle("is-hidden", !on);
+      if (on) {
+        any = true;
+        if (c[1] === "raw") used = true;
+        else if (state.mode === "prob") used = true;
+        else if (c[1] === "grade8" && state.singleGrade === 8) used = true;
+        else if (c[1] === "grade9" && state.singleGrade === 9) used = true;
+        else if ((c[1] === "psa10" || c[1] === "cgc10" || c[1] === "bgs10") && state.singleGrade !== 8 && state.singleGrade !== 9) used = true;
+      }
+    });
+    var note = el("g-estimate-note");
+    if (note) note.classList.toggle("is-hidden", !any);
+    var near = el("r-estimate-note");
+    if (near) near.classList.toggle("is-hidden", !used);
+  }
+
   function currentPreset() {
     return DATA.presets.find(function (p) { return p.id === state.presetId; }) || null;
   }
@@ -209,8 +281,8 @@
     state.rawUsd = numOrNull(p.prices_usd.raw);
     state.g8Usd = numOrNull(p.prices_usd.grade8);
     state.g9Usd = numOrNull(p.prices_usd.grade9);
-    var g10Key = (state.grader === "CGC" && isNum(p.prices_usd.cgc10)) ? "cgc10" : ((state.grader === "BGS" && isNum(p.prices_usd.bgs10)) ? "bgs10" : "psa10");
-    state.g10Usd = isNum(p.prices_usd[g10Key]) ? p.prices_usd[g10Key] : numOrNull(p.prices_usd.psa10);
+    var g10Key = state.grader === "CGC" ? "cgc10" : (state.grader === "BGS" ? "bgs10" : "psa10");
+    state.g10Usd = numOrNull(p.prices_usd[g10Key]);
     syncInputsFromState(); renderLoadedCard(p); renderPresets(); recalc();
   }
 
@@ -288,6 +360,7 @@
     var mDesc = state.mode === "prob" ? "Weighted across your grade chances, grading" : "At Grade " + state.singleGrade + ", grading";
     el("r-summary").innerHTML = mDesc + " nets about <b>" + C.fmtMoney(gradedNet, state.cur, CUR_META) + "</b> after fees, compared with <b>" + C.fmtMoney(rawNet, state.cur, CUR_META) + "</b> sold raw.";
     if (missingGrade) el("r-summary").textContent = "No sourced guide price for this grade.";
+    updateEstimateMarks();
 
     el("k-raw").textContent = C.fmtMoney(rawNet, state.cur, CUR_META);
     el("k-ev-lbl").textContent = state.mode === "prob" ? "Expected net if graded" : "Net at Grade " + state.singleGrade;
@@ -388,8 +461,8 @@
         b.classList.add("is-on"); state.grader = b.dataset.grader; populateTiers();
         var p = currentPreset();
         if (p && state.cat !== "custom") {
-          var g10Key = (state.grader === "CGC" && isNum(p.prices_usd.cgc10)) ? "cgc10" : ((state.grader === "BGS" && isNum(p.prices_usd.bgs10)) ? "bgs10" : "psa10");
-          state.g10Usd = isNum(p.prices_usd[g10Key]) ? p.prices_usd[g10Key] : numOrNull(p.prices_usd.psa10);
+          var g10Key = state.grader === "CGC" ? "cgc10" : (state.grader === "BGS" ? "bgs10" : "psa10");
+          state.g10Usd = numOrNull(p.prices_usd[g10Key]);
           el("in-g10").value = C.toDisplayNum(state.g10Usd, state.cur, CUR_META);
         }
         recalc();

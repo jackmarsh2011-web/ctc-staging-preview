@@ -125,7 +125,7 @@
       return "<button type=\"button\" class=\"preset" + on + "\" data-id=\"" + C.escapeHtml(p.id) + "\">" +
         "<span class=\"pn\">" + C.escapeHtml(p.name) + "</span>" +
         "<span class=\"pe\">" + C.escapeHtml(C.formatTypeLabel(p.format || p.product_type)) + "</span>" +
-        "<span class=\"pp\"><span><small>Sealed</small>" + C.fmtMoney(p.sealed_price_usd, state.cur, CUR_META) + "</span>" +
+        "<span class=\"pp\"><span><small>Sealed</small>" + C.fmtMoney(p.sealed_price_usd, state.cur, CUR_META) + ((p.estimate_fields && p.estimate_fields.indexOf("sealed") !== -1) ? " <span class='est-mark'>Estimate</span>" : "") + "</span>" +
         "<span><small>" + pk + "</small></span></span>" +
         C.sparkSvg(pts) + "</button>";
     }).join("");
@@ -147,6 +147,51 @@
     if (Array.isArray(p.history_usd.sealed)) return p.history_usd.sealed;
     if (Array.isArray(p.history_usd.raw)) return p.history_usd.raw;
     return null;
+  }
+
+
+  function ensureSealedEstimateUi() {
+    var input = el("in-sealed");
+    if (input && !el("est-sealed")) {
+      var label = input.parentNode.querySelector("label");
+      if (label) {
+        var mark = document.createElement("span");
+        mark.id = "est-sealed";
+        mark.className = "est-mark is-hidden";
+        mark.textContent = "Estimate";
+        label.appendChild(document.createTextNode(" "));
+        label.appendChild(mark);
+      }
+    }
+    var row = input && input.closest(".row2");
+    if (row && !el("s-estimate-note")) {
+      var note = document.createElement("p");
+      note.id = "s-estimate-note";
+      note.className = "hint is-hidden";
+      note.textContent = "Estimate: this is the source's estimate, with no recorded sales.";
+      row.parentNode.insertBefore(note, row.nextSibling);
+    }
+    var summary = el("sr-summary");
+    if (summary && !el("sr-estimate-note")) {
+      var near = document.createElement("p");
+      near.id = "sr-estimate-note";
+      near.className = "hint is-hidden";
+      near.textContent = "This result uses an estimated guide price.";
+      summary.parentNode.insertBefore(near, summary.nextSibling);
+    }
+  }
+
+  function updateSealedEstimateMarks() {
+    ensureSealedEstimateUi();
+    var p = state.cat === "custom" ? null : currentPreset();
+    var estimated = !!(p && p.estimate_fields && p.estimate_fields.indexOf("sealed") !== -1);
+    var same = estimated && state.sealedUsd != null && p.sealed_price_usd != null && Math.abs(Number(state.sealedUsd) - Number(p.sealed_price_usd)) < 0.011;
+    var mark = el("est-sealed");
+    if (mark) mark.classList.toggle("is-hidden", !same);
+    var note = el("s-estimate-note");
+    if (note) note.classList.toggle("is-hidden", !same);
+    var near = el("sr-estimate-note");
+    if (near) near.classList.toggle("is-hidden", !same);
   }
 
   function currentPreset() {
@@ -224,6 +269,7 @@
   }
 
   function recalc() {
+    updateSealedEstimateMarks();
     var p = state.cat === "custom" ? null : currentPreset();
     var sealedNet = C.sellingNetUsd(state.sealedUsd || 0, state.feePlat, state.customFee, CUR_META);
     var packs = Math.max(0, Number(state.packs) || 0);

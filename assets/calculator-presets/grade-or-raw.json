@@ -10,7 +10,8 @@
     },
     "grade_label_note": "grade8 and grade9 are PriceCharting/SportsCardsPro grade-level guide prices across grading companies. psa10 is PSA-specific.",
     "tightened": "2026-12-28",
-    "prices_checked": "2026-12-28"
+    "prices_checked": "2026-12-28",
+    "estimate_rule": "A stored guide with 0 recorded sales in the source completed-sales dropdown is flagged in estimate_fields."
   },
   "fees": {
     "grading": {
@@ -336,7 +337,19 @@
       "ebay_query": "Charizard 4/102 Base Set Unlimited holo",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-003-charizard-unlimited-4-102.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-blastoise-2-unlimited",
@@ -454,7 +467,16 @@
       "ebay_query": "Blastoise 2/102 Base Set Unlimited holo",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-006-blastoise-unlimited-2-102.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 54,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 2
+      }
     },
     {
       "id": "pkm-base-charizard-4-shadowless",
@@ -572,7 +594,19 @@
       "ebay_query": "Charizard 4/102 Base Set Shadowless",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-topup-2026-12-28/shadowless-big-three/01-charizard-shadowless-4-sticker-1024.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 47,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 3,
+        "cgc10": 19,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-genesis-lugia-9",
@@ -690,7 +724,16 @@
       "ebay_query": "Lugia 9/111 Neo Genesis holo",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-025-lugia-9-111.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 55,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 26,
+        "psa10": 2,
+        "cgc10": 18,
+        "bgs10": 2
+      }
     },
     {
       "id": "pkm-evolving-skies-umbreon-vmax-215",
@@ -811,7 +854,16 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-151-charizard-ex-199",
@@ -908,7 +960,16 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 9
+      }
     },
     {
       "id": "op-op01-luffy-alt-art-024",
@@ -994,7 +1055,16 @@
         "grade8",
         "grade9",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 2,
+        "grade9": 30,
+        "grade9_5": 28,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-op02-ace-manga-013",
@@ -1079,7 +1149,16 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 1,
+        "grade9": 20,
+        "grade9_5": 17,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-op09-shanks-manga-004",
@@ -1152,7 +1231,15 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 45,
+        "grade8": 5,
+        "grade9": 11,
+        "grade9_5": 30,
+        "psa10": 30,
+        "bgs10": 23
+      }
     },
     {
       "id": "op-jp-op01-nami-manga-016",
@@ -1183,7 +1270,16 @@
         "grade8",
         "grade9",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 4,
+        "grade9": 30,
+        "grade9_5": 25,
+        "psa10": 30,
+        "cgc10": 8,
+        "bgs10": 30
+      }
     },
     {
       "id": "spt-1986-fleer-jordan-57",
@@ -1210,7 +1306,15 @@
       "ebay_query": "1986 Fleer Michael Jordan 57 rookie",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S01-michael-jordan-1986-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30
+      }
     },
     {
       "id": "spt-1989-upper-deck-griffey-1",
@@ -1235,7 +1339,13 @@
       "ebay_query": "1989 Upper Deck Ken Griffey Jr 1 rookie",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S44-ken-griffey-jr-1989-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "psa10": 30
+      }
     },
     {
       "id": "spt-2000-bowman-chrome-brady-236",
@@ -1260,7 +1370,13 @@
       "ebay_query": "2000 Bowman Chrome Tom Brady 236 rookie",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1027/H1-2000-bowman-chrome-tom-brady-236-sticker.png",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "psa10": 30
+      }
     },
     {
       "id": "spt-2003-topps-chrome-lebron-111",
@@ -1300,7 +1416,16 @@
       "ebay_query": "2003 Topps Chrome LeBron James 111 rookie",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1027/H2-2003-04-topps-chrome-lebron-james-111-sticker.png",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 30
+      }
     },
     {
       "id": "spt-2018-prizm-luka-280",
@@ -1325,7 +1450,13 @@
       "ebay_query": "2018 Prizm Luka Doncic 280 rookie",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S06-luka-doncic-2018-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "psa10": 30
+      }
     },
     {
       "id": "spt-2023-donruss-yamal-177",
@@ -1349,7 +1480,13 @@
       },
       "ebay_query": "2023 Donruss Lamine Yamal 177 rated rookie",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "psa10": 30
+      }
     },
     {
       "id": "spt-2026-topps-chrome-f1-verstappen-hc5-blue",
@@ -1376,6 +1513,16 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 7,
+        "grade8": 0,
+        "grade9": 1,
+        "psa10": 0
+      },
+      "estimate_fields": [
+        "grade8",
+        "psa10"
       ]
     },
     {
@@ -1461,7 +1608,16 @@
       "graded_below_raw": [
         "grade8",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 2,
+        "grade9": 26,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-500-years-in-the-future-boa-hancock-op07-051",
@@ -1542,7 +1698,17 @@
       },
       "ebay_query": "Boa Hancock OP07-051, 500 Years in the Future (English, 2024)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 1,
+        "grade8": 1,
+        "grade9": 27,
+        "grade9_5": 15,
+        "psa10": 30,
+        "cgc10": 15,
+        "bgs10": 11
+      }
     },
     {
       "id": "op-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119",
@@ -1622,7 +1788,15 @@
       "ebay_query": "Monkey.D.Luffy OP05-119 Alternate Art Manga, Awakening of the New Era (English, 2023)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat6-onepiece-singles/stickers/C6-007-monkey-d-luffy-gear-5-op05-119-manga-rare-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 50,
+        "grade9": 22,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-awakening-of-the-new-era-monkeydluffy-alternate-art-op05-119",
@@ -1703,7 +1877,17 @@
       },
       "ebay_query": "Monkey.D.Luffy OP05-119 Alternate Art, Awakening of the New Era (English, 2023)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 3,
+        "grade8": 16,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 6,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-awakening-of-the-new-era-monkeydluffy-op05-119",
@@ -1783,7 +1967,16 @@
       },
       "ebay_query": "Monkey.D.Luffy OP05-119, Awakening of the New Era (English, 2023)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 5,
+        "grade9": 27,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 7,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-carrying-on-his-will-monkeydluffy-manga-op13-118",
@@ -1847,7 +2040,15 @@
       "graded_below_raw": [
         "grade9",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-emperors-in-the-new-world-goldroger-manga-op09-118",
@@ -1919,7 +2120,15 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 39,
+        "grade8": 1,
+        "grade9": 15,
+        "grade9_5": 13,
+        "psa10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-emperors-in-the-new-world-marshalldteach-manga-op09-093",
@@ -1991,7 +2200,15 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 53,
+        "grade7": 1,
+        "grade9": 9,
+        "grade9_5": 9,
+        "psa10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-fist-of-divine-speed-monkeydluffy-manga-op11-118",
@@ -2063,7 +2280,15 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-japanese-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119",
@@ -2135,7 +2360,15 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 28,
+        "grade8": 1,
+        "grade9": 14,
+        "grade9_5": 10,
+        "psa10": 30,
+        "bgs10": 7
+      }
     },
     {
       "id": "op-japanese-emperors-in-the-new-world-shanks-manga-op09-004",
@@ -2203,7 +2436,16 @@
       "graded_below_raw": [
         "grade9",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 1,
+        "grade9": 12,
+        "grade9_5": 7,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 5
+      }
     },
     {
       "id": "op-japanese-paramount-war-portgasdace-manga-op02-013",
@@ -2274,64 +2516,18 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade9"
+      ],
+      "sale_counts": {
+        "raw": 17,
+        "grade9": 8,
+        "grade9_5": 0,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 5
+      },
+      "estimate_fields": [
+        "grade9_5"
       ]
-    },
-    {
-      "id": "op-japanese-romance-dawn-shanks-alternate-art-op01-120",
-      "calculator": "grade_or_raw",
-      "category": "one_piece",
-      "era": "vintage",
-      "name": "Shanks OP01-120 Alternate Art, Romance Dawn (Japanese, 2022)",
-      "prices_usd": {
-        "raw": 24.99,
-        "grade7": 47.99,
-        "grade8": null,
-        "grade9": null,
-        "grade9_5": null,
-        "psa10": null,
-        "cgc10": 72.49,
-        "bgs10": null
-      },
-      "history_usd": {
-        "raw": [
-          [
-            "2025-12",
-            7.75
-          ],
-          [
-            "2026-12",
-            24.99
-          ]
-        ],
-        "grade9": [
-          [
-            "2025-09",
-            58.0
-          ],
-          [
-            "2025-12",
-            58.0
-          ]
-        ],
-        "psa10": [
-          [
-            "2025-02",
-            726.49
-          ],
-          [
-            "2025-12",
-            88.48
-          ]
-        ]
-      },
-      "source": {
-        "name": "PriceCharting",
-        "url": "https://www.pricecharting.com/game/one-piece-japanese-romance-dawn/shanks-alternate-art-op01-120",
-        "checked": "2026-12-28"
-      },
-      "ebay_query": "Shanks OP01-120 Alternate Art, Romance Dawn (Japanese, 2022)",
-      "product_type": "single_card",
-      "origin": "existing"
     },
     {
       "id": "op-kingdoms-of-intrigue-sabo-alternate-art-manga-op04-083",
@@ -2413,72 +2609,17 @@
       "ebay_query": "Sabo OP04-083 Alternate Art Manga, Kingdoms of Intrigue (English, 2023)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-topup-2026-12-28/onepiece-clean-replacements/C6-004-sabo-op04-083-manga-rare-sticker.webp",
-      "origin": "existing"
-    },
-    {
-      "id": "op-kingdoms-of-intrigue-sabo-op04-083",
-      "calculator": "grade_or_raw",
-      "category": "one_piece",
-      "era": "mid",
-      "name": "Sabo OP04-083, Kingdoms of Intrigue (English, 2023)",
-      "prices_usd": {
-        "raw": 0.57,
-        "grade8": null,
-        "grade9": null,
-        "grade9_5": null,
-        "psa10": null,
-        "cgc10": null,
-        "bgs10": null
-      },
-      "history_usd": {
-        "raw": [
-          [
-            "2023-12",
-            10.77
-          ],
-          [
-            "2024-12",
-            19.31
-          ],
-          [
-            "2025-12",
-            2.06
-          ],
-          [
-            "2026-12",
-            0.57
-          ]
-        ],
-        "grade9": [
-          [
-            "2023-12",
-            50.53
-          ],
-          [
-            "2024-12",
-            24.49
-          ]
-        ],
-        "psa10": [
-          [
-            "2023-12",
-            702.31
-          ],
-          [
-            "2024-12",
-            30.58
-          ]
-        ]
-      },
-      "source": {
-        "name": "PriceCharting",
-        "url": "https://www.pricecharting.com/game/one-piece-kingdoms-of-intrigue/sabo-op04-083",
-        "checked": "2026-12-28"
-      },
-      "ebay_query": "Sabo OP04-083, Kingdoms of Intrigue (English, 2023)",
-      "caveat": "The raw guide is $0.57, while graded guides are $365–$482. Check recent sales before relying on the graded figures.",
-      "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 46,
+        "grade7": 1,
+        "grade8": 2,
+        "grade9": 29,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 6,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-legacy-of-the-master-jewelry-bonney-manga-op12-118",
@@ -2551,7 +2692,16 @@
       "graded_below_raw": [
         "grade9",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 1,
+        "grade9": 30,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-paramount-war-edwardnewgate-alternate-art-op02-001",
@@ -2635,7 +2785,15 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 3,
+        "grade9": 27,
+        "grade9_5": 17,
+        "psa10": 30,
+        "bgs10": 9
+      }
     },
     {
       "id": "op-pillars-of-strength-sogeking-alternate-art-manga-op03-122",
@@ -2720,7 +2878,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 2,
+        "grade8": 2,
+        "grade9": 25,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 24
+      }
     },
     {
       "id": "op-pillars-of-strength-sogeking-op03-122",
@@ -2800,7 +2968,16 @@
       },
       "ebay_query": "Sogeking OP03-122, Pillars of Strength (English, 2023)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 2,
+        "grade9": 14,
+        "grade9_5": 7,
+        "psa10": 30,
+        "cgc10": 6,
+        "bgs10": 4
+      }
     },
     {
       "id": "op-romance-dawn-shanks-alternate-art-op01-120",
@@ -2879,7 +3056,16 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 3,
+        "grade9": 30,
+        "grade9_5": 28,
+        "psa10": 30,
+        "cgc10": 7,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-romance-dawn-shanks-manga-alternate-art-op01-120",
@@ -2963,7 +3149,16 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 2,
+        "grade9": 18,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-romance-dawn-shanks-op01-120",
@@ -3043,7 +3238,16 @@
       },
       "ebay_query": "Shanks OP01-120, Romance Dawn (English, 2022)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 1,
+        "grade9": 20,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 14,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-royal-blood-trafalgar-law-manga-op10-119",
@@ -3116,7 +3320,15 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 1,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-two-legends-silvers-rayleigh-alternate-art-op08-118",
@@ -3187,7 +3399,15 @@
       },
       "ebay_query": "Silvers Rayleigh OP08-118 Alternate Art, Two Legends (English, 2024)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 5,
+        "grade9_5": 6,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 3
+      }
     },
     {
       "id": "op-two-legends-silvers-rayleigh-manga-op08-118",
@@ -3260,7 +3480,16 @@
       "ebay_query": "Silvers Rayleigh OP08-118 Manga, Two Legends (English)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat6-onepiece-singles/stickers/C6-011-silvers-rayleigh-op08-118-manga-rare-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 2,
+        "grade9": 25,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-wings-of-the-captain-roronoa-zoro-alternate-art-manga-op06-118",
@@ -3346,7 +3575,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 58,
+        "grade7": 1,
+        "grade8": 3,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-base-set-2-charizard-4",
@@ -3463,7 +3702,20 @@
       },
       "ebay_query": "Charizard #4, Base Set 2 (2000)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 9,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-set-charizard-1st-edition-4",
@@ -3581,7 +3833,20 @@
       "ebay_query": "Charizard #4/102, Base Set 1st Edition holo (1999)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-001-charizard-1st-edition-shadowless-4-102.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 31,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 16,
+        "psa10": 20,
+        "cgc10": 20,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-set-venusaur-15",
@@ -3699,7 +3964,20 @@
       "ebay_query": "Venusaur #15, Base Set (1999)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-009-venusaur-unlimited-15-102.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-brilliant-stars-charizard-v-154",
@@ -3807,7 +4085,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 22
+      }
     },
     {
       "id": "pkm-celebrations-charizard-4",
@@ -3924,7 +4212,17 @@
       },
       "ebay_query": "Charizard #4, Celebrations (2021)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-crown-zenith-giratina-vstar-gg69",
@@ -4021,7 +4319,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 19,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-deoxys-rayquaza-gold-star-107",
@@ -4139,7 +4447,20 @@
       "ebay_query": "Rayquaza #107 [Gold Star], Deoxys (2005)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-041-rayquaza-gold-star-107-107.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 32,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 2,
+        "psa10": 8,
+        "cgc10": 6,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-destined-rivals-team-rockets-mewtwo-ex-231",
@@ -4212,7 +4533,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-dragon-frontiers-charizard-gold-star-100",
@@ -4330,7 +4661,20 @@
       "ebay_query": "Charizard #100 [Gold Star], Dragon Frontiers (2006)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-044-charizard-gold-star-100-101.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 33,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 6,
+        "psa10": 21,
+        "cgc10": 7,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-evolutions-charizard-11",
@@ -4447,7 +4791,20 @@
       },
       "ebay_query": "Charizard #11, Evolutions (2016)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-expedition-charizard-40",
@@ -4564,7 +4921,17 @@
       },
       "ebay_query": "Charizard #40, Expedition (2002)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 54,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 17,
+        "psa10": 30,
+        "cgc10": 12,
+        "bgs10": 4
+      }
     },
     {
       "id": "pkm-fossil-dragonite-4",
@@ -4682,7 +5049,20 @@
       "ebay_query": "Dragonite #4, Fossil (1999)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-018-dragonite-4-62.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 27,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-fossil-gengar-5",
@@ -4800,7 +5180,20 @@
       "ebay_query": "Gengar #5, Fossil (1999)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-017-gengar-5-62.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 26,
+        "psa10": 16,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-gym-challenge-blaines-charizard-2",
@@ -4918,7 +5311,20 @@
       "ebay_query": "Blaine's Charizard #2, Gym Challenge (2000)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-023-blaine-s-charizard-2-132.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 11,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-hidden-fates-charizard-gx-sv49",
@@ -5039,7 +5445,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 15,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-journey-together-lillies-clefairy-ex-184",
@@ -5112,7 +5528,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 16,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 5
+      }
     },
     {
       "id": "pkm-jungle-snorlax-11",
@@ -5230,7 +5656,20 @@
       "ebay_query": "Snorlax #11, Jungle (1999)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-013-snorlax-11-64.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 20,
+        "psa10": 12,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-legendary-collection-charizard-3",
@@ -5348,7 +5787,20 @@
       "ebay_query": "Charizard #3, Legendary Collection (2002)",
       "caveat": "This is the non-holo Legendary Collection Charizard, a deck exclusive.",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 46,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 1,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-lost-origin-giratina-v-186",
@@ -5457,7 +5909,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 29,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-mega-evolution-mega-lucario-ex-188",
@@ -5526,7 +5988,20 @@
       },
       "ebay_query": "Mega Lucario Ex #188, Mega Evolution (2025)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 12,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 10,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-destiny-shining-charizard-107",
@@ -5644,7 +6119,20 @@
       "ebay_query": "Shining Charizard #107, Neo Destiny (2002)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-031-shining-charizard-107-105.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 46,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 19,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-discovery-espeon-1",
@@ -5762,7 +6250,20 @@
       "ebay_query": "Espeon #1, Neo Discovery (2001)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-028-espeon-1-75.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 45,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 10,
+        "psa10": 30,
+        "cgc10": 11,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-revelation-shining-gyarados-65",
@@ -5880,7 +6381,20 @@
       "ebay_query": "Shining Gyarados #65, Neo Revelation (2001)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-029-shining-gyarados-65-64.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 33,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 25,
+        "cgc10": 10,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-obsidian-flames-charizard-ex-223",
@@ -5977,6 +6491,19 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
       ]
     },
     {
@@ -6061,7 +6588,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 7
+      }
     },
     {
       "id": "pkm-prismatic-evolutions-umbreon-ex-161",
@@ -6134,7 +6671,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 20,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 26
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-mew-ex-205",
@@ -6228,7 +6775,20 @@
       "ebay_query": "Mew ex #205, Scarlet & Violet 151 (2023)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-088-mew-ex-205-165.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 20,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-skyridge-charizard-146",
@@ -6346,7 +6906,20 @@
       "ebay_query": "Charizard #146, Skyridge (2003)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-038-crystal-charizard-146-144.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 18,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-skyridge-gengar-h9",
@@ -6463,7 +7036,17 @@
       },
       "ebay_query": "Gengar #H9, Skyridge (2003)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 29,
+        "cgc10": 29,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-skyridge-umbreon-32",
@@ -6580,7 +7163,20 @@
       },
       "ebay_query": "Umbreon #32, Skyridge (2003)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 39,
+        "grade7": 15,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 30,
+        "cgc10": 23,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-surging-sparks-pikachu-ex-238",
@@ -6665,7 +7261,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 17,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 15
+      }
     },
     {
       "id": "pkm-team-rocket-returns-mudkip-gold-star-107",
@@ -6782,7 +7388,20 @@
       },
       "ebay_query": "Mudkip #107 [Gold Star], Team Rocket Returns (2004)",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 31,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 8,
+        "cgc10": 9,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-team-rocket-dark-charizard-4",
@@ -6900,7 +7519,20 @@
       "ebay_query": "Dark Charizard #4, Team Rocket (2000)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-019-dark-charizard-4-82.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-twilight-masquerade-greninja-ex-214",
@@ -6982,7 +7614,17 @@
       "ebay_query": "Greninja ex #214, Twilight Masquerade (2024)",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat5-pokemon-singles/stickers/C5-091-greninja-ex-214-167.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 14,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 5
+      }
     },
     {
       "id": "spt-baseball-1952-topps-mickey-mantle-311",
@@ -7093,7 +7735,23 @@
       "sport": "MLB",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S43-mickey-mantle-1952-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 1,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-2011-topps-update-mike-trout-us175",
@@ -7212,7 +7870,17 @@
       "sport": "MLB",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S46-mike-trout-2011-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 30
+      }
     },
     {
       "id": "spt-baseball-2018-topps-update-shohei-ohtani-us1",
@@ -7286,7 +7954,17 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 16,
+        "bgs10": 4
+      }
     },
     {
       "id": "spt-basketball-1996-topps-chrome-kobe-bryant-138",
@@ -7409,7 +8087,20 @@
       "sport": "NBA",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S03-kobe-bryant-1996-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 17
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-basketball-1997-topps-chrome-tim-duncan-115",
@@ -7535,6 +8226,19 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 4
+      },
+      "estimate_fields": [
+        "cgc10"
       ]
     },
     {
@@ -7657,7 +8361,17 @@
       "ebay_query": "Dwyane Wade #115 rookie, 2003 Topps Chrome Basketball",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 3
+      }
     },
     {
       "id": "spt-basketball-2009-topps-chrome-stephen-curry-101",
@@ -7776,7 +8490,21 @@
       "sport": "NBA",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S04-stephen-curry-2009-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 15,
+        "grade7": 9,
+        "grade8": 29,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-2013-panini-prizm-giannis-antetokounmpo-290",
@@ -7899,7 +8627,17 @@
       "sport": "NBA",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S07-giannis-antetokounmpo-2013-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 15,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 30
+      }
     },
     {
       "id": "spt-basketball-2018-panini-prizm-shai-gilgeous-alexander-184",
@@ -8021,7 +8759,17 @@
       "ebay_query": "Shai Gilgeous-Alexander #184 rookie, 2018 Panini Prizm Basketball",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 10,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-football-2017-panini-prizm-patrick-mahomes-ii-269",
@@ -8140,7 +8888,20 @@
       "sport": "NFL",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat7-sports-singles/stickers/S23-patrick-mahomes-ii-2017-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 6,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 14,
+        "psa10": 14,
+        "cgc10": 0,
+        "bgs10": 1
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-f1-2020-topps-chrome-formula-1-lewis-hamilton-1",
@@ -8238,6 +8999,19 @@
       "origin": "existing",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 3,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 19,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
       ]
     },
     {
@@ -8332,7 +9106,19 @@
       "sport": "F1",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1027/H4-2020-topps-chrome-f1-max-verstappen-6-sticker.png",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 23,
+        "grade9": 30,
+        "grade9_5": 13,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-soccer-2023-panini-megacracks-la-liga-lamine-yamal-108-bis",
@@ -8391,7 +9177,22 @@
       "sport": "Football/Soccer",
       "product_type": "single_card",
       "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1027/H3-2023-24-panini-megacracks-lamine-yamal-108bis-sticker.png",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 4,
+        "grade8": 11,
+        "grade9": 8,
+        "grade9_5": 0,
+        "psa10": 2,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-promo-ancient-mew",
@@ -8513,7 +9314,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,288 (2025-12) to $2,500 (2026-12). Raw guide rose from $82.39 (2025-12) to $98.03 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 6
+      }
     },
     {
       "id": "pkm-cosmic-eclipse-arceus-and-dialga-and-palkia-gx-221",
@@ -8635,7 +9446,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,679 (2025-12) to $2,881 (2026-12). Raw guide rose from $333.22 (2025-12) to $490.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 12,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 13,
+        "psa10": 30,
+        "cgc10": 14,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-base-set-blastoise-shadowless-2",
@@ -8757,7 +9578,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $10,925 (2025-12) to $25,500 (2026-12). Raw guide rose from $170.96 (2025-12) to $230.53 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 37,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 13,
+        "psa10": 6,
+        "cgc10": 12,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-set-blastoise-1st-edition-2",
@@ -8879,7 +9713,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $18,040 (2025-12) to $17,605 (2026-12). Raw guide rose from $475.52 (2025-12) to $1,282.74 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 21,
+        "psa10": 15,
+        "cgc10": 16,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-cosmic-eclipse-charizard-and-braixen-gx-251",
@@ -9001,7 +9848,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $262 (2025-12) to $443 (2026-12). Raw guide rose from $76.00 (2025-12) to $107.63 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 10,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 22,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 19
+      }
     },
     {
       "id": "pkm-stormfront-charizard-103",
@@ -9123,7 +9980,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $13,800 (2025-12) to $12,500 (2026-12). Raw guide rose from $233.50 (2025-12) to $415.09 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 37,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 4,
+        "psa10": 4,
+        "cgc10": 5,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-plasma-storm-charizard-136",
@@ -9245,7 +10115,22 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $13,001 (2025-12) to $70,000 (2026-12). Raw guide rose from $435.00 (2025-12) to $707.66 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 35,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 13,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-burning-shadows-charizard-gx-150",
@@ -9367,7 +10252,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $4,396 (2025-12) to $5,520 (2026-12). Raw guide rose from $241.28 (2025-12) to $350.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-brilliant-stars-charizard-vstar-174",
@@ -9477,7 +10375,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $179 (2025-12) to $200 (2026-12). Raw guide eased from $57.82 (2025-12) to $54.72 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-skyridge-celebi-145",
@@ -9599,7 +10507,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $9,351 (2025-12) to $27,500 (2026-12). Raw guide rose from $554.21 (2025-12) to $1,099.66 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 35,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 22,
+        "psa10": 30,
+        "cgc10": 12,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-skyridge-ho-oh-149",
@@ -9721,7 +10642,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $7,700 (2025-12) to $28,737 (2026-12). Raw guide rose from $1,156.78 (2025-12) to $1,336.45 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 31,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 20,
+        "psa10": 21,
+        "cgc10": 6,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-aquapolis-lugia-149",
@@ -9843,7 +10777,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $18,000 (2025-12) to $132,000 (2026-12). Raw guide rose from $1,217.26 (2025-12) to $2,500.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 36,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 21,
+        "psa10": 29,
+        "cgc10": 3,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-destined-rivals-cynthias-garchomp-ex-232",
@@ -9920,7 +10864,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 23,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 26,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 17
+      }
     },
     {
       "id": "pkm-team-rocket-dark-blastoise-3",
@@ -10042,7 +10996,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,644 (2025-12) to $6,592 (2026-12). Raw guide rose from $89.04 (2025-12) to $104.69 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 14,
+        "psa10": 16,
+        "cgc10": 24,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-team-rocket-dark-dragonite-holo-5",
@@ -10164,7 +11131,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $2,527 (2025-12) to $13,892 (2026-12). Raw guide rose from $82.00 (2025-12) to $145.22 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 35,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 19,
+        "psa10": 19,
+        "cgc10": 22,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-team-rocket-dark-raichu-83",
@@ -10286,7 +11266,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,800 (2025-12) to $4,129 (2026-12). Raw guide rose from $59.63 (2025-12) to $75.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 13,
+        "psa10": 5,
+        "cgc10": 22,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-pop-series-5-espeon-gold-star-16",
@@ -10408,7 +11398,21 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $17,112 (2025-12) to $189,100 (2026-12). Raw guide rose from $4,708.54 (2025-12) to $6,538.29 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 27,
+        "grade8": 30,
+        "grade9": 29,
+        "grade9_5": 0,
+        "psa10": 19,
+        "cgc10": 1,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-jungle-flareon-3",
@@ -10530,7 +11534,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $628 (2025-12) to $4,300 (2026-12). Raw guide rose from $33.74 (2025-12) to $44.81 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 58,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 15,
+        "psa10": 30,
+        "cgc10": 23,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-team-up-gengar-and-mimikyu-gx-164",
@@ -10652,7 +11669,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $840 (2025-12) to $1,462 (2026-12). Raw guide rose from $185.49 (2025-12) to $330.71 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 7,
+        "grade8": 29,
+        "grade9": 30,
+        "grade9_5": 14,
+        "psa10": 30,
+        "cgc10": 15,
+        "bgs10": 5
+      }
     },
     {
       "id": "pkm-triumphant-gengar-94",
@@ -10774,7 +11801,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $7,752 (2025-12) to $26,688 (2026-12). Raw guide rose from $347.83 (2025-12) to $578.23 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 49,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 26,
+        "psa10": 30,
+        "cgc10": 25,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-fusion-strike-gengar-vmax-271",
@@ -10899,7 +11936,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-lost-origin-giratina-vstar-212",
@@ -11009,7 +12056,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $88 (2025-12) to $143 (2026-12). Raw guide rose from $13.99 (2025-12) to $18.14 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 2,
+        "grade8": 27,
+        "grade9": 30,
+        "grade9_5": 13,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 3
+      }
     },
     {
       "id": "pkm-base-set-gyarados-6",
@@ -11131,7 +12188,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,300 (2025-12) to $3,000 (2026-12). Raw guide rose from $15.75 (2025-12) to $18.99 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-jungle-jolteon-4",
@@ -11253,7 +12323,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,450 (2025-12) to $2,103 (2026-12). Raw guide rose from $29.74 (2025-12) to $34.74 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 57,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 27,
+        "psa10": 20,
+        "cgc10": 27,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-team-up-latias-and-latios-gx-170",
@@ -11363,7 +12446,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $7,999 (2025-12) to $12,425 (2026-12). Raw guide rose from $1,825.00 (2025-12) to $2,070.32 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 55,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 26
+      }
     },
     {
       "id": "pkm-unseen-forces-lugia-ex-105",
@@ -11485,7 +12578,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $11,119 (2025-12) to $101,100 (2026-12). Raw guide rose from $300.00 (2025-12) to $999.79 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 32,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 14,
+        "psa10": 24,
+        "cgc10": 12,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-silver-tempest-lugia-v-186",
@@ -11598,7 +12704,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 24,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-flashfire-m-charizard-ex-107",
@@ -11720,7 +12836,21 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $5,700 (2025-12) to $20,526 (2026-12). Raw guide rose from $70.73 (2025-12) to $113.33 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 51,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 2,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-flashfire-m-charizard-ex-108",
@@ -11842,7 +12972,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $6,336 (2025-12) to $12,340 (2026-12). Raw guide eased from $265.77 (2025-12) to $210.62 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 37,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 2,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-phantom-forces-m-gengar-ex-121",
@@ -11964,7 +13107,21 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $6,298 (2025-12) to $11,890 (2026-12). Raw guide eased from $217.50 (2025-12) to $172.87 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 57,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 1,
+        "psa10": 24,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-roaring-skies-m-rayquaza-ex-105",
@@ -12086,7 +13243,21 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $10,000 (2025-12) to $24,970 (2026-12). Raw guide rose from $195.16 (2025-12) to $244.35 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-paldea-evolved-magikarp-203",
@@ -12187,6 +13358,19 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
       ]
     },
     {
@@ -12285,7 +13469,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $15,389 (2025-12) to $29,000 (2026-12). Raw guide eased from $4,684.51 (2025-12) to $4,323.42 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 3,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 21,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-phantasmal-flames-mega-charizard-x-ex-130",
@@ -12359,7 +13553,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $2,791 (2025-12) to $1,980 (2026-12). Raw guide eased from $402.10 (2025-12) to $174.94 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-ascended-heroes-mega-charizard-y-ex-294",
@@ -12421,7 +13625,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $2,850 (2026-02) to $1,913 (2026-12). Raw guide eased from $600.00 (2026-01) to $206.15 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 24,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 16,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-ascended-heroes-mega-dragonite-ex-290",
@@ -12487,7 +13704,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 2,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 21
+      }
     },
     {
       "id": "pkm-ascended-heroes-mega-gengar-ex-284",
@@ -12553,7 +13780,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 8,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-dragon-frontiers-mew-gold-star-101",
@@ -12675,7 +13912,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $7,486 (2025-12) to $197,450 (2026-12). Raw guide rose from $925.35 (2025-12) to $3,029.40 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 36,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 18,
+        "cgc10": 13,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-japanese-promo-mew-corocoro-151",
@@ -12761,7 +14011,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $2,480 (2025-12) to $48,456 (2026-12). Raw guide rose from $20.60 (2025-12) to $124.98 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 9,
+        "grade8": 9,
+        "grade9": 8,
+        "grade9_5": 1,
+        "psa10": 6,
+        "cgc10": 1,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-set-mewtwo-10",
@@ -12883,7 +14146,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,841 (2025-12) to $4,387 (2026-12). Raw guide rose from $20.16 (2025-12) to $25.87 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-next-destinies-mewtwo-ex-98",
@@ -13005,7 +14281,22 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $960 (2025-12) to $160,000 (2026-12). Raw guide rose from $50.00 (2025-12) to $154.44 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 52,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 2,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-team-up-pikachu-and-zekrom-gx-184",
@@ -13130,7 +14421,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 6,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 7,
+        "psa10": 30,
+        "cgc10": 5,
+        "bgs10": 3
+      }
     },
     {
       "id": "pkm-black-and-white-pikachu-115",
@@ -13252,7 +14553,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,091 (2025-12) to $5,050 (2026-12). Raw guide rose from $33.99 (2025-12) to $80.57 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 38,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 2,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-base-set-pikachu-58",
@@ -13374,7 +14685,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $257 (2025-12) to $523 (2026-12). Raw guide rose from $3.10 (2025-12) to $5.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-ascended-heroes-pikachu-ex-276",
@@ -13440,7 +14764,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 3,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-holon-phantoms-pikachu-gold-star-104",
@@ -13562,7 +14896,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $24,488 (2025-12) to $261,330 (2026-12). Raw guide rose from $2,151.25 (2025-12) to $3,100.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 35,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 16,
+        "psa10": 30,
+        "cgc10": 14,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-vivid-voltage-pikachu-vmax-188",
@@ -13688,7 +15035,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-japanese-promo-poncho-wearing-pikachu-207xy-p",
@@ -13786,7 +15143,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $11,838 (2025-12) to $21,028 (2026-12). Raw guide rose from $4,405.50 (2025-12) to $4,680.43 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 6,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 10,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 29
+      }
     },
     {
       "id": "pkm-japanese-promo-poncho-wearing-pikachu-charizard-208xy-p",
@@ -13884,7 +15251,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $8,900 (2025-12) to $14,289 (2026-12). Raw guide eased from $4,350.00 (2025-12) to $4,000.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 5,
+        "grade8": 11,
+        "grade9": 30,
+        "grade9_5": 18,
+        "psa10": 30,
+        "cgc10": 7,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-japanese-promo-poncho-wearing-pikachu-230xy-p",
@@ -13998,7 +15375,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $7,542 (2025-12) to $13,989 (2026-12). Raw guide rose from $2,029.95 (2025-12) to $3,701.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 9,
+        "grade8": 23,
+        "grade9": 30,
+        "grade9_5": 26,
+        "psa10": 30,
+        "cgc10": 16,
+        "bgs10": 22
+      }
     },
     {
       "id": "pkm-japanese-promo-poncho-wearing-pikachu-231xy-p",
@@ -14116,7 +15503,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $8,165 (2025-12) to $17,000 (2026-12). Raw guide rose from $2,925.00 (2025-12) to $4,000.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 6,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 22,
+        "psa10": 30,
+        "cgc10": 7,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-dragons-exalted-rayquaza-ex-123",
@@ -14238,7 +15635,22 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $2,474 (2025-12) to $12,036 (2026-12). Raw guide rose from $184.94 (2025-12) to $375.25 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 32,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 3,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-evolving-skies-rayquaza-vmax-218",
@@ -14363,7 +15775,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-unbroken-bonds-reshiram-and-charizard-gx-194",
@@ -14488,7 +15910,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 21,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 25,
+        "psa10": 30,
+        "cgc10": 16,
+        "bgs10": 1
+      }
     },
     {
       "id": "pkm-black-and-white-reshiram-113",
@@ -14610,7 +16042,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $2,562 (2025-12) to $3,107 (2026-12). Raw guide rose from $53.60 (2025-12) to $58.29 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 11,
+        "psa10": 30,
+        "cgc10": 27,
+        "bgs10": 3
+      }
     },
     {
       "id": "pkm-gym-heroes-sabrinas-gengar-14",
@@ -14732,7 +16174,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $7,215 (2025-12) to $16,357 (2026-12). Raw guide rose from $184.38 (2025-12) to $430.88 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 17,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-revelation-shining-magikarp-66",
@@ -14857,6 +16312,19 @@
       "origin": "batch1",
       "graded_below_raw": [
         "cgc10"
+      ],
+      "sale_counts": {
+        "raw": 46,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 11,
+        "psa10": 16,
+        "cgc10": 14,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
       ]
     },
     {
@@ -14967,7 +16435,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $11,371 (2025-12) to $39,723 (2026-12). Raw guide rose from $581.25 (2025-12) to $799.39 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 21,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-destiny-shining-mewtwo-109",
@@ -15089,7 +16570,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $4,173 (2025-12) to $15,050 (2026-12). Raw guide rose from $482.50 (2025-12) to $837.81 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 40,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 14,
+        "psa10": 30,
+        "cgc10": 17,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-destiny-shining-tyranitar-113",
@@ -15211,7 +16705,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $4,523 (2025-12) to $10,002 (2026-12). Raw guide rose from $444.39 (2025-12) to $560.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 45,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 11,
+        "psa10": 29,
+        "cgc10": 13,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-paldean-fates-charizard-ex-234",
@@ -15301,7 +16808,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 22,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 6
+      }
     },
     {
       "id": "pkm-shining-fates-charizard-vmax-sv107",
@@ -15426,7 +16943,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-call-of-legends-lugia-sl7",
@@ -15548,7 +17075,21 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $9,075 (2025-12) to $17,627 (2026-12). Raw guide rose from $230.25 (2025-12) to $904.81 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 32,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 3,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-hidden-fates-umbreon-gx-sv69",
@@ -15674,7 +17215,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 6,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "pkm-neo-genesis-typhlosion-17",
@@ -15796,7 +17347,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,060 (2025-12) to $366,000 (2026-12). Raw guide rose from $99.99 (2025-12) to $152.52 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 12,
+        "psa10": 2,
+        "cgc10": 14,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-neo-discovery-umbreon-13",
@@ -15918,7 +17482,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $5,500 (2025-12) to $18,100 (2026-12). Raw guide rose from $217.36 (2025-12) to $426.36 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 48,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 27,
+        "psa10": 30,
+        "cgc10": 25,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-fates-collide-umbreon-ex-119",
@@ -16040,7 +17617,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $1,844 (2025-12) to $4,128 (2026-12). Raw guide rose from $81.00 (2025-12) to $128.49 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 11,
+        "psa10": 30,
+        "cgc10": 20,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-pop-series-5-umbreon-gold-star-17",
@@ -16162,7 +17752,19 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $21,000 (2025-12) to $320,800 (2026-12). Raw guide rose from $3,575.00 (2025-12) to $6,505.71 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 2,
+        "psa10": 12,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-jungle-vaporeon-12",
@@ -16284,7 +17886,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $3,500 (2025-12) to $6,900 (2026-12). Raw guide rose from $10.13 (2025-12) to $18.25 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 56,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 11,
+        "cgc10": 30,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-set-venusaur-shadowless-15",
@@ -16406,7 +18021,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $2,726 (2025-12) to $8,999 (2026-12). Raw guide rose from $128.70 (2025-12) to $192.40 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 39,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 18,
+        "cgc10": 6,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-base-set-venusaur-1st-edition-15",
@@ -16528,7 +18156,20 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $14,758 (2025-12) to $62,500 (2026-12). Raw guide rose from $728.50 (2025-12) to $994.50 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 31,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 10,
+        "psa10": 19,
+        "cgc10": 15,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "pkm-black-and-white-zekrom-114",
@@ -16650,7 +18291,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $2,909 (2025-12) to $2,431 (2026-12). Raw guide rose from $59.12 (2025-12) to $96.25 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 15,
+        "psa10": 30,
+        "cgc10": 30,
+        "bgs10": 2
+      }
     },
     {
       "id": "pkm-black-bolt-zekrom-ex-172",
@@ -16728,7 +18379,17 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 9,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 25,
+        "bgs10": 1
+      }
     },
     {
       "id": "op-the-time-of-battle-borsalino-manga-op16-073",
@@ -16793,7 +18454,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 59,
+        "grade9": 4,
+        "grade9_5": 23,
+        "psa10": 30,
+        "bgs10": 22
+      }
     },
     {
       "id": "op-emperors-in-the-new-world-buggy-alternate-art-manga-op09-051",
@@ -16871,7 +18539,16 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 47,
+        "grade8": 2,
+        "grade9": 14,
+        "grade9_5": 22,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 20
+      }
     },
     {
       "id": "op-worlds-strongest-warriors-charlotte-linlin-manga-op17-112",
@@ -16932,7 +18609,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 59,
+        "grade9": 1,
+        "grade9_5": 4,
+        "psa10": 21,
+        "bgs10": 2
+      }
     },
     {
       "id": "op-azure-seas-seven-dracule-mihawk-manga-op14-119",
@@ -16994,7 +18678,16 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $3,716 (2026-02) to $1,082 (2026-12). Raw guide eased from $1,470.61 (2026-01) to $449.44 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 1,
+        "grade9": 27,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-worlds-strongest-warriors-edwardnewgate-manga-op17-005",
@@ -17059,7 +18752,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 49,
+        "grade9": 4,
+        "grade9_5": 4,
+        "psa10": 30,
+        "bgs10": 3
+      }
     },
     {
       "id": "op-adventure-on-kamis-island-enel-alternate-art-manga-op15-118",
@@ -17124,7 +18824,15 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 1,
+        "grade9": 16,
+        "grade9_5": 26,
+        "psa10": 30,
+        "bgs10": 4
+      }
     },
     {
       "id": "op-awakening-of-the-new-era-eustasscaptainkid-alternate-art-manga-op05-074",
@@ -17210,7 +18918,15 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $1,208 (2025-12) to $855 (2026-12). Raw guide eased from $666.13 (2025-12) to $592.98 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 49,
+        "grade9": 14,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-worlds-strongest-warriors-kaido-manga-op17-062",
@@ -17275,7 +18991,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 47,
+        "grade9": 9,
+        "grade9_5": 5,
+        "psa10": 25,
+        "bgs10": 1
+      }
     },
     {
       "id": "op-extra-booster-eb04-koby-manga-eb04-044",
@@ -17337,7 +19060,14 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $1,238 (2026-04) to $609 (2026-12). Raw guide eased from $788.36 (2026-04) to $459.99 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 16,
+        "grade9_5": 18,
+        "psa10": 30,
+        "bgs10": 5
+      }
     },
     {
       "id": "op-the-time-of-battle-kuzan-manga-op16-063",
@@ -17402,7 +19132,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 9,
+        "grade9_5": 18,
+        "psa10": 30,
+        "bgs10": 19
+      }
     },
     {
       "id": "op-extra-booster-anime-25th-collection-monkeydluffy-manga-eb02-061",
@@ -17476,7 +19213,14 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $4,110 (2025-12) to $8,950 (2026-12). Raw guide rose from $2,312.50 (2025-12) to $3,885.05 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 48,
+        "grade9": 28,
+        "grade9_5": 15,
+        "psa10": 30,
+        "bgs10": 18
+      }
     },
     {
       "id": "op-fist-of-divine-speed-monkeydluffy-sp-gold-op05-119",
@@ -17550,7 +19294,14 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide rose from $6,210 (2025-12) to $16,500 (2026-12). Raw guide rose from $3,550.00 (2025-12) to $9,100.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 43,
+        "grade9": 15,
+        "grade9_5": 18,
+        "psa10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-emperors-in-the-new-world-monkeydluffy-manga-op09-119",
@@ -17628,7 +19379,15 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 49,
+        "grade8": 1,
+        "grade9": 6,
+        "grade9_5": 19,
+        "psa10": 30,
+        "bgs10": 28
+      }
     },
     {
       "id": "op-carrying-on-his-will-monkeydluffy-red-manga-op13-118",
@@ -17697,6 +19456,18 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 29,
+        "grade8": 1,
+        "grade9": 15,
+        "grade9_5": 20,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 10
+      },
+      "estimate_fields": [
+        "cgc10"
       ]
     },
     {
@@ -17787,7 +19558,16 @@
       "graded_below_raw": [
         "grade8",
         "cgc10"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 1,
+        "grade9": 13,
+        "grade9_5": 14,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-romance-dawn-nami-manga-op01-016",
@@ -17868,7 +19648,16 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 1,
+        "grade8": 1,
+        "grade9": 21,
+        "grade9_5": 30,
+        "psa10": 30,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-dominance-of-god-nico-robin-manga-op18-031",
@@ -17925,7 +19714,13 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 44,
+        "grade9": 2,
+        "psa10": 20,
+        "bgs10": 1
+      }
     },
     {
       "id": "op-500-years-in-the-future-portgasdace-top-prize-op07-119",
@@ -17994,7 +19789,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 7,
+        "grade9": 10,
+        "grade9_5": 13,
+        "psa10": 30,
+        "bgs10": 1
+      }
     },
     {
       "id": "op-carrying-on-his-will-portgasdace-red-manga-op13-119",
@@ -18060,7 +19862,15 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $8,655 (2025-12) to $8,350 (2026-12). Raw guide eased from $4,422.50 (2025-12) to $3,650.00 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 35,
+        "grade8": 1,
+        "grade9": 17,
+        "grade9_5": 10,
+        "psa10": 30,
+        "bgs10": 6
+      }
     },
     {
       "id": "op-carrying-on-his-will-portgasdace-manga-op13-119",
@@ -18129,7 +19939,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade7": 1,
+        "grade8": 2,
+        "grade9": 30,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 26
+      }
     },
     {
       "id": "op-carrying-on-his-will-sabo-red-manga-op13-120",
@@ -18199,7 +20019,16 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $6,850 (2025-12) to $5,881 (2026-12). Raw guide rose from $3,337.66 (2025-12) to $3,578.61 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 35,
+        "grade8": 2,
+        "grade9": 7,
+        "grade9_5": 20,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 17
+      }
     },
     {
       "id": "op-carrying-on-his-will-sabo-manga-op13-120",
@@ -18265,7 +20094,16 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $2,000 (2026-01) to $786 (2026-12). Raw guide eased from $754.50 (2025-12) to $489.58 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 2,
+        "grade9": 16,
+        "grade9_5": 17,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 30
+      }
     },
     {
       "id": "op-the-time-of-battle-sakazuki-manga-op16-065",
@@ -18330,7 +20168,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 16,
+        "grade9_5": 13,
+        "psa10": 30,
+        "bgs10": 5
+      }
     },
     {
       "id": "op-premium-booster-2-sanji-manga-op06-119",
@@ -18403,7 +20248,15 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade8": 5,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "bgs10": 28
+      }
     },
     {
       "id": "op-carrying-on-his-will-shanks-gold-op09-004",
@@ -18472,7 +20325,14 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 60,
+        "grade9": 3,
+        "grade9_5": 16,
+        "psa10": 22,
+        "bgs10": 17
+      }
     },
     {
       "id": "op-worlds-strongest-warriors-shanks-manga-op17-022",
@@ -18537,7 +20397,15 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 56,
+        "grade8": 1,
+        "grade9": 6,
+        "grade9_5": 6,
+        "psa10": 30,
+        "bgs10": 3
+      }
     },
     {
       "id": "op-extra-booster-heroines-edition-vol-2-shirahoshi-manga-eb05-014",
@@ -18595,7 +20463,17 @@
       "caveat": null,
       "context": "PriceCharting PSA 10 guide eased from $1,192 (2026-11) to $1,036 (2026-12). Raw guide eased from $805.16 (2026-10) to $404.88 (2026-12).",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 57,
+        "grade9": 2,
+        "grade9_5": 2,
+        "psa10": 12,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "op-extra-booster-memorial-collection-tony-tonychopper-alternate-art-manga-eb01-006",
@@ -18685,7 +20563,15 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 46,
+        "grade8": 1,
+        "grade9": 10,
+        "grade9_5": 15,
+        "psa10": 30,
+        "bgs10": 29
+      }
     },
     {
       "id": "op-awakening-of-the-new-era-trafalgar-law-alternate-art-manga-op05-069",
@@ -18775,7 +20661,16 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 45,
+        "grade8": 2,
+        "grade9": 13,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 21
+      }
     },
     {
       "id": "op-extra-booster-heroines-edition-uta-manga-eb03-061",
@@ -18841,7 +20736,15 @@
       "graded_below_raw": [
         "grade8",
         "grade9"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade8": 2,
+        "grade9": 19,
+        "grade9_5": 17,
+        "psa10": 30,
+        "bgs10": 3
+      }
     },
     {
       "id": "spt-baseball-2017-topps-aaron-judge-287",
@@ -18940,7 +20843,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $216 (2025-12) to $238 (2026-12). Raw guide eased from $33.00 (2025-12) to $28.08 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2005-topps-chrome-aaron-rodgers-190",
@@ -19063,7 +20979,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $1,186 (2025-12) to $1,568 (2026-12). Raw guide rose from $92.18 (2025-12) to $143.25 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 16,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 2
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-baseball-2001-topps-traded-albert-pujols-t247",
@@ -19186,7 +21115,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $1,849 (2025-12) to $2,378 (2026-12). Raw guide rose from $112.50 (2025-12) to $135.53 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 1
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-basketball-1996-topps-chrome-allen-iverson-171",
@@ -19313,7 +21255,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $710 (2025-12) to $2,012 (2026-12). Raw guide rose from $75.50 (2025-12) to $166.83 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 29,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 2
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-basketball-2020-panini-prizm-anthony-edwards-258",
@@ -19436,7 +21391,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $102 (2025-12) to $159 (2026-12). Raw guide rose from $7.48 (2025-12) to $9.51 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1933-goudey-babe-ruth-53",
@@ -19551,7 +21519,23 @@
       "context": "SportsCardsPro PSA 10 guide held steady from $5,054,400 (2025-12) to $5,054,400 (2026-12). Raw guide rose from $5,594.00 (2025-12) to $7,365.00 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 7,
+        "grade8": 5,
+        "grade9": 1,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1986-topps-traded-barry-bonds-11t",
@@ -19674,7 +21658,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $730 (2025-12) to $825 (2026-12). Raw guide rose from $7.99 (2025-12) to $9.52 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 7
+      }
     },
     {
       "id": "spt-football-1989-panini-score-barry-sanders-257",
@@ -19797,7 +21791,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $1,925 (2025-12) to $2,023 (2026-12). Raw guide rose from $56.07 (2025-12) to $68.69 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 5,
+        "bgs10": 7
+      }
     },
     {
       "id": "spt-basketball-1957-topps-bill-russell-77",
@@ -19924,7 +21928,24 @@
       "context": "SportsCardsPro PSA 10 guide eased from $522,452 (2025-12) to $346,766 (2026-12). Raw guide eased from $2,547.40 (2025-12) to $1,540.17 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 25,
+        "grade8": 20,
+        "grade9": 0,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9",
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-2022-topps-update-bobby-witt-jr-us100",
@@ -20035,7 +22056,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $50 (2025-12) to $75 (2026-12). Raw guide eased from $3.37 (2025-12) to $2.99 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 11,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 15,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-football-1991-stadium-club-brett-favre-94",
@@ -20158,7 +22189,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $220 (2025-12) to $324 (2026-12). Raw guide eased from $10.00 (2025-12) to $8.78 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 8
+      }
     },
     {
       "id": "spt-baseball-2012-topps-update-bryce-harper-us183",
@@ -20281,7 +22322,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $75 (2025-12) to $90 (2026-12). Raw guide eased from $15.74 (2025-12) to $12.00 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 15,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 28
+      }
     },
     {
       "id": "spt-football-2023-panini-prizm-c-j-stroud-339",
@@ -20368,7 +22419,20 @@
       "context": "SportsCardsPro PSA 10 guide eased from $35 (2025-12) to $33 (2026-12). Raw guide eased from $2.99 (2025-12) to $1.97 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 3,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 3,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-2024-panini-prizm-wnba-caitlin-clark-145",
@@ -20443,7 +22507,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $186 (2025-12) to $250 (2026-12). Raw guide rose from $14.00 (2025-12) to $15.25 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 19,
+        "psa10": 30,
+        "cgc10": 9,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1982-topps-traded-cal-ripken-jr-98t",
@@ -20566,7 +22643,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $7,058 (2025-12) to $8,361 (2026-12). Raw guide rose from $161.42 (2025-12) to $175.00 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 18,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-1986-fleer-charles-barkley-7",
@@ -20693,7 +22784,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $6,731 (2025-12) to $9,951 (2026-12). Raw guide rose from $137.41 (2025-12) to $179.01 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-f1-2020-topps-chrome-formula-1-charles-leclerc-4",
@@ -20792,7 +22897,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $61 (2025-12) to $97 (2026-12). Raw guide rose from $10.08 (2025-12) to $20.36 (2026-12).",
       "sport": "F1",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 1,
+        "grade8": 11,
+        "grade9": 30,
+        "grade9_5": 9,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2021-panini-national-treasures-rookie-material-signature-chuba-hubbard-rms-ch",
@@ -20850,6 +22969,21 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
+      ],
+      "sale_counts": {
+        "raw": 6,
+        "grade8": 0,
+        "grade9": 0,
+        "grade9_5": 0,
+        "psa10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade8",
+        "grade9",
+        "grade9_5",
+        "psa10",
+        "bgs10"
       ]
     },
     {
@@ -20949,7 +23083,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $72,000 (2025-12) to $117,932 (2026-12). Raw guide eased from $17,671.24 (2025-12) to $5,200.00 (2026-12).",
       "sport": "Football/Soccer",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 6,
+        "grade7": 6,
+        "grade8": 7,
+        "grade9": 1,
+        "grade9_5": 2,
+        "psa10": 3,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-soccer-1996-merlins-premier-gold-david-beckham-92",
@@ -21059,7 +23207,22 @@
       "context": "SportsCardsPro PSA 10 guide rose from $1,355 (2025-12) to $2,950 (2026-12). Raw guide rose from $30.48 (2025-12) to $58.00 (2026-12).",
       "sport": "Football/Soccer",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 21,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 14,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1993-sp-derek-jeter-foil-279",
@@ -21182,7 +23345,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $183,000 (2025-12) to $254,300 (2026-12). Raw guide eased from $120.00 (2025-12) to $117.50 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 3,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-soccer-1979-panini-calciatori-maradona-312",
@@ -21273,7 +23450,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $133,362 (2021-12) to $225,700 (2026-12). Raw guide rose from $503.34 (2025-12) to $946.67 (2026-12).",
       "sport": "Football/Soccer",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 23,
+        "grade7": 21,
+        "grade8": 22,
+        "grade9": 1,
+        "grade9_5": 1,
+        "psa10": 1,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-1998-topps-chrome-dirk-nowitzki-154",
@@ -21400,7 +23591,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $477 (2025-12) to $1,271 (2026-12). Raw guide rose from $21.37 (2025-12) to $38.29 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1984-donruss-don-mattingly-248",
@@ -21523,7 +23728,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $4,227 (2025-12) to $7,862 (2026-12). Raw guide rose from $56.81 (2025-12) to $79.35 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1975-topps-george-brett-228",
@@ -21646,7 +23865,23 @@
       "context": "SportsCardsPro PSA 10 guide eased from $75,503 (2025-12) to $43,125 (2026-12). Raw guide rose from $62.50 (2025-12) to $87.50 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1959-topps-hank-aaron-380",
@@ -21769,7 +24004,23 @@
       "context": "SportsCardsPro PSA 10 guide rose from $30,000 (2025-12) to $67,320 (2026-12). Raw guide eased from $95.80 (2025-12) to $93.68 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 6,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-2001-upper-deck-ichiro-271",
@@ -21892,7 +24143,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $209 (2025-12) to $223 (2026-12). Raw guide eased from $9.99 (2025-12) to $7.99 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 29,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2021-panini-prizm-jamarr-chase-337",
@@ -22003,7 +24268,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $43 (2025-12) to $77 (2026-12). Raw guide rose from $2.51 (2025-12) to $3.00 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 2,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 15,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-baseball-1952-topps-jackie-robinson-312",
@@ -22126,7 +24401,23 @@
       "context": "SportsCardsPro PSA 10 guide rose from $1,149,079 (2025-12) to $3,727,575 (2026-12). Raw guide rose from $5,067.22 (2025-12) to $8,799.24 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 7,
+        "grade8": 6,
+        "grade9": 1,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2024-panini-prizm-jayden-daniels-347",
@@ -22201,7 +24492,20 @@
       "context": "SportsCardsPro PSA 10 guide eased from $50 (2025-12) to $45 (2026-12). Raw guide eased from $3.79 (2025-12) to $1.62 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 7,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-2017-panini-prizm-jayson-tatum-16",
@@ -22331,7 +24635,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 10,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 28
+      }
     },
     {
       "id": "spt-football-1986-topps-jerry-rice-161",
@@ -22454,7 +24768,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $71,464 (2025-12) to $77,500 (2026-12). Raw guide rose from $53.68 (2025-12) to $59.00 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 12,
+        "psa10": 15,
+        "cgc10": 0,
+        "bgs10": 1
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-football-1958-topps-jim-brown-62",
@@ -22577,7 +24904,24 @@
       "context": "SportsCardsPro PSA 10 guide rose from $86,371 (2025-12) to $115,242 (2026-12). Raw guide eased from $463.48 (2025-12) to $451.36 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 26,
+        "grade9": 0,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9",
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2020-panini-prizm-joe-burrow-307",
@@ -22700,7 +25044,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $82 (2025-12) to $152 (2026-12). Raw guide rose from $15.47 (2025-12) to $17.88 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 21,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-football-1981-topps-joe-montana-216",
@@ -22823,7 +25177,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $40,889 (2025-12) to $55,632 (2026-12). Raw guide rose from $98.57 (2025-12) to $103.49 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 20,
+        "psa10": 25,
+        "cgc10": 0,
+        "bgs10": 3
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-football-1965-topps-joe-namath-122",
@@ -22946,7 +25313,23 @@
       "context": "SportsCardsPro PSA 10 guide rose from $216,000 (2025-12) to $288,174 (2026-12). Raw guide rose from $1,133.40 (2025-12) to $1,648.50 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 29,
+        "grade8": 12,
+        "grade9": 2,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-1957-topps-john-unitas-138",
@@ -23069,7 +25452,24 @@
       "context": "SportsCardsPro PSA 10 guide eased from $62,461 (2025-12) to $47,851 (2026-12). Raw guide eased from $307.78 (2025-12) to $272.06 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 16,
+        "grade9": 0,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9",
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2018-panini-prizm-josh-allen-205",
@@ -23195,7 +25595,17 @@
       "origin": "batch1",
       "graded_below_raw": [
         "grade8"
-      ]
+      ],
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 11,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-baseball-2018-topps-update-juan-soto-us300",
@@ -23318,7 +25728,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $41 (2025-12) to $44 (2026-12). Raw guide eased from $9.75 (2025-12) to $7.00 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 22,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 8,
+        "bgs10": 30
+      }
     },
     {
       "id": "spt-soccer-2020-topps-chrome-bundesliga-jude-bellingham-31",
@@ -23441,7 +25861,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $35 (2025-12) to $150 (2026-12). Raw guide rose from $4.88 (2025-12) to $8.88 (2026-12).",
       "sport": "Football/Soccer",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 3,
+        "grade8": 4,
+        "grade9": 30,
+        "grade9_5": 22,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 2
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-basketball-1972-topps-julius-erving-195",
@@ -23568,7 +26001,23 @@
       "context": "SportsCardsPro PSA 10 guide eased from $62,205 (2025-12) to $43,580 (2026-12). Raw guide rose from $273.78 (2025-12) to $365.30 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2020-panini-prizm-justin-herbert-325",
@@ -23691,7 +26140,17 @@
       "context": "SportsCardsPro PSA 10 guide eased from $56 (2025-12) to $55 (2026-12). Raw guide eased from $6.80 (2025-12) to $5.65 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 19,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 5,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-football-2020-panini-prizm-justin-jefferson-398",
@@ -23814,7 +26273,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $70 (2025-12) to $103 (2026-12). Raw guide rose from $5.74 (2025-12) to $6.65 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 9,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 23,
+        "psa10": 30,
+        "cgc10": 2,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-1969-topps-lew-alcindor-25",
@@ -23941,7 +26413,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $46,080 (2025-12) to $70,199 (2026-12). Raw guide eased from $476.94 (2025-12) to $386.05 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 4,
+        "grade9_5": 0,
+        "psa10": 3,
+        "cgc10": 0,
+        "bgs10": 1
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10"
+      ]
     },
     {
       "id": "spt-basketball-1995-finest-kevin-garnett-115",
@@ -24068,7 +26554,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $428 (2025-12) to $846 (2026-12). Raw guide rose from $33.65 (2025-12) to $57.50 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 1
+      },
+      "estimate_fields": [
+        "cgc10"
+      ]
     },
     {
       "id": "spt-f1-2025-topps-chrome-formula-1-kimi-antonelli-8",
@@ -24131,7 +26630,22 @@
       "context": "SportsCardsPro PSA 10 guide rose from $58 (2026-01) to $652 (2026-12). Raw guide rose from $5.73 (2026-01) to $19.63 (2026-12).",
       "sport": "F1",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 5,
+        "grade8": 21,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-2018-panini-prizm-lamar-jackson-212",
@@ -24254,7 +26768,21 @@
       "context": "SportsCardsPro PSA 10 guide eased from $295 (2025-12) to $246 (2026-12). Raw guide eased from $28.06 (2025-12) to $21.51 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 15,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-f1-2020-topps-chrome-formula-1-lando-norris-7",
@@ -24353,7 +26881,21 @@
       "context": "SportsCardsPro PSA 10 guide eased from $136 (2025-12) to $107 (2026-12). Raw guide eased from $35.47 (2025-12) to $17.12 (2026-12).",
       "sport": "F1",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 2,
+        "grade8": 16,
+        "grade9": 29,
+        "grade9_5": 12,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-1980-topps-larry-bird-julius-erving-magic-johnson-34-139-174",
@@ -24480,7 +27022,22 @@
       "context": "SportsCardsPro PSA 10 guide rose from $38,700 (2025-12) to $71,121 (2026-12). Raw guide rose from $388.62 (2025-12) to $496.11 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 1,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-soccer-2004-panini-sports-mega-cracks-lionel-messi-71",
@@ -24561,7 +27118,17 @@
       "context": "Raw guide rose from $1,000.74 (2025-12) to $1,050.00 (2026-12).",
       "sport": "Football/Soccer",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 9,
+        "grade7": 30,
+        "grade8": 29,
+        "grade9": 16,
+        "grade9_5": 0
+      },
+      "estimate_fields": [
+        "grade9_5"
+      ]
     },
     {
       "id": "spt-basketball-1984-star-michael-jordan-288",
@@ -24640,7 +27207,23 @@
       "context": "SportsCardsPro PSA 10 guide rose from $157,039 (2025-12) to $162,504 (2026-12). Raw guide eased from $2,500.00 (2025-12) to $1,852.91 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 24,
+        "grade7": 30,
+        "grade8": 19,
+        "grade9": 2,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-2015-panini-prizm-nikola-jokic-335",
@@ -24767,7 +27350,17 @@
       "context": "SportsCardsPro PSA 10 guide eased from $979 (2025-12) to $882 (2026-12). Raw guide eased from $248.05 (2025-12) to $171.67 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 26,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 7
+      }
     },
     {
       "id": "spt-baseball-1968-topps-mets-rookie-stars-nolan-ryan-177",
@@ -24890,7 +27483,22 @@
       "context": "SportsCardsPro PSA 10 guide eased from $612,360 (2025-12) to $144,434 (2026-12). Raw guide rose from $531.79 (2025-12) to $1,009.87 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 17,
+        "grade9_5": 1,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-2024-topps-update-paul-skenes-us100",
@@ -24977,7 +27585,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $87 (2025-12) to $90 (2026-12). Raw guide eased from $4.00 (2025-12) to $2.00 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 25,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 29,
+        "psa10": 30,
+        "cgc10": 11,
+        "bgs10": 1
+      }
     },
     {
       "id": "spt-soccer-1958-alifabolaget-pele-635",
@@ -25070,7 +27688,17 @@
       "context": "Raw guide rose from $9,833.25 (2025-12) to $11,926.11 (2026-12).",
       "sport": "Football/Soccer",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 15,
+        "grade7": 1,
+        "grade8": 3,
+        "grade9": 2,
+        "grade9_5": 0
+      },
+      "estimate_fields": [
+        "grade9_5"
+      ]
     },
     {
       "id": "spt-baseball-1963-topps-pedro-gonzalez-ken-mcmullen-pete-rose-al-weis-537",
@@ -25193,7 +27821,22 @@
       "context": "SportsCardsPro PSA 10 guide held steady from $717,000 (2025-12) to $717,000 (2026-12). Raw guide rose from $767.29 (2025-12) to $1,211.43 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 14,
+        "grade9_5": 0,
+        "psa10": 1,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-1998-topps-chrome-peyton-manning-165",
@@ -25316,7 +27959,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $823 (2025-12) to $1,758 (2026-12). Raw guide rose from $65.80 (2025-12) to $157.55 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 4
+      }
     },
     {
       "id": "spt-football-1998-topps-chrome-randy-moss-35",
@@ -25439,7 +28092,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $275 (2025-12) to $460 (2026-12). Raw guide rose from $42.66 (2025-12) to $43.80 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 4,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 5
+      }
     },
     {
       "id": "spt-baseball-2018-topps-update-ronald-acuna-jr-us250",
@@ -25562,7 +28225,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $34 (2025-12) to $40 (2026-12). Raw guide eased from $8.98 (2025-12) to $4.17 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 2,
+        "grade8": 17,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 11,
+        "bgs10": 16
+      }
     },
     {
       "id": "spt-basketball-1992-upper-deck-shaquille-oneal-1",
@@ -25689,7 +28362,17 @@
       "context": "SportsCardsPro PSA 10 guide rose from $2,126 (2025-12) to $5,250 (2026-12). Raw guide rose from $8.00 (2025-12) to $10.72 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 1,
+        "bgs10": 2
+      }
     },
     {
       "id": "spt-baseball-2013-bbm-1st-version-shohei-ohtani-183",
@@ -25764,7 +28447,16 @@
       "context": "SportsCardsPro PSA 10 guide rose from $5,795 (2025-12) to $12,478 (2026-12). Raw guide rose from $1,702.00 (2025-12) to $3,295.94 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 6,
+        "grade8": 17,
+        "grade9": 30,
+        "grade9_5": 5,
+        "psa10": 30,
+        "bgs10": 2
+      }
     },
     {
       "id": "spt-baseball-1983-topps-tony-gwynn-482",
@@ -25886,7 +28578,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $4,514 (2025-12) to $8,081 (2026-12). Raw guide rose from $15.70 (2025-12) to $20.70 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-2023-topps-chrome-victor-wembanyama-1",
@@ -25973,7 +28679,20 @@
       "context": "SportsCardsPro PSA 10 guide rose from $172 (2025-12) to $515 (2026-12). Raw guide rose from $13.88 (2025-12) to $60.17 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 30,
+        "psa10": 30,
+        "cgc10": 4,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "bgs10"
+      ]
     },
     {
       "id": "spt-football-1976-topps-walter-payton-148",
@@ -26096,7 +28815,21 @@
       "context": "SportsCardsPro PSA 10 guide rose from $54,111 (2025-12) to $61,829 (2026-12). Raw guide eased from $264.13 (2025-12) to $248.25 (2026-12).",
       "sport": "NFL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 2,
+        "psa10": 20,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-hockey-1979-o-pee-chee-wayne-gretzky-18",
@@ -26219,7 +28952,22 @@
       "context": "SportsCardsPro PSA 10 guide eased from $2,048,766 (2025-12) to $2,046,432 (2026-12). Raw guide rose from $802.17 (2025-12) to $1,327.83 (2026-12).",
       "sport": "NHL",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 30,
+        "grade9_5": 0,
+        "psa10": 3,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-baseball-1952-topps-willie-mays-261",
@@ -26342,7 +29090,23 @@
       "context": "SportsCardsPro PSA 10 guide eased from $565,635 (2025-12) to $517,387 (2026-12). Raw guide eased from $2,368.75 (2025-12) to $2,099.50 (2026-12).",
       "sport": "MLB",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 25,
+        "grade8": 26,
+        "grade9": 3,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     },
     {
       "id": "spt-basketball-1961-fleer-wilt-chamberlain-8",
@@ -26469,7 +29233,23 @@
       "context": "SportsCardsPro PSA 10 guide eased from $325,992 (2025-12) to $301,044 (2026-12). Raw guide eased from $1,810.65 (2025-12) to $1,626.22 (2026-12).",
       "sport": "NBA",
       "product_type": "single_card",
-      "origin": "batch1"
+      "origin": "batch1",
+      "sale_counts": {
+        "raw": 30,
+        "grade7": 30,
+        "grade8": 30,
+        "grade9": 11,
+        "grade9_5": 0,
+        "psa10": 0,
+        "cgc10": 0,
+        "bgs10": 0
+      },
+      "estimate_fields": [
+        "grade9_5",
+        "psa10",
+        "cgc10",
+        "bgs10"
+      ]
     }
   ]
 }

@@ -10,7 +10,8 @@
     },
     "grade_label_note": "grade8 and grade9 are PriceCharting/SportsCardsPro grade-level guide prices across grading companies. psa10 is PSA-specific.",
     "tightened": "2026-12-28",
-    "prices_checked": "2026-12-28"
+    "prices_checked": "2026-12-28",
+    "estimate_rule": "A sealed price with 0 recorded ungraded sales is flagged in estimate_fields, unless it came from a documented real sale elsewhere."
   },
   "fees": {
     "grading": {
@@ -297,7 +298,10 @@
       "ebay_query": "Pokemon Base Set booster pack sealed 1999",
       "product_type": "vintage_booster_pack",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-49-base-set-unlimited-booster-pack-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-evolving-skies-booster-box",
@@ -378,7 +382,10 @@
       "ebay_query": "Evolving Skies booster box sealed",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-16-evolving-skies-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-151-etb",
@@ -450,6 +457,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-151-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -528,6 +538,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-151-ultra-premium-collection",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -587,7 +600,10 @@
       },
       "ebay_query": "Prismatic Evolutions elite trainer box sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-prismatic-pc-etb",
@@ -636,7 +652,10 @@
       },
       "ebay_query": "Prismatic Evolutions Pokemon Center elite trainer box sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-op01-booster-box-white-bottom",
@@ -691,7 +710,10 @@
       },
       "ebay_query": "One Piece OP-01 Romance Dawn booster box white bottom english",
       "product_type": "booster_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 44
+      }
     },
     {
       "id": "op-op01-booster-pack",
@@ -743,7 +765,10 @@
       "ebay_query": "One Piece OP-01 Romance Dawn booster pack english sealed",
       "product_type": "single_booster_pack",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-025-op-01-romance-dawn-english-single-booster-pack-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-op05-booster-box",
@@ -791,7 +816,10 @@
       "ebay_query": "One Piece OP-05 Awakening of the New Era booster box english",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-005-op-05-awakening-of-the-new-era-english-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-op09-booster-box",
@@ -831,7 +859,10 @@
       "ebay_query": "One Piece OP-09 Emperors in the New World booster box english",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-009-op-09-emperors-in-the-new-world-english-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-op13-booster-box",
@@ -879,7 +910,10 @@
       "ebay_query": "One Piece OP-13 Carrying On His Will booster box english",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-013-op-13-carrying-on-his-will-english-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "spt-2003-topps-chrome-basketball-hobby-box",
@@ -911,6 +945,9 @@
       "packs_source": {
         "url": "https://www.sportscardradio.com/03-04-topps-chrome-basketball-box-checklist/",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 29
       }
     },
     {
@@ -934,7 +971,10 @@
       },
       "ebay_query": "2025 Panini Prizm football blaster box sealed",
       "product_type": "blaster_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-2026-topps-chrome-football-mega-box",
@@ -958,7 +998,10 @@
       "ebay_query": "2026 Topps Chrome football mega box sealed",
       "caveat": "Recent sold listings were mostly $57–$72. Some listings were unsealed.",
       "product_type": "mega_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 16
+      }
     },
     {
       "id": "spt-2025-prizm-fifa-soccer-hobby-box",
@@ -981,7 +1024,10 @@
       },
       "ebay_query": "2025 Panini Prizm FIFA hobby box sealed",
       "product_type": "hobby_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-2024-topps-chrome-f1-hobby-box",
@@ -1005,7 +1051,10 @@
       "ebay_query": "2024 Topps Chrome Formula 1 hobby box sealed",
       "product_type": "hobby_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S048-2024-topps-chrome-formula-1-hobby-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-fossil-booster-pack",
@@ -1057,7 +1106,10 @@
       "ebay_query": "Pokemon Fossil booster pack (1999) sealed",
       "product_type": "vintage_booster_pack",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-51-fossil-booster-pack-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-jungle-booster-box",
@@ -1109,7 +1161,10 @@
       "ebay_query": "Pokemon Jungle booster box sealed",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-03-jungle-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "op-500-years-in-the-future-booster-box",
@@ -1154,6 +1209,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -1191,6 +1249,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1232,6 +1293,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -1273,6 +1337,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -1314,6 +1381,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -1355,6 +1425,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -1396,6 +1469,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -1441,6 +1517,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1482,6 +1561,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1527,6 +1609,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1572,6 +1657,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1616,6 +1704,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1657,6 +1748,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1702,6 +1796,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1747,6 +1844,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -1779,7 +1879,10 @@
       "ebay_query": "Pokemon Ascended Heroes Elite Trainer Box (2026) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/stickers/pokemon-mega-evolution-ascended-heroes-etb.png",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-base-set-booster-box",
@@ -1831,7 +1934,10 @@
       "ebay_query": "Pokemon Base Set booster box sealed",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-02-base-set-unlimited-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-black-bolt-elite-trainer-box",
@@ -1866,7 +1972,10 @@
       },
       "ebay_query": "Pokemon Black Bolt Elite Trainer Box (2025) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-brilliant-stars-booster-box",
@@ -1914,7 +2023,10 @@
       "ebay_query": "Pokemon Brilliant Stars booster box (2022) sealed",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-18-brilliant-stars-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-celebrations-ultra-premium-collection-box",
@@ -1962,7 +2074,10 @@
       "ebay_query": "Pokemon Celebrations Ultra-Premium Collection sealed",
       "product_type": "upc_collection_box",
       "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C03-celebrations-ultra-premium-collection-sticker.png",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-crown-zenith-elite-trainer-box",
@@ -2025,6 +2140,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/crown-zenith-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2080,6 +2198,9 @@
       "packs_source": {
         "url": "https://www.pokemoncenter.com/product/10-10157-101/pokemon-tcg-scarlet-and-violet-destined-rivals-booster-display-box-36-packs",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2135,6 +2256,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-destined-rivals-pokemon-center-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2190,6 +2314,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-destined-rivals-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2242,7 +2369,10 @@
       "ebay_query": "Pokemon Fusion Strike booster box sealed",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-17-fusion-strike-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-journey-together-elite-trainer-box",
@@ -2297,6 +2427,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-journey-together-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2349,7 +2482,10 @@
       "ebay_query": "Pokemon Jungle booster pack sealed",
       "product_type": "vintage_booster_pack",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-50-jungle-booster-pack-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-lost-origin-booster-box",
@@ -2416,6 +2552,9 @@
       "packs_source": {
         "url": "https://www.pokemoncenter.com/product/699-86055/pokemon-tcg-sword-and-shield-lost-origin-booster-display-box-36-packs",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2452,7 +2591,10 @@
       "ebay_query": "Pokemon Mega Evolution Elite Trainer Box (Mega Gardevoir) (2025) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-63-mega-evolution-elite-trainer-box-mega-gardevoir-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-mega-evolution-elite-trainer-box-mega-lucario",
@@ -2487,7 +2629,10 @@
       },
       "ebay_query": "Pokemon Mega Evolution Elite Trainer Box (Mega Lucario) (2025) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-neo-genesis-booster-pack",
@@ -2539,7 +2684,10 @@
       "ebay_query": "Pokemon Neo Genesis booster pack sealed",
       "product_type": "vintage_booster_pack",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-55-neo-genesis-booster-pack-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-obsidian-flames-elite-trainer-box-pokemon-center",
@@ -2583,7 +2731,10 @@
       "ebay_query": "Pokemon Obsidian Flames Pokemon Center Elite Trainer Box (2023) sealed",
       "product_type": "pokemon_center_etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-54-obsidian-flames-pokemon-center-elite-trainer-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-obsidian-flames-elite-trainer-box",
@@ -2627,7 +2778,10 @@
       "ebay_query": "Pokemon Obsidian Flames Elite Trainer Box (2023) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-53-obsidian-flames-elite-trainer-box-charmander-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paldea-evolved-elite-trainer-box",
@@ -2671,7 +2825,10 @@
       "ebay_query": "Pokemon Paldea Evolved Elite Trainer Box sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-51-paldea-evolved-elite-trainer-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paldean-fates-elite-trainer-box-pokemon-center",
@@ -2729,6 +2886,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-paldean-fates-pokemon-center-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2787,6 +2947,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-paldean-fates-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -2830,7 +2993,10 @@
       },
       "ebay_query": "Pokemon Paradox Rift Elite Trainer Box (Iron Valiant) (2023) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paradox-rift-elite-trainer-box-roaring-moon",
@@ -2874,7 +3040,10 @@
       "ebay_query": "Pokemon Paradox Rift Elite Trainer Box (Roaring Moon) (2023) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-55-paradox-rift-elite-trainer-box-roaring-moon-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantasmal-flames-elite-trainer-box",
@@ -2910,7 +3079,10 @@
       "ebay_query": "Pokemon Phantasmal Flames Elite Trainer Box (2025) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-66-phantasmal-flames-elite-trainer-box-mega-charizard-x-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-prismatic-evolutions-booster-bundle",
@@ -2945,7 +3117,10 @@
       },
       "ebay_query": "Pokemon Prismatic Evolutions booster bundle (2025) sealed",
       "product_type": "booster_bundle",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-booster-bundle",
@@ -3008,6 +3183,9 @@
       "packs_source": {
         "url": "https://www.tcgplayer.com/product/502000/pokemon-sv-scarlet-and-violet-151-151-booster-bundle",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -3071,6 +3249,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-151-pokemon-center-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -3115,7 +3296,10 @@
       "ebay_query": "Pokemon Scarlet & Violet Elite Trainer Box (Koraidon) (2023) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-47-scarlet-violet-elite-trainer-box-koraidon-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-elite-trainer-box-miraidon",
@@ -3159,7 +3343,10 @@
       "ebay_query": "Pokemon Scarlet & Violet Elite Trainer Box (Miraidon) (2023) sealed",
       "product_type": "etb",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-49-scarlet-violet-elite-trainer-box-miraidon-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-shrouded-fable-elite-trainer-box",
@@ -3198,7 +3385,10 @@
       },
       "ebay_query": "Pokemon Shrouded Fable Elite Trainer Box (2024) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-silver-tempest-booster-box",
@@ -3246,7 +3436,10 @@
       "ebay_query": "Pokemon Silver Tempest booster box (2022) sealed",
       "product_type": "booster_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-20-silver-tempest-booster-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-stellar-crown-elite-trainer-box",
@@ -3285,7 +3478,10 @@
       },
       "ebay_query": "Pokemon Stellar Crown Elite Trainer Box (2024) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-surging-sparks-booster-box",
@@ -3344,6 +3540,9 @@
       "packs_source": {
         "url": "https://www.pokemoncenter.com/product/699-42312/pokemon-tcg-scarlet-and-violet-surging-sparks-booster-display-box-36-packs",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -3403,6 +3602,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-surging-sparks-pokemon-center-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -3462,6 +3664,9 @@
       "packs_source": {
         "url": "https://www.pokemon.com/us/pokemon-tcg/product-gallery/scarlet-violet-surging-sparks-elite-trainer-box",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -3514,7 +3719,10 @@
       "ebay_query": "Pokemon Team Rocket booster pack sealed",
       "product_type": "vintage_booster_pack",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-52-team-rocket-booster-pack-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 36
+      }
     },
     {
       "id": "pkm-temporal-forces-elite-trainer-box-iron-leaves",
@@ -3553,7 +3761,10 @@
       },
       "ebay_query": "Pokemon Temporal Forces Elite Trainer Box (Iron Leaves) (2024) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-temporal-forces-elite-trainer-box-walking-wake",
@@ -3592,7 +3803,10 @@
       },
       "ebay_query": "Pokemon Temporal Forces Elite Trainer Box (Walking Wake) (2024) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-twilight-masquerade-elite-trainer-box",
@@ -3631,7 +3845,10 @@
       },
       "ebay_query": "Pokemon Twilight Masquerade Elite Trainer Box (2024) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-white-flare-elite-trainer-box",
@@ -3666,7 +3883,10 @@
       },
       "ebay_query": "Pokemon White Flare Elite Trainer Box (2025) sealed",
       "product_type": "etb",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "spt-baseball-2024-bowman-chrome-hobby-box",
@@ -3702,7 +3922,10 @@
       "ebay_query": "2024 Bowman Chrome Baseball hobby box sealed",
       "sport": "MLB",
       "product_type": "hobby_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-baseball-2025-bowman-chrome-hobby-box",
@@ -3738,7 +3961,10 @@
       "ebay_query": "2025 Bowman Chrome Baseball hobby box sealed",
       "sport": "MLB",
       "product_type": "hobby_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-baseball-2025-topps-chrome-mega-box",
@@ -3774,7 +4000,10 @@
       "ebay_query": "2025 Topps Chrome Baseball mega box sealed",
       "sport": "MLB",
       "product_type": "mega_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-1996-topps-chrome-hobby-box",
@@ -3831,7 +4060,10 @@
       "sport": "NBA",
       "product_type": "hobby_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S007-1996-97-topps-chrome-basketball-hobby-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 19
+      }
     },
     {
       "id": "spt-basketball-2018-panini-prizm-blaster-box",
@@ -3883,7 +4115,10 @@
       "ebay_query": "2018 Panini Prizm Basketball blaster box sealed",
       "sport": "NBA",
       "product_type": "blaster_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2018-panini-prizm-hobby-box",
@@ -3940,7 +4175,10 @@
       "sport": "NBA",
       "product_type": "hobby_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S012-2018-19-panini-prizm-basketball-hobby-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2023-panini-prizm-hobby-box",
@@ -3980,7 +4218,10 @@
       "ebay_query": "2023 Panini Prizm Basketball hobby box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2023-panini-prizm-mega-box",
@@ -4021,7 +4262,10 @@
       "sport": "NBA",
       "product_type": "mega_box",
       "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S015-2023-24-panini-prizm-basketball-mega-box-sticker.webp",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2024-panini-prizm-hobby-box",
@@ -4057,7 +4301,10 @@
       "ebay_query": "2024 Panini Prizm Basketball hobby box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2025-topps-chrome-hobby-box",
@@ -4089,7 +4336,10 @@
       "ebay_query": "2025 Topps Chrome Basketball hobby box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2025-topps-chrome-mega-box",
@@ -4121,7 +4371,10 @@
       "ebay_query": "2025 Topps Chrome Basketball mega box sealed",
       "sport": "NBA",
       "product_type": "mega_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2024-panini-prizm-blaster-box",
@@ -4157,7 +4410,10 @@
       "ebay_query": "2024 Panini Prizm Football blaster box sealed",
       "sport": "NFL",
       "product_type": "blaster_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2025-panini-prizm-mega-box",
@@ -4189,7 +4445,10 @@
       "ebay_query": "2025 Panini Prizm Football mega box sealed",
       "sport": "NFL",
       "product_type": "mega_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2025-topps-chrome-hobby-box",
@@ -4225,6 +4484,9 @@
       "packs_source": {
         "url": "https://cardsmithsbreaks.com/full-checklist/2025-topps-chrome-football-hobby-box/",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -4257,7 +4519,10 @@
       "ebay_query": "2025 Topps Chrome Football mega box sealed",
       "sport": "NFL",
       "product_type": "mega_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-f1-2024-topps-chrome-formula-1-blaster-box",
@@ -4293,7 +4558,10 @@
       "ebay_query": "2024 Topps Chrome Formula 1 blaster box sealed",
       "sport": "F1",
       "product_type": "blaster_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-soccer-2025-panini-prizm-fifa-blaster-box",
@@ -4325,7 +4593,10 @@
       "ebay_query": "2025 Panini Prizm FIFA soccer blaster box sealed",
       "sport": "Football/Soccer",
       "product_type": "blaster_box",
-      "origin": "existing"
+      "origin": "existing",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-binder-collection",
@@ -4371,7 +4642,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet 151 Binder Collection (2023) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-alakazam-ex-collection",
@@ -4413,7 +4687,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet 151 Alakazam EX Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-zapdos-ex-collection",
@@ -4455,7 +4732,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet 151 Zapdos ex Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-151-mini-tin",
@@ -4497,7 +4777,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet 151 151 Mini Tin sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-sealed-poster-collection",
@@ -4543,7 +4826,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet 151 Sealed Poster Collection (2023) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-2-pack-blister",
@@ -4577,7 +4863,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration 2-Pack Blister (2026) sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-battle-deck-espeon-ex",
@@ -4611,7 +4900,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Battle Deck: Espeon ex (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-battle-deck-umbreon-ex",
@@ -4645,7 +4937,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Battle Deck: Umbreon ex (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-binder-collection",
@@ -4679,7 +4974,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Binder Collection (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-booster-bundle",
@@ -4713,7 +5011,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Booster Bundle (2026) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-booster-pack",
@@ -4747,7 +5048,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-ditto-premium-collection",
@@ -4781,7 +5085,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Ditto Premium Collection (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-elite-trainer-box",
@@ -4815,7 +5122,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Elite Trainer Box (2026) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-greninja-ex-box",
@@ -4849,7 +5159,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Greninja ex Box (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-sylveon-ex-box",
@@ -4883,7 +5196,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Sylveon ex Box (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-sealed-tin-greninja-ex",
@@ -4917,7 +5233,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Sealed Tin: Greninja ex (2026) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-sealed-tin-sylveon-ex",
@@ -4951,7 +5270,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Sealed Tin: Sylveon ex (2026) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-figure-collection-mew",
@@ -4985,7 +5307,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Figure Collection: Mew (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-figure-collection-mewtwo",
@@ -5019,7 +5344,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Figure Collection: Mewtwo (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-knock-out-collection",
@@ -5053,7 +5381,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Knock Out Collection (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-mini-tin-lapras",
@@ -5087,7 +5418,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Mini Tin: Lapras (2026) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-elite-trainer-box-pokemon-center",
@@ -5121,7 +5455,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Elite Trainer Box [Pokemon Center] (2026) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-poster-collection",
@@ -5155,7 +5492,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Poster Collection (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-tech-sticker-collection-alolan-exeggutor",
@@ -5189,7 +5529,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Tech Sticker Collection: Alolan Exeggutor (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-tech-sticker-collection-lucario",
@@ -5223,7 +5566,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Tech Sticker Collection: Lucario (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-ultra-premium-collection-day",
@@ -5257,7 +5603,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Ultra-Premium Collection: Day (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-30th-celebration-ultra-premium-collection-night",
@@ -5291,7 +5640,10 @@
       },
       "ebay_query": "Pokemon 30th Celebration Ultra-Premium Collection: Night (2026) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-aquapolis-booster-box",
@@ -5333,7 +5685,10 @@
       },
       "ebay_query": "Pokemon Aquapolis Booster Box (2003) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 3
+      }
     },
     {
       "id": "pkm-ascended-heroes-booster-pack",
@@ -5367,7 +5722,10 @@
       },
       "ebay_query": "Pokemon Ascended Heroes Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-base-set-booster-box-1st-edition",
@@ -5413,7 +5771,10 @@
       },
       "ebay_query": "Pokemon Base Set Booster Box [1st Edition] (1999) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 18
+      }
     },
     {
       "id": "pkm-base-set-booster-pack-1st-edition",
@@ -5467,7 +5828,10 @@
       },
       "ebay_query": "Pokemon Base Set Booster Pack [1st Edition] (1999) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-base-set-2-booster-box",
@@ -5517,7 +5881,10 @@
       },
       "ebay_query": "Pokemon Base Set 2 Booster Box (2000) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 26
+      }
     },
     {
       "id": "pkm-battle-styles-jolteon-3-pack-blister",
@@ -5559,7 +5926,10 @@
       },
       "ebay_query": "Pokemon Battle Styles Jolteon 3-Pack Blister sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-black-and-white-booster-box",
@@ -5609,7 +5979,10 @@
       },
       "ebay_query": "Pokemon Black & White Booster Box (2011) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 29
+      }
     },
     {
       "id": "pkm-black-bolt-booster-pack",
@@ -5647,7 +6020,10 @@
       },
       "ebay_query": "Pokemon Black Bolt Booster Pack (2025) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-black-and-white-booster-pack",
@@ -5701,7 +6077,10 @@
       },
       "ebay_query": "Pokemon Black & White Booster Pack (2011) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-brilliant-stars-booster-pack",
@@ -5751,7 +6130,10 @@
       },
       "ebay_query": "Pokemon Brilliant Stars Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-brilliant-stars-elite-trainer-box",
@@ -5801,7 +6183,10 @@
       },
       "ebay_query": "Pokemon Brilliant Stars Elite Trainer Box (2022) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-brilliant-stars-elite-trainer-box-pokemon-center",
@@ -5851,7 +6236,10 @@
       },
       "ebay_query": "Pokemon Brilliant Stars Elite Trainer Box [Pokemon Center] (2022) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-burning-shadows-booster-box",
@@ -5905,7 +6293,10 @@
       },
       "ebay_query": "Pokemon Burning Shadows Booster Box (2017) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-burning-shadows-sleeved-booster-pack",
@@ -5943,7 +6334,10 @@
       },
       "ebay_query": "Pokemon Burning Shadows Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-celebrations-booster-pack",
@@ -5993,7 +6387,10 @@
       },
       "ebay_query": "Pokemon Celebrations Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-celebrations-dark-sylveon-v-box",
@@ -6043,7 +6440,10 @@
       },
       "ebay_query": "Pokemon Celebrations Dark Sylveon V Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-celebrations-dragapult-prime-box",
@@ -6093,7 +6493,10 @@
       },
       "ebay_query": "Pokemon Celebrations Dragapult Prime Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-celebrations-lances-charizard-v-box",
@@ -6143,7 +6546,10 @@
       },
       "ebay_query": "Pokemon Celebrations Lance's Charizard V Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-celebrations-collector-chest",
@@ -6193,7 +6599,10 @@
       },
       "ebay_query": "Pokemon Celebrations Collector Chest (2021) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-celebrations-deluxe-pin-collection-box",
@@ -6239,7 +6648,10 @@
       },
       "ebay_query": "Pokemon Celebrations Deluxe Pin Collection Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-celebrations-elite-trainer-box",
@@ -6289,7 +6701,10 @@
       },
       "ebay_query": "Pokemon Celebrations Elite Trainer Box (2021) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-celebrations-mini-tin-kanto",
@@ -6327,7 +6742,10 @@
       },
       "ebay_query": "Pokemon Celebrations Mini Tin: Kanto sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 47
+      }
     },
     {
       "id": "pkm-celebrations-elite-trainer-box-pokemon-center",
@@ -6377,7 +6795,10 @@
       },
       "ebay_query": "Pokemon Celebrations Elite Trainer Box [Pokemon Center] (2021) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-celebrations-premium-figure-collection-pikachu-vmax-box",
@@ -6427,7 +6848,10 @@
       },
       "ebay_query": "Pokemon Celebrations Premium Figure Collection Pikachu VMAX Box (2021) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-celebrations-special-collection-pikachu-v-union-box",
@@ -6477,7 +6901,10 @@
       },
       "ebay_query": "Pokemon Celebrations Special Collection: Pikachu V-UNION Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-champions-path-booster-pack",
@@ -6527,7 +6954,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-champions-path-sealed-collection-dubwool-v",
@@ -6565,7 +6995,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Sealed Collection: Dubwool V sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-champions-path-sealed-collection-hatterene-v",
@@ -6603,7 +7036,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Sealed Collection: Hatterene V sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-champions-path-elite-trainer-box",
@@ -6653,7 +7089,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Elite Trainer Box sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-champions-path-sealed-pin-collection-turffield-gym",
@@ -6687,7 +7126,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Sealed Pin Collection: Turffield Gym sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 8
+      }
     },
     {
       "id": "pkm-champions-path-premium-collection-marnie",
@@ -6725,7 +7167,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Premium Collection: Marnie sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 59
+      }
     },
     {
       "id": "pkm-champions-path-special-pin-collection-stow-on-side",
@@ -6763,7 +7208,10 @@
       },
       "ebay_query": "Pokemon Champion's Path Special Pin Collection: Stow-On-Side sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 49
+      }
     },
     {
       "id": "pkm-chaos-rising-booster-box",
@@ -6797,7 +7245,10 @@
       },
       "ebay_query": "Pokemon Chaos Rising Booster Box (2026) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-chaos-rising-booster-pack",
@@ -6831,7 +7282,10 @@
       },
       "ebay_query": "Pokemon Chaos Rising Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-chaos-rising-elite-trainer-box",
@@ -6865,7 +7319,10 @@
       },
       "ebay_query": "Pokemon Chaos Rising Elite Trainer Box (2026) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-sword-and-shield-ultra-premium-collection-box-charizard",
@@ -6915,7 +7372,10 @@
       },
       "ebay_query": "Pokemon Sword & Shield Ultra Premium Collection Box [Charizard] (2022) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-chilling-reign-sleeved-booster-pack",
@@ -6953,7 +7413,10 @@
       },
       "ebay_query": "Pokemon Chilling Reign Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-cosmic-eclipse-3-pack-blister",
@@ -6995,7 +7458,10 @@
       },
       "ebay_query": "Pokemon Cosmic Eclipse 3-Pack Blister sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 9
+      }
     },
     {
       "id": "pkm-cosmic-eclipse-booster-box",
@@ -7049,7 +7515,10 @@
       },
       "ebay_query": "Pokemon Cosmic Eclipse Booster Box (2019) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-cosmic-eclipse-elite-trainer-box",
@@ -7091,7 +7560,10 @@
       },
       "ebay_query": "Pokemon Cosmic Eclipse Elite Trainer Box (2019) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-crown-zenith-booster-bundle",
@@ -7133,7 +7605,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Booster Bundle (2023) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crown-zenith-booster-pack",
@@ -7179,7 +7654,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Booster Pack (2023) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crown-zenith-regidrago-v-collection",
@@ -7225,7 +7703,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Regidrago V Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 34
+      }
     },
     {
       "id": "pkm-crown-zenith-regieleki-v-collection",
@@ -7271,7 +7752,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Regieleki V Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 53
+      }
     },
     {
       "id": "pkm-crown-zenith-mini-tin-bede",
@@ -7313,7 +7797,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Mini Tin [Bede] sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-crown-zenith-pin-collection-rillaboom",
@@ -7355,7 +7842,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Pin Collection Rillaboom sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-crown-zenith-elite-trainer-box-plus",
@@ -7401,7 +7891,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Elite Trainer Box Plus (2023) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crown-zenith-shiny-zacian-premium-figure-collection-box",
@@ -7447,7 +7940,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Shiny Zacian Premium Figure Collection Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 34
+      }
     },
     {
       "id": "pkm-crown-zenith-shiny-zamazenta-premium-figure-collection-box",
@@ -7493,7 +7989,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Shiny Zamazenta Premium Figure Collection Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-crown-zenith-morpeko-v-union-premium-playmat-collection-box",
@@ -7539,7 +8038,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Morpeko V-Union Premium Playmat Collection Box (2022) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crown-zenith-pikachu-vmax-special-collection",
@@ -7585,7 +8087,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Pikachu VMax Special Collection (2023) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crown-zenith-lugia-v-and-unown-v-special-collection",
@@ -7627,7 +8132,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Lugia V & Unown V Special Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crown-zenith-galarian-articuno-tin",
@@ -7673,7 +8181,10 @@
       },
       "ebay_query": "Pokemon Crown Zenith Galarian Articuno Tin (2023) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 57
+      }
     },
     {
       "id": "pkm-dark-explorers-booster-pack",
@@ -7727,7 +8238,10 @@
       },
       "ebay_query": "Pokemon Dark Explorers Booster Pack (2012) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-darkness-ablaze-sleeved-booster-pack",
@@ -7765,7 +8279,10 @@
       },
       "ebay_query": "Pokemon Darkness Ablaze Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-delta-reign-booster-box",
@@ -7799,7 +8316,10 @@
       },
       "ebay_query": "Pokemon Delta Reign Booster Box (2026) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 57
+      }
     },
     {
       "id": "pkm-delta-reign-booster-pack",
@@ -7833,7 +8353,10 @@
       },
       "ebay_query": "Pokemon Delta Reign Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-delta-reign-elite-trainer-box",
@@ -7867,7 +8390,10 @@
       },
       "ebay_query": "Pokemon Delta Reign Elite Trainer Box (2026) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 56
+      }
     },
     {
       "id": "pkm-delta-reign-sleeved-booster-pack",
@@ -7901,7 +8427,10 @@
       },
       "ebay_query": "Pokemon Delta Reign Sleeved Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 51
+      }
     },
     {
       "id": "pkm-destined-rivals-3-pack-blister-zebstrika",
@@ -7939,7 +8468,10 @@
       },
       "ebay_query": "Pokemon Destined Rivals 3 Pack Blister: Zebstrika (2025) sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-destined-rivals-booster-bundle",
@@ -7977,7 +8509,10 @@
       },
       "ebay_query": "Pokemon Destined Rivals Booster Bundle (2025) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-diamond-and-pearl-booster-box",
@@ -8023,7 +8558,10 @@
       },
       "ebay_query": "Pokemon Diamond & Pearl Booster Box (2007) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 7
+      }
     },
     {
       "id": "pkm-legends-awakened-booster-box",
@@ -8073,7 +8611,10 @@
       },
       "ebay_query": "Pokemon Legends Awakened Booster Box (2008) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 3
+      }
     },
     {
       "id": "pkm-majestic-dawn-booster-box",
@@ -8119,7 +8660,10 @@
       },
       "ebay_query": "Pokemon Majestic Dawn Booster Box (2008) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 2
+      }
     },
     {
       "id": "pkm-mysterious-treasures-booster-box",
@@ -8165,7 +8709,10 @@
       },
       "ebay_query": "Pokemon Mysterious Treasures Booster Box (2007) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 10
+      }
     },
     {
       "id": "pkm-secret-wonders-booster-box",
@@ -8211,7 +8758,10 @@
       },
       "ebay_query": "Pokemon Secret Wonders Booster Box (2007) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "pkm-stormfront-booster-box",
@@ -8257,7 +8807,10 @@
       },
       "ebay_query": "Pokemon Stormfront Booster Box (2008) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 8
+      }
     },
     {
       "id": "pkm-dragon-majesty-booster-pack",
@@ -8303,7 +8856,10 @@
       },
       "ebay_query": "Pokemon Dragon Majesty Booster Pack (2018) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-dragons-exalted-booster-pack",
@@ -8349,7 +8905,10 @@
       },
       "ebay_query": "Pokemon Dragons Exalted Booster Pack (2012) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-evolutions-booster-box",
@@ -8403,7 +8962,10 @@
       },
       "ebay_query": "Pokemon Evolutions Booster Box (2016) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-evolutions-booster-pack",
@@ -8457,7 +9019,10 @@
       },
       "ebay_query": "Pokemon Evolutions Booster Pack (2016) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-evolutions-elite-trainer-box-charizard",
@@ -8507,7 +9072,10 @@
       },
       "ebay_query": "Pokemon Evolutions Elite Trainer Box [Charizard] (2016) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-evolving-skies-elite-trainer-box-vaporeon",
@@ -8561,7 +9129,10 @@
       },
       "ebay_query": "Pokemon Evolving Skies Elite Trainer Box: Vaporeon (2021) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-evolving-skies-elite-trainer-box-vaporeon-pokemon-center",
@@ -8603,7 +9174,10 @@
       },
       "ebay_query": "Pokemon Evolving Skies Elite Trainer Box: Vaporeon [Pokemon Center] (2021) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-evolving-skies-sleeved-booster-pack",
@@ -8641,7 +9215,10 @@
       },
       "ebay_query": "Pokemon Evolving Skies Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-crystal-guardians-booster-box",
@@ -8687,7 +9264,10 @@
       },
       "ebay_query": "Pokemon Crystal Guardians Booster Box (2006) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 2
+      }
     },
     {
       "id": "pkm-deoxys-booster-box",
@@ -8733,7 +9313,10 @@
       },
       "ebay_query": "Pokemon Deoxys Booster Box (2005) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "pkm-dragon-frontiers-booster-box",
@@ -8779,7 +9362,10 @@
       },
       "ebay_query": "Pokemon Dragon Frontiers Booster Box (2006) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 1
+      }
     },
     {
       "id": "pkm-dragon-frontiers-booster-pack",
@@ -8833,7 +9419,10 @@
       },
       "ebay_query": "Pokemon Dragon Frontiers Booster Pack (2006) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-emerald-booster-box",
@@ -8879,7 +9468,10 @@
       },
       "ebay_query": "Pokemon Emerald Booster Box (2005) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 2
+      }
     },
     {
       "id": "pkm-hidden-legends-booster-box",
@@ -8933,7 +9525,10 @@
       },
       "ebay_query": "Pokemon Hidden Legends Booster Box (2004) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 14
+      }
     },
     {
       "id": "pkm-holon-phantoms-booster-box",
@@ -8979,7 +9574,10 @@
       },
       "ebay_query": "Pokemon Holon Phantoms Booster Box (2006) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 4
+      }
     },
     {
       "id": "pkm-legend-maker-booster-box",
@@ -9025,7 +9623,10 @@
       },
       "ebay_query": "Pokemon Legend Maker Booster Box (2006) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 1
+      }
     },
     {
       "id": "pkm-power-keepers-booster-box",
@@ -9079,7 +9680,10 @@
       },
       "ebay_query": "Pokemon Power Keepers Booster Box (2007) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 11
+      }
     },
     {
       "id": "pkm-ruby-and-sapphire-booster-box",
@@ -9121,7 +9725,10 @@
       },
       "ebay_query": "Pokemon Ruby & Sapphire Booster Box (2003) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 3
+      }
     },
     {
       "id": "pkm-sandstorm-booster-box",
@@ -9151,7 +9758,10 @@
       },
       "ebay_query": "Pokemon Sandstorm Booster Box (2003) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 1
+      }
     },
     {
       "id": "pkm-team-magma-and-team-aqua-booster-box",
@@ -9189,7 +9799,10 @@
       },
       "ebay_query": "Pokemon Team Magma & Team Aqua Booster Box (2004) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 1
+      }
     },
     {
       "id": "pkm-team-rocket-returns-booster-box",
@@ -9231,7 +9844,10 @@
       },
       "ebay_query": "Pokemon Team Rocket Returns Booster Box (2004) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 2
+      }
     },
     {
       "id": "pkm-team-rocket-returns-booster-pack",
@@ -9285,7 +9901,10 @@
       },
       "ebay_query": "Pokemon Team Rocket Returns Booster Pack (2004) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-unseen-forces-booster-box",
@@ -9335,7 +9954,10 @@
       },
       "ebay_query": "Pokemon Unseen Forces Booster Box (2005) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 2
+      }
     },
     {
       "id": "pkm-expedition-booster-box",
@@ -9385,7 +10007,10 @@
       },
       "ebay_query": "Pokemon Expedition Booster Box (2002) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "pkm-flashfire-booster-box",
@@ -9439,7 +10064,10 @@
       },
       "ebay_query": "Pokemon Flashfire Booster Box (2014) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-flashfire-booster-pack",
@@ -9493,7 +10121,10 @@
       },
       "ebay_query": "Pokemon Flashfire Booster Pack (2014) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 41
+      }
     },
     {
       "id": "pkm-fossil-booster-box",
@@ -9547,7 +10178,10 @@
       },
       "ebay_query": "Pokemon Fossil Booster Box (1999) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-furious-fists-slurpuff-3-pack-blister",
@@ -9585,7 +10219,10 @@
       },
       "ebay_query": "Pokemon Furious Fists Slurpuff 3-Pack Blister sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 12
+      }
     },
     {
       "id": "pkm-generations-booster-pack",
@@ -9639,7 +10276,10 @@
       },
       "ebay_query": "Pokemon Generations Booster Pack (2016) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-generations-elite-trainer-box",
@@ -9689,7 +10329,10 @@
       },
       "ebay_query": "Pokemon Generations Elite Trainer Box sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-generations-mew-mythical-collection-box",
@@ -9731,7 +10374,10 @@
       },
       "ebay_query": "Pokemon Generations Mew Mythical Collection Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 58
+      }
     },
     {
       "id": "pkm-generations-blastoise-ex-red-and-blue-collection",
@@ -9773,7 +10419,10 @@
       },
       "ebay_query": "Pokemon Generations Blastoise EX: Red And Blue Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-generations-charizard-ex-red-and-blue-collection",
@@ -9815,7 +10464,10 @@
       },
       "ebay_query": "Pokemon Generations Charizard EX: Red And Blue Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-generations-pikachu-ex-red-and-blue-collection",
@@ -9861,7 +10513,10 @@
       },
       "ebay_query": "Pokemon Generations Pikachu EX: Red and Blue Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-generations-venusaur-ex-red-and-blue-collection",
@@ -9903,7 +10558,10 @@
       },
       "ebay_query": "Pokemon Generations Venusaur EX: Red And Blue Collection (2016) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-generations-super-premium-collection-box-mew-and-mewtwo",
@@ -9941,7 +10599,10 @@
       },
       "ebay_query": "Pokemon Generations Super-Premium Collection Box: Mew And Mewtwo sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 23
+      }
     },
     {
       "id": "pkm-guardians-rising-3-pack-blister-turtonator",
@@ -9975,7 +10636,10 @@
       },
       "ebay_query": "Pokemon Guardians Rising 3-Pack Blister [Turtonator] sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 10
+      }
     },
     {
       "id": "pkm-gym-challenge-booster-box",
@@ -10025,7 +10689,10 @@
       },
       "ebay_query": "Pokemon Gym Challenge Booster Box (2000) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 22
+      }
     },
     {
       "id": "pkm-gym-challenge-booster-pack",
@@ -10079,7 +10746,10 @@
       },
       "ebay_query": "Pokemon Gym Challenge Booster Pack (2000) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-gym-heroes-booster-box",
@@ -10125,7 +10795,10 @@
       },
       "ebay_query": "Pokemon Gym Heroes Booster Box (2000) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 22
+      }
     },
     {
       "id": "pkm-gym-heroes-booster-pack",
@@ -10175,7 +10848,10 @@
       },
       "ebay_query": "Pokemon Gym Heroes Booster Pack (2000) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-heartgold-and-soulsilver-booster-box",
@@ -10229,7 +10905,10 @@
       },
       "ebay_query": "Pokemon HeartGold & SoulSilver Booster Box (2010) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 4
+      }
     },
     {
       "id": "pkm-heartgold-and-soulsilver-booster-pack",
@@ -10283,7 +10962,10 @@
       },
       "ebay_query": "Pokemon HeartGold & SoulSilver Booster Pack (2010) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-hidden-fates-booster-pack",
@@ -10337,7 +11019,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Booster Pack (2019) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-hidden-fates-hidden-fates-collection-charizard-gx",
@@ -10375,7 +11060,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Hidden Fates Collection [Charizard GX] sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 57
+      }
     },
     {
       "id": "pkm-hidden-fates-elite-trainer-box",
@@ -10429,7 +11117,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Elite Trainer Box (2019) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-hidden-fates-sealed-great-ball-collection",
@@ -10471,7 +11162,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Sealed Great Ball Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 32
+      }
     },
     {
       "id": "pkm-hidden-fates-premium-powers-collection",
@@ -10509,7 +11203,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Premium Powers Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-hidden-fates-charizard-gx-tin",
@@ -10563,7 +11260,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Charizard GX Tin (2019) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-hidden-fates-gyarados-gx-tin",
@@ -10605,7 +11305,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Gyarados GX Tin (2019) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-hidden-fates-raichu-gx-hidden-fates-tin",
@@ -10651,7 +11354,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Raichu GX Hidden Fates Tin (2019) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-hidden-fates-ultra-ball-collection",
@@ -10693,7 +11399,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Ultra Ball Collection sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-hidden-fates-ultra-premium-collection-box",
@@ -10735,7 +11444,10 @@
       },
       "ebay_query": "Pokemon Hidden Fates Ultra Premium Collection Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 42
+      }
     },
     {
       "id": "pkm-triumphant-booster-box",
@@ -10785,7 +11497,10 @@
       },
       "ebay_query": "Pokemon Triumphant Booster Box (2010) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 6
+      }
     },
     {
       "id": "pkm-undaunted-booster-box",
@@ -10831,7 +11546,10 @@
       },
       "ebay_query": "Pokemon Undaunted Booster Box (2010) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 4
+      }
     },
     {
       "id": "pkm-unleashed-booster-box",
@@ -10877,7 +11595,10 @@
       },
       "ebay_query": "Pokemon Unleashed Booster Box (2010) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 1
+      }
     },
     {
       "id": "pkm-journey-together-booster-box",
@@ -10934,6 +11655,9 @@
       "packs_source": {
         "url": "https://www.pokemoncenter.com/product/10-10125-102/pokemon-tcg-scarlet-and-violet-journey-together-enhanced-booster-display-box-36-packs-and-1-promo-card",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -10972,7 +11696,10 @@
       },
       "ebay_query": "Pokemon Journey Together Booster Bundle (2025) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-journey-together-elite-trainer-box-pokemon-center",
@@ -11010,7 +11737,10 @@
       },
       "ebay_query": "Pokemon Journey Together Elite Trainer Box [Pokemon Center] (2025) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-journey-together-sleeved-booster-pack",
@@ -11048,7 +11778,10 @@
       },
       "ebay_query": "Pokemon Journey Together Sleeved Booster Pack (2025) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-legendary-collection-booster-box",
@@ -11094,7 +11827,10 @@
       },
       "ebay_query": "Pokemon Legendary Collection Booster Box (2002) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 7
+      }
     },
     {
       "id": "pkm-legendary-collection-booster-pack",
@@ -11148,7 +11884,10 @@
       },
       "ebay_query": "Pokemon Legendary Collection Booster Pack (2002) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-legendary-treasures-booster-pack",
@@ -11202,7 +11941,10 @@
       },
       "ebay_query": "Pokemon Legendary Treasures Booster Pack (2013) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-lost-origin-3-pack-blister",
@@ -11244,7 +11986,10 @@
       },
       "ebay_query": "Pokemon Lost Origin 3-Pack Blister sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-lost-origin-elite-trainer-box",
@@ -11294,7 +12039,10 @@
       },
       "ebay_query": "Pokemon Lost Origin Elite Trainer Box (2022) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-lost-origin-elite-trainer-box-pokemon-center",
@@ -11340,7 +12088,10 @@
       },
       "ebay_query": "Pokemon Lost Origin Elite Trainer Box [Pokemon Center] (2022) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-sword-and-shield-marnie-premium-tournament-collection",
@@ -11386,7 +12137,10 @@
       },
       "ebay_query": "Pokemon Sword & Shield Marnie Premium Tournament Collection (2021) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 58
+      }
     },
     {
       "id": "pkm-phantasmal-flames-mega-charizard-x-ex-ultra-premium-collection",
@@ -11424,7 +12178,10 @@
       },
       "ebay_query": "Pokemon Phantasmal Flames Mega Charizard X Ex Ultra-Premium Collection (2025) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-mega-evolution-booster-bundle",
@@ -11462,7 +12219,10 @@
       },
       "ebay_query": "Pokemon Mega Evolution Booster Bundle (2025) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-mega-evolution-booster-pack",
@@ -11500,7 +12260,10 @@
       },
       "ebay_query": "Pokemon Mega Evolution Booster Pack (2025) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-mega-evolution-elite-trainer-box-pokemon-center-gardevoir",
@@ -11538,7 +12301,10 @@
       },
       "ebay_query": "Pokemon Mega Evolution Elite Trainer Box [Pokemon Center Gardevoir] (2025) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-neo-destiny-booster-box",
@@ -11588,7 +12354,10 @@
       },
       "ebay_query": "Pokemon Neo Destiny Booster Box (2002) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 8
+      }
     },
     {
       "id": "pkm-neo-destiny-booster-pack",
@@ -11642,7 +12411,10 @@
       },
       "ebay_query": "Pokemon Neo Destiny Booster Pack (2002) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-neo-genesis-booster-box",
@@ -11692,7 +12464,10 @@
       },
       "ebay_query": "Pokemon Neo Genesis Booster Box (2000) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 9
+      }
     },
     {
       "id": "pkm-neo-revelation-booster-box",
@@ -11742,7 +12517,10 @@
       },
       "ebay_query": "Pokemon Neo Revelation Booster Box (2001) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 3
+      }
     },
     {
       "id": "pkm-next-destinies-booster-pack",
@@ -11796,7 +12574,10 @@
       },
       "ebay_query": "Pokemon Next Destinies Booster Pack (2012) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-obsidian-flames-booster-box",
@@ -11861,6 +12642,9 @@
       "packs_source": {
         "url": "https://www.pokemoncenter.com/product/699-86374/pokemon-tcg-scarlet-and-violet-obsidian-flames-booster-display-box-36-packs",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -11907,7 +12691,10 @@
       },
       "ebay_query": "Pokemon Obsidian Flames Booster Bundle (2023) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-obsidian-flames-sleeved-booster-pack",
@@ -11945,7 +12732,10 @@
       },
       "ebay_query": "Pokemon Obsidian Flames Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 57
+      }
     },
     {
       "id": "pkm-paldea-evolved-booster-box",
@@ -11991,7 +12781,10 @@
       },
       "ebay_query": "Pokemon Paldea Evolved Booster Box (2023) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paldea-evolved-elite-trainer-box-pokemon-center",
@@ -12037,7 +12830,10 @@
       },
       "ebay_query": "Pokemon Paldea Evolved Elite Trainer Box [Pokemon Center] (2023) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paldea-evolved-sleeved-booster-pack",
@@ -12075,7 +12871,10 @@
       },
       "ebay_query": "Pokemon Paldea Evolved Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paldean-fates-booster-pack",
@@ -12117,7 +12916,10 @@
       },
       "ebay_query": "Pokemon Paldean Fates Booster Pack (2024) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paradox-rift-3-pack-blister",
@@ -12155,7 +12957,10 @@
       },
       "ebay_query": "Pokemon Paradox Rift 3 Pack Blister sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 12
+      }
     },
     {
       "id": "pkm-paradox-rift-booster-box",
@@ -12201,7 +13006,10 @@
       },
       "ebay_query": "Pokemon Paradox Rift Booster Box (2023) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-paradox-rift-elite-trainer-box-roaring-moon-pokemon-center",
@@ -12247,7 +13055,10 @@
       },
       "ebay_query": "Pokemon Paradox Rift Elite Trainer Box [Roaring Moon Pokemon Center] (2023) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-perfect-order-booster-box",
@@ -12281,7 +13092,10 @@
       },
       "ebay_query": "Pokemon Perfect Order Booster Box (2026) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-perfect-order-booster-pack",
@@ -12315,7 +13129,10 @@
       },
       "ebay_query": "Pokemon Perfect Order Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-perfect-order-elite-trainer-box",
@@ -12349,7 +13166,10 @@
       },
       "ebay_query": "Pokemon Perfect Order Elite Trainer Box (2026) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-perfect-order-elite-trainer-box-pokemon-center",
@@ -12383,7 +13203,10 @@
       },
       "ebay_query": "Pokemon Perfect Order Elite Trainer Box [Pokemon Center] (2026) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantasmal-flames-3-pack-blister-weavile",
@@ -12421,7 +13244,10 @@
       },
       "ebay_query": "Pokemon Phantasmal Flames 3 Pack Blister: Weavile (2025) sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantasmal-flames-booster-box",
@@ -12459,7 +13285,10 @@
       },
       "ebay_query": "Pokemon Phantasmal Flames Booster Box (2025) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantasmal-flames-booster-bundle",
@@ -12497,7 +13326,10 @@
       },
       "ebay_query": "Pokemon Phantasmal Flames Booster Bundle (2025) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantasmal-flames-elite-trainer-box-pokemon-center",
@@ -12535,7 +13367,10 @@
       },
       "ebay_query": "Pokemon Phantasmal Flames Elite Trainer Box [Pokemon Center] (2025) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantasmal-flames-sleeved-booster-pack",
@@ -12573,7 +13408,10 @@
       },
       "ebay_query": "Pokemon Phantasmal Flames Sleeved Booster Pack (2025) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-phantom-forces-booster-pack",
@@ -12627,7 +13465,10 @@
       },
       "ebay_query": "Pokemon Phantom Forces Booster Pack (2014) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-pitch-black-booster-box",
@@ -12661,7 +13502,10 @@
       },
       "ebay_query": "Pokemon Pitch Black Booster Box (2026) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-pitch-black-booster-pack",
@@ -12695,7 +13539,10 @@
       },
       "ebay_query": "Pokemon Pitch Black Booster Pack (2026) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-plasma-storm-booster-box",
@@ -12741,7 +13588,10 @@
       },
       "ebay_query": "Pokemon Plasma Storm Booster Box (2013) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 16
+      }
     },
     {
       "id": "pkm-plasma-storm-booster-pack",
@@ -12795,7 +13645,10 @@
       },
       "ebay_query": "Pokemon Plasma Storm Booster Pack (2013) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-plasma-storm-elite-trainer-box",
@@ -12837,7 +13690,10 @@
       },
       "ebay_query": "Pokemon Plasma Storm Elite Trainer Box (2013) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 21
+      }
     },
     {
       "id": "pkm-arceus-booster-box",
@@ -12883,7 +13739,10 @@
       },
       "ebay_query": "Pokemon Arceus Booster Box (2009) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "pkm-platinum-booster-box",
@@ -12937,7 +13796,10 @@
       },
       "ebay_query": "Pokemon Platinum Booster Box (2009) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "pkm-rising-rivals-booster-box",
@@ -12987,7 +13849,10 @@
       },
       "ebay_query": "Pokemon Rising Rivals Booster Box (2009) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 6
+      }
     },
     {
       "id": "pkm-supreme-victors-booster-box",
@@ -13033,7 +13898,10 @@
       },
       "ebay_query": "Pokemon Supreme Victors Booster Box (2009) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 9
+      }
     },
     {
       "id": "pkm-primal-clash-sleeved-booster-pack",
@@ -13071,7 +13939,10 @@
       },
       "ebay_query": "Pokemon Primal Clash Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 52
+      }
     },
     {
       "id": "pkm-prismatic-evolutions-booster-pack",
@@ -13109,7 +13980,10 @@
       },
       "ebay_query": "Pokemon Prismatic Evolutions Booster Pack (2025) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-rebel-clash-sleeved-booster-pack",
@@ -13147,7 +14021,10 @@
       },
       "ebay_query": "Pokemon Rebel Clash Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 28
+      }
     },
     {
       "id": "pkm-roaring-skies-3-pack-blister",
@@ -13189,7 +14066,10 @@
       },
       "ebay_query": "Pokemon Roaring Skies 3-Pack Blister sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 16
+      }
     },
     {
       "id": "pkm-roaring-skies-booster-box",
@@ -13243,7 +14123,10 @@
       },
       "ebay_query": "Pokemon Roaring Skies Booster Box (2015) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-base-set-booster-box",
@@ -13289,7 +14172,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet Base Set Booster Box (2023) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-base-booster-bundle",
@@ -13335,7 +14221,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet Base Booster Bundle (2023) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 31
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-elite-trainer-box-koraidon-pokemon-center",
@@ -13381,7 +14270,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet Elite Trainer Box: Koraidon [Pokemon Center] (2023) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 37
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-elite-trainer-box-miraidon-pokemon-center",
@@ -13427,7 +14319,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet Elite Trainer Box: Miraidon [Pokemon Center] (2023) sealed",
       "product_type": "pokemon_center_etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 37
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-151-booster-pack",
@@ -13473,7 +14368,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet 151 Booster Pack (2023) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-scarlet-and-violet-sleeved-booster-pack",
@@ -13511,7 +14409,10 @@
       },
       "ebay_query": "Pokemon Scarlet & Violet Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-shining-fates-booster-pack",
@@ -13565,7 +14466,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-shining-fates-pikachu-v-collection-box",
@@ -13619,7 +14523,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Pikachu V Collection Box sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-shining-fates-boltund-v-tin",
@@ -13657,7 +14564,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Boltund V Tin (2021) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-shining-fates-elite-trainer-box",
@@ -13711,7 +14621,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Elite Trainer Box (2021) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-shining-fates-shining-fates-mini-tin",
@@ -13749,7 +14662,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Shining Fates Mini Tin sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-shining-fates-premium-collection-box-crobat",
@@ -13803,7 +14719,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Premium Collection Box [Crobat] sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-shining-fates-premium-collection-box-dragapult",
@@ -13857,7 +14776,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Premium Collection Box [Dragapult] sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-shining-fates-cramorant-v-tin",
@@ -13895,7 +14817,10 @@
       },
       "ebay_query": "Pokemon Shining Fates Cramorant V Tin (2021) sealed",
       "product_type": "tin",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "pkm-shining-legends-booster-pack",
@@ -13941,7 +14866,10 @@
       },
       "ebay_query": "Pokemon Shining Legends Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-shrouded-fable-booster-pack",
@@ -13983,7 +14911,10 @@
       },
       "ebay_query": "Pokemon Shrouded Fable Booster Pack (2024) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-silver-tempest-sleeved-booster-pack",
@@ -14021,7 +14952,10 @@
       },
       "ebay_query": "Pokemon Silver Tempest Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-skyridge-booster-box",
@@ -14075,7 +15009,10 @@
       },
       "ebay_query": "Pokemon Skyridge Booster Box (2003) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "pkm-skyridge-booster-pack",
@@ -14129,7 +15066,10 @@
       },
       "ebay_query": "Pokemon Skyridge Booster Pack (2003) sealed",
       "product_type": "vintage_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-stellar-crown-booster-box",
@@ -14171,7 +15111,10 @@
       },
       "ebay_query": "Pokemon Stellar Crown Booster Box (2024) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-sun-and-moon-booster-box",
@@ -14225,7 +15168,10 @@
       },
       "ebay_query": "Pokemon Sun & Moon Booster Box (2017) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-sun-and-moon-elite-trainer-box-lunala",
@@ -14271,7 +15217,10 @@
       },
       "ebay_query": "Pokemon Sun & Moon Elite Trainer Box [Lunala] (2017) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 39
+      }
     },
     {
       "id": "pkm-sun-and-moon-elite-trainer-box-solgaleo",
@@ -14313,7 +15262,10 @@
       },
       "ebay_query": "Pokemon Sun & Moon Elite Trainer Box [Solgaleo] (2017) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 34
+      }
     },
     {
       "id": "pkm-sun-and-moon-booster-pack",
@@ -14367,7 +15319,10 @@
       },
       "ebay_query": "Pokemon Sun & Moon Booster Pack (2017) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-surging-sparks-booster-bundle",
@@ -14409,7 +15364,10 @@
       },
       "ebay_query": "Pokemon Surging Sparks Booster Bundle (2024) sealed",
       "product_type": "booster_bundle",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-surging-sparks-sleeved-booster-pack",
@@ -14451,7 +15409,10 @@
       },
       "ebay_query": "Pokemon Surging Sparks Sleeved Booster Pack (2024) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-sword-and-shield-booster-box-base-set",
@@ -14497,7 +15458,10 @@
       },
       "ebay_query": "Pokemon Sword & Shield Booster Box [Base Set] (2019) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 34
+      }
     },
     {
       "id": "pkm-sword-and-shield-elite-trainer-box-zacian",
@@ -14547,7 +15511,10 @@
       },
       "ebay_query": "Pokemon Sword & Shield Elite Trainer Box [Zacian] (2020) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 33
+      }
     },
     {
       "id": "pkm-sword-and-shield-sleeved-booster-pack",
@@ -14585,7 +15552,10 @@
       },
       "ebay_query": "Pokemon Sword & Shield Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-team-rocket-booster-box",
@@ -14639,7 +15609,10 @@
       },
       "ebay_query": "Pokemon Team Rocket Booster Box (2000) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "pkm-team-up-booster-box",
@@ -14693,7 +15666,10 @@
       },
       "ebay_query": "Pokemon Team Up Booster Box (2019) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 50
+      }
     },
     {
       "id": "pkm-team-up-booster-pack",
@@ -14747,7 +15723,10 @@
       },
       "ebay_query": "Pokemon Team Up Booster Pack (2019) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-temporal-forces-booster-box",
@@ -14789,7 +15768,10 @@
       },
       "ebay_query": "Pokemon Temporal Forces Booster Box (2024) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-temporal-forces-sleeved-booster-pack",
@@ -14827,7 +15809,10 @@
       },
       "ebay_query": "Pokemon Temporal Forces Sleeved Booster Pack sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-promo-terapagos-ex-ultra-premium-collection-box",
@@ -14869,7 +15854,10 @@
       },
       "ebay_query": "Pokemon Promo Terapagos Ex Ultra Premium Collection Box (2024) sealed",
       "product_type": "upc_collection_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-twilight-masquerade-premium-checklane-blister-horsea",
@@ -14911,7 +15899,10 @@
       },
       "ebay_query": "Pokemon Twilight Masquerade Premium Checklane Blister [Horsea] sealed",
       "product_type": "blister",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 11
+      }
     },
     {
       "id": "pkm-vivid-voltage-booster-box",
@@ -14965,7 +15956,10 @@
       },
       "ebay_query": "Pokemon Vivid Voltage Booster Box (2020) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-white-flare-booster-pack",
@@ -15003,7 +15997,10 @@
       },
       "ebay_query": "Pokemon White Flare Booster Pack (2025) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-xy-booster-box",
@@ -15057,7 +16054,10 @@
       },
       "ebay_query": "Pokemon XY Booster Box (2014) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 36
+      }
     },
     {
       "id": "pkm-xy-booster-pack",
@@ -15111,7 +16111,10 @@
       },
       "ebay_query": "Pokemon XY Booster Pack (2014) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "pkm-xy-elite-trainer-box-xerneas",
@@ -15157,7 +16160,10 @@
       },
       "ebay_query": "Pokemon XY Elite Trainer Box [Xerneas] (2014) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 14
+      }
     },
     {
       "id": "pkm-xy-elite-trainer-box-yveltal",
@@ -15199,7 +16205,10 @@
       },
       "ebay_query": "Pokemon XY Elite Trainer Box [Yveltal] (2014) sealed",
       "product_type": "etb",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 14
+      }
     },
     {
       "id": "op-starter-deck-14-3d2y-sealed-deck",
@@ -15241,7 +16250,10 @@
       },
       "ebay_query": "One Piece Starter Deck 14: 3D2Y Sealed Deck, English (2024) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 11
+      }
     },
     {
       "id": "op-starter-deck-6-absolute-justice-sealed-deck",
@@ -15283,7 +16295,10 @@
       },
       "ebay_query": "One Piece Starter Deck 6: Absolute Justice Sealed Deck, English (2023) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "op-adventure-on-kamis-island-booster-box",
@@ -15322,6 +16337,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -15364,7 +16382,10 @@
       },
       "ebay_query": "One Piece Starter Deck 4: Animal Kingdom Pirates Sealed Deck, English (2022) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 20
+      }
     },
     {
       "id": "op-extra-booster-anime-25th-collection-booster-box",
@@ -15402,7 +16423,10 @@
       },
       "ebay_query": "One Piece Extra Booster Anime 25th Collection Booster Box, English (2025) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-awakening-of-the-new-era-booster-pack",
@@ -15444,7 +16468,10 @@
       },
       "ebay_query": "One Piece Awakening of the New Era Booster Pack, English (2023) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-japanese-awakening-of-the-new-era-booster-box",
@@ -15487,6 +16514,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 30
       }
     },
     {
@@ -15529,7 +16559,10 @@
       },
       "ebay_query": "One Piece Starter Deck 7: Big Mom Pirates Sealed Deck, English (2023) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 8
+      }
     },
     {
       "id": "op-emperors-in-the-new-world-booster-pack",
@@ -15567,7 +16600,10 @@
       },
       "ebay_query": "One Piece Emperors in the New World Booster Pack, English (2024) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 59
+      }
     },
     {
       "id": "op-starter-deck-21-gear5-sealed-deck",
@@ -15605,7 +16641,10 @@
       },
       "ebay_query": "One Piece Starter Deck 21: Gear5 Sealed Deck, English (2025) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 59
+      }
     },
     {
       "id": "op-extra-booster-memorial-collection-sealed-booster-box",
@@ -15647,7 +16686,10 @@
       },
       "ebay_query": "One Piece Extra Booster Memorial Collection Sealed Booster Box, English (2024) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-premium-booster-premium-booster-display-prb01",
@@ -15689,7 +16731,10 @@
       },
       "ebay_query": "One Piece Premium Booster Premium Booster Display [PRB01], English (2024) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 58
+      }
     },
     {
       "id": "op-premium-booster-2-booster-box",
@@ -15727,7 +16772,10 @@
       },
       "ebay_query": "One Piece Premium Booster 2 Booster Box, English (2025) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-starter-deck-5-film-edition-sealed-deck",
@@ -15765,7 +16813,10 @@
       },
       "ebay_query": "One Piece Starter Deck 5: Film Edition Sealed Deck, English (2023) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 11
+      }
     },
     {
       "id": "op-extra-booster-heroines-edition-booster-box",
@@ -15799,7 +16850,10 @@
       },
       "ebay_query": "One Piece Extra Booster Heroines Edition Booster Box, English (2026) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-extra-booster-heroines-edition-vol-2-booster-box",
@@ -15833,7 +16887,10 @@
       },
       "ebay_query": "One Piece Extra Booster Heroines Edition Vol. 2 Booster Box, English (2026) sealed",
       "product_type": "booster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 42
+      }
     },
     {
       "id": "op-japanese-pillars-of-strength-booster-box",
@@ -15876,6 +16933,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 27
       }
     },
     {
@@ -15910,7 +16970,10 @@
       },
       "ebay_query": "One Piece Starter Deck 23: Red Shanks Sealed Deck, English (2025) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 35
+      }
     },
     {
       "id": "op-japanese-romance-dawn-booster-pack",
@@ -15948,7 +17011,10 @@
       },
       "ebay_query": "One Piece Romance Dawn Booster Pack, Japanese (2022) sealed",
       "product_type": "single_booster_pack",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "op-starter-deck-1-straw-hat-crew-sealed-deck",
@@ -15990,7 +17056,10 @@
       },
       "ebay_query": "One Piece Starter Deck 1: Straw Hat Crew Sealed Deck, English (2022) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 9
+      }
     },
     {
       "id": "op-starter-deck-37-desert-princess-and-the-pirates-sealed-deck",
@@ -16020,7 +17089,10 @@
       },
       "ebay_query": "One Piece Starter Deck 37: Desert Princess and the Pirates Sealed Deck, English (2026) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 11
+      }
     },
     {
       "id": "op-dominance-of-god-booster-box",
@@ -16059,6 +17131,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 39
       }
     },
     {
@@ -16101,7 +17176,10 @@
       },
       "ebay_query": "One Piece Starter Deck 3: The Seven Warlords of the Sea Sealed Deck, English (2022) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 13
+      }
     },
     {
       "id": "op-ultra-deck-the-three-brothers-sealed-deck",
@@ -16143,7 +17221,10 @@
       },
       "ebay_query": "One Piece Ultra Deck: The Three Brothers Sealed Deck, English (2024) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 60
+      }
     },
     {
       "id": "op-ultra-deck-the-three-captains-sealed-deck",
@@ -16185,7 +17266,10 @@
       },
       "ebay_query": "One Piece Ultra Deck: The Three Captains Sealed Deck, English (2023) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "op-the-time-of-battle-booster-box",
@@ -16224,6 +17308,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -16263,6 +17350,9 @@
         "url": "https://www.collexstash.com/en/news/how-many-packs-in-a-booster-box-one-piece-yugioh-lorcana",
         "checked": "2026-12-28",
         "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
+      },
+      "sale_counts": {
+        "sealed": 60
       }
     },
     {
@@ -16305,7 +17395,10 @@
       },
       "ebay_query": "One Piece Starter Deck 2: Worst Generation Sealed Deck, English (2022) sealed",
       "product_type": "starter_deck",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 14
+      }
     },
     {
       "id": "spt-basketball-1990-fleer-hobby-box",
@@ -16352,7 +17445,10 @@
       "ebay_query": "1990 Fleer Basketball Hobby Box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 20
+      }
     },
     {
       "id": "spt-basketball-1997-topps-chrome-hobby-box",
@@ -16411,7 +17507,10 @@
       "ebay_query": "1997 Topps Chrome Basketball Hobby Box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-baseball-2001-topps-chrome-hobby-box",
@@ -16466,7 +17565,10 @@
       "ebay_query": "2001 Topps Chrome Baseball Hobby Box sealed",
       "sport": "MLB",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 27
+      }
     },
     {
       "id": "spt-baseball-2011-topps-update-retail-box",
@@ -16525,6 +17627,9 @@
       "packs_source": {
         "url": "https://www.worthpoint.com/worthopedia/2011-topps-update-baseball-factory-4570501295",
         "checked": "2026-12-28"
+      },
+      "sale_counts": {
+        "sealed": 2
       }
     },
     {
@@ -16564,7 +17669,10 @@
       "ebay_query": "2012 Panini Prizm Football Hobby Box sealed",
       "sport": "NFL",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 9
+      }
     },
     {
       "id": "spt-basketball-2012-panini-prizm-hobby-box",
@@ -16623,7 +17731,10 @@
       "ebay_query": "2012 Panini Prizm Basketball Hobby Box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-soccer-2014-panini-prizm-world-cup-hobby-box",
@@ -16674,7 +17785,10 @@
       "ebay_query": "2014 Panini Prizm World Cup Soccer Hobby Box sealed",
       "sport": "Football/Soccer",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2017-panini-prizm-hobby-box",
@@ -16729,7 +17843,10 @@
       "ebay_query": "2017 Panini Prizm Football Hobby Box sealed",
       "sport": "NFL",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 5
+      }
     },
     {
       "id": "spt-soccer-2017-topps-chrome-uefa-champions-league-hobby-box",
@@ -16784,7 +17901,10 @@
       "ebay_query": "2017 Topps Chrome UEFA Champions League Soccer Hobby Box sealed",
       "sport": "Football/Soccer",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 19
+      }
     },
     {
       "id": "spt-soccer-2018-panini-prizm-world-cup-hobby-box",
@@ -16831,7 +17951,10 @@
       "ebay_query": "2018 Panini Prizm World Cup Soccer Hobby Box sealed",
       "sport": "Football/Soccer",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 12
+      }
     },
     {
       "id": "spt-baseball-2018-topps-chrome-update-mega-box",
@@ -16886,7 +18009,10 @@
       "ebay_query": "2018 Topps Chrome Update Baseball Mega Box sealed",
       "sport": "MLB",
       "product_type": "mega_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-baseball-2019-bowman-chrome-hobby-box",
@@ -16941,7 +18067,10 @@
       "ebay_query": "2019 Bowman Chrome Baseball Hobby Box sealed",
       "sport": "MLB",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2019-panini-prizm-hobby-box",
@@ -17000,7 +18129,10 @@
       "ebay_query": "2019 Panini Prizm Basketball Hobby Box sealed",
       "sport": "NBA",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-soccer-2019-topps-chrome-uefa-champions-league-hobby-box",
@@ -17055,7 +18187,10 @@
       "ebay_query": "2019 Topps Chrome UEFA Champions League Soccer Hobby Box sealed",
       "sport": "Football/Soccer",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 27
+      }
     },
     {
       "id": "spt-baseball-2020-bowman-chrome-hobby-box",
@@ -17110,7 +18245,10 @@
       "ebay_query": "2020 Bowman Chrome Baseball Hobby Box sealed",
       "sport": "MLB",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2020-panini-prizm-hobby-box",
@@ -17165,7 +18303,10 @@
       "ebay_query": "2020 Panini Prizm Football Hobby Box sealed",
       "sport": "NFL",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-f1-2020-topps-chrome-formula-1-hobby-box",
@@ -17212,7 +18353,10 @@
       "ebay_query": "2020 Topps Chrome Formula 1 Hobby Box sealed",
       "sport": "F1",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-f1-2020-topps-chrome-formula-1-hobby-box-sapphire",
@@ -17259,7 +18403,10 @@
       "ebay_query": "2020 Topps Chrome Formula 1 Hobby Box [Sapphire] sealed",
       "sport": "F1",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-basketball-2020-panini-prizm-blaster-box",
@@ -17314,7 +18461,10 @@
       "ebay_query": "2020 Panini Prizm Basketball Blaster Box sealed",
       "sport": "NBA",
       "product_type": "blaster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2021-panini-donruss-optic-hobby-box",
@@ -17365,7 +18515,10 @@
       "ebay_query": "2021 Panini Donruss Optic Football Hobby Box sealed",
       "sport": "NFL",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 29
+      }
     },
     {
       "id": "spt-f1-2021-topps-chrome-formula-1-hobby-box",
@@ -17412,7 +18565,10 @@
       "ebay_query": "2021 Topps Chrome Formula 1 Hobby Box sealed",
       "sport": "F1",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-soccer-2022-panini-prizm-world-cup-hobby-box",
@@ -17463,7 +18619,10 @@
       "ebay_query": "2022 Panini Prizm World Cup Soccer Hobby Box sealed",
       "sport": "Football/Soccer",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-f1-2022-topps-chrome-formula-1-hobby-box",
@@ -17510,7 +18669,10 @@
       "ebay_query": "2022 Topps Chrome Formula 1 Hobby Box sealed",
       "sport": "F1",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-soccer-2022-topps-chrome-uefa-club-competitions-hobby-box-lite",
@@ -17557,7 +18719,10 @@
       "ebay_query": "2022 Topps Chrome UEFA Club Competitions Soccer Hobby Box [LITE] sealed",
       "sport": "Football/Soccer",
       "product_type": "hobby_lite_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 7
+      }
     },
     {
       "id": "spt-football-2023-panini-prizm-blaster-box",
@@ -17600,7 +18765,10 @@
       "ebay_query": "2023 Panini Prizm Football Blaster Box sealed",
       "sport": "NFL",
       "product_type": "blaster_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-football-2024-panini-prizm-mega-box",
@@ -17639,7 +18807,10 @@
       "ebay_query": "2024 Panini Prizm Football Mega Box sealed",
       "sport": "NFL",
       "product_type": "mega_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     },
     {
       "id": "spt-baseball-2024-topps-chrome-hobby-box",
@@ -17682,7 +18853,10 @@
       "ebay_query": "2024 Topps Chrome Baseball Hobby Box sealed",
       "sport": "MLB",
       "product_type": "hobby_box",
-      "origin": "batch2"
+      "origin": "batch2",
+      "sale_counts": {
+        "sealed": 30
+      }
     }
   ]
 }

@@ -280,3 +280,5 @@ input.inp:focus, select.inp:focus { outline: 2px solid var(--cyan); outline-offs
   .sticky-bar .sb-cta { font-size: 0.76rem; font-weight: 700; color: #f6cb7e; white-space: nowrap; }
 }
 .is-hidden { display: none !important; }
+
+.est-mark { display: inline-block; margin-left: 4px; padding: 0 5px; border: 1px solid rgba(246,203,126,0.7); border-radius: 999px; color: #f6cb7e; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.02em; line-height: 1.4; vertical-align: middle; }
