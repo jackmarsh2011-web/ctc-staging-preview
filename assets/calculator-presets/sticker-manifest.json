@@ -1,6 +1,6 @@
 {
   "total_presets": 649,
-  "matched_stickers": 635,
+  "matched_stickers": 648,
   "stickers": {
     "pkm-base-charizard-4-unlimited": {
       "url": "stickers/pkm-base-charizard-4-unlimited.webp",
@@ -4446,6 +4446,97 @@
       "height": 495,
       "bytes": 63142,
       "source": "M63-2026-topps-chrome-football-mega-box-42-cards.webp"
+    },
+    "op-japanese-emperors-in-the-new-world-shanks-manga-op09-004": {
+      "url": "stickers/op-japanese-emperors-in-the-new-world-shanks-manga-op09-004.webp",
+      "width": 438,
+      "height": 600,
+      "bytes": 95998,
+      "source": "02-shanks-op09-004-manga-japanese-sticker.webp"
+    },
+    "op-pillars-of-strength-sogeking-op03-122": {
+      "url": "stickers/op-pillars-of-strength-sogeking-op03-122.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 88326,
+      "source": "03-sogeking-op03-122-english-sticker.webp"
+    },
+    "op-two-legends-silvers-rayleigh-alternate-art-op08-118": {
+      "url": "stickers/op-two-legends-silvers-rayleigh-alternate-art-op08-118.webp",
+      "width": 435,
+      "height": 600,
+      "bytes": 110140,
+      "source": "04-silvers-rayleigh-op08-118-alt-art-english-sticker.webp"
+    },
+    "pkm-team-rocket-returns-mudkip-gold-star-107": {
+      "url": "stickers/pkm-team-rocket-returns-mudkip-gold-star-107.webp",
+      "width": 436,
+      "height": 600,
+      "bytes": 422590,
+      "source": "06-mudkip-gold-star-107-team-rocket-returns.webp"
+    },
+    "op-op01-booster-box-white-bottom": {
+      "url": "stickers/op-op01-booster-box-white-bottom.webp",
+      "width": 600,
+      "height": 477,
+      "bytes": 322346,
+      "source": "07-one-piece-op01-romance-dawn-white-bottom-booster-box.webp"
+    },
+    "pkm-mega-evolution-elite-trainer-box-mega-lucario": {
+      "url": "stickers/pkm-mega-evolution-elite-trainer-box-mega-lucario.webp",
+      "width": 581,
+      "height": 573,
+      "bytes": 88410,
+      "source": "08-pokemon-mega-evolution-etb-mega-lucario-2025.webp"
+    },
+    "pkm-paldean-fates-elite-trainer-box-pokemon-center": {
+      "url": "stickers/pkm-paldean-fates-elite-trainer-box-pokemon-center.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 295570,
+      "source": "09-paldean-fates-pokemon-center-etb.webp"
+    },
+    "pkm-paldean-fates-elite-trainer-box": {
+      "url": "stickers/pkm-paldean-fates-elite-trainer-box.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 304078,
+      "source": "10-paldean-fates-etb-standard.webp"
+    },
+    "pkm-paradox-rift-elite-trainer-box-iron-valiant": {
+      "url": "stickers/pkm-paradox-rift-elite-trainer-box-iron-valiant.webp",
+      "width": 600,
+      "height": 571,
+      "bytes": 65844,
+      "source": "11-pokemon-paradox-rift-etb-iron-valiant.webp"
+    },
+    "pkm-prismatic-evolutions-booster-bundle": {
+      "url": "stickers/pkm-prismatic-evolutions-booster-bundle.webp",
+      "width": 451,
+      "height": 600,
+      "bytes": 87404,
+      "source": "12-pokemon-prismatic-evolutions-booster-bundle.webp"
+    },
+    "pkm-temporal-forces-elite-trainer-box-walking-wake": {
+      "url": "stickers/pkm-temporal-forces-elite-trainer-box-walking-wake.webp",
+      "width": 600,
+      "height": 572,
+      "bytes": 88596,
+      "source": "13-pokemon-temporal-forces-etb-walking-wake.webp"
+    },
+    "spt-baseball-2025-topps-chrome-mega-box": {
+      "url": "stickers/spt-baseball-2025-topps-chrome-mega-box.webp",
+      "width": 513,
+      "height": 600,
+      "bytes": 83006,
+      "source": "14-2025-topps-chrome-baseball-mega-box.webp"
+    },
+    "spt-basketball-2025-topps-chrome-hobby-box": {
+      "url": "stickers/spt-basketball-2025-topps-chrome-hobby-box.webp",
+      "width": 419,
+      "height": 600,
+      "bytes": 62964,
+      "source": "15-2025-26-topps-chrome-basketball-hobby-box.webp"
     }
   }
 }

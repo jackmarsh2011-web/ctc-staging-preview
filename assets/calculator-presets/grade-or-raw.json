@@ -2452,7 +2452,8 @@
         "psa10": 30,
         "cgc10": 1,
         "bgs10": 5
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/op-japanese-emperors-in-the-new-world-shanks-manga-op09-004.webp"
     },
     {
       "id": "op-japanese-paramount-war-portgasdace-manga-op02-013",
@@ -2986,7 +2987,8 @@
         "psa10": 30,
         "cgc10": 6,
         "bgs10": 4
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/op-pillars-of-strength-sogeking-op03-122.webp"
     },
     {
       "id": "op-romance-dawn-shanks-alternate-art-op01-120",
@@ -3418,7 +3420,8 @@
         "psa10": 30,
         "cgc10": 1,
         "bgs10": 3
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/op-two-legends-silvers-rayleigh-alternate-art-op08-118.webp"
     },
     {
       "id": "op-two-legends-silvers-rayleigh-manga-op08-118",
@@ -7421,7 +7424,8 @@
       },
       "estimate_fields": [
         "bgs10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-team-rocket-returns-mudkip-gold-star-107.webp"
     },
     {
       "id": "pkm-team-rocket-dark-charizard-4",

@@ -715,7 +715,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 44
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/op-op01-booster-box-white-bottom.webp"
     },
     {
       "id": "op-op01-booster-pack",
@@ -2639,7 +2640,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/cleaned/pkm-mega-evolution-elite-trainer-box-mega-lucario.webp"
     },
     {
       "id": "pkm-neo-genesis-booster-pack",
@@ -2896,7 +2898,8 @@
       },
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-paldean-fates-elite-trainer-box-pokemon-center.webp"
     },
     {
       "id": "pkm-paldean-fates-elite-trainer-box",
@@ -2957,7 +2960,8 @@
       },
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-paldean-fates-elite-trainer-box.webp"
     },
     {
       "id": "pkm-paradox-rift-elite-trainer-box-iron-valiant",
@@ -3003,7 +3007,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-paradox-rift-elite-trainer-box-iron-valiant.webp"
     },
     {
       "id": "pkm-paradox-rift-elite-trainer-box-roaring-moon",
@@ -3127,7 +3132,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-prismatic-evolutions-booster-bundle.webp"
     },
     {
       "id": "pkm-scarlet-and-violet-151-booster-bundle",
@@ -3816,7 +3822,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-temporal-forces-elite-trainer-box-walking-wake.webp"
     },
     {
       "id": "pkm-twilight-masquerade-elite-trainer-box",
@@ -4017,7 +4024,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/spt-baseball-2025-topps-chrome-mega-box.webp"
     },
     {
       "id": "spt-basketball-1996-topps-chrome-hobby-box",
@@ -4356,7 +4364,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/spt-basketball-2025-topps-chrome-hobby-box.webp"
     },
     {
       "id": "spt-basketball-2025-topps-chrome-mega-box",
