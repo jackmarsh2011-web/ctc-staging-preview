@@ -1064,7 +1064,8 @@
         "psa10": 30,
         "cgc10": 3,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-op01-luffy-alt-art-024.webp"
     },
     {
       "id": "op-op02-ace-manga-013",
@@ -1279,7 +1280,8 @@
         "psa10": 30,
         "cgc10": 8,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-jp-op01-nami-manga-016.webp"
     },
     {
       "id": "spt-1986-fleer-jordan-57",
@@ -1486,7 +1488,8 @@
         "grade8": 30,
         "grade9": 30,
         "psa10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-2023-donruss-yamal-177.webp"
     },
     {
       "id": "spt-2026-topps-chrome-f1-verstappen-hc5-blue",
@@ -1708,7 +1711,8 @@
         "psa10": 30,
         "cgc10": 15,
         "bgs10": 11
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-500-years-in-the-future-boa-hancock-op07-051.webp"
     },
     {
       "id": "op-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119",
@@ -1887,7 +1891,8 @@
         "psa10": 30,
         "cgc10": 6,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-awakening-of-the-new-era-monkeydluffy-alternate-art-op05-119.webp"
     },
     {
       "id": "op-awakening-of-the-new-era-monkeydluffy-op05-119",
@@ -1976,7 +1981,8 @@
         "psa10": 30,
         "cgc10": 7,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-awakening-of-the-new-era-monkeydluffy-op05-119.webp"
     },
     {
       "id": "op-carrying-on-his-will-monkeydluffy-manga-op13-118",
@@ -2368,7 +2374,8 @@
         "grade9_5": 10,
         "psa10": 30,
         "bgs10": 7
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-japanese-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119.webp"
     },
     {
       "id": "op-japanese-emperors-in-the-new-world-shanks-manga-op09-004",
@@ -2527,7 +2534,8 @@
       },
       "estimate_fields": [
         "grade9_5"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-japanese-paramount-war-portgasdace-manga-op02-013.webp"
     },
     {
       "id": "op-kingdoms-of-intrigue-sabo-alternate-art-manga-op04-083",
@@ -2793,7 +2801,8 @@
         "grade9_5": 17,
         "psa10": 30,
         "bgs10": 9
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-paramount-war-edwardnewgate-alternate-art-op02-001.webp"
     },
     {
       "id": "op-pillars-of-strength-sogeking-alternate-art-manga-op03-122",
@@ -3065,7 +3074,8 @@
         "psa10": 30,
         "cgc10": 7,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-romance-dawn-shanks-alternate-art-op01-120.webp"
     },
     {
       "id": "op-romance-dawn-shanks-manga-alternate-art-op01-120",
@@ -3247,7 +3257,8 @@
         "psa10": 30,
         "cgc10": 14,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-romance-dawn-shanks-op01-120.webp"
     },
     {
       "id": "op-royal-blood-trafalgar-law-manga-op10-119",
@@ -3715,7 +3726,8 @@
       },
       "estimate_fields": [
         "bgs10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-base-set-2-charizard-4.webp"
     },
     {
       "id": "pkm-base-set-charizard-1st-edition-4",
@@ -4095,7 +4107,8 @@
         "psa10": 30,
         "cgc10": 30,
         "bgs10": 22
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-brilliant-stars-charizard-v-154.webp"
     },
     {
       "id": "pkm-celebrations-charizard-4",
@@ -4805,7 +4818,8 @@
       },
       "estimate_fields": [
         "bgs10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-evolutions-charizard-11.webp"
     },
     {
       "id": "pkm-expedition-charizard-40",
@@ -4932,7 +4946,8 @@
         "psa10": 30,
         "cgc10": 12,
         "bgs10": 4
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-expedition-charizard-40.webp"
     },
     {
       "id": "pkm-fossil-dragonite-4",
@@ -6601,7 +6616,8 @@
         "psa10": 30,
         "cgc10": 30,
         "bgs10": 7
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-paldean-fates-mew-ex-232.webp"
     },
     {
       "id": "pkm-prismatic-evolutions-umbreon-ex-161",
@@ -8375,7 +8391,8 @@
         "psa10": 30,
         "cgc10": 1,
         "bgs10": 3
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-basketball-2003-topps-chrome-dwyane-wade-115.webp"
     },
     {
       "id": "spt-basketball-2009-topps-chrome-stephen-curry-101",

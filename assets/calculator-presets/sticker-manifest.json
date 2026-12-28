@@ -1,6 +1,6 @@
 {
   "total_presets": 649,
-  "matched_stickers": 598,
+  "matched_stickers": 635,
   "stickers": {
     "pkm-base-charizard-4-unlimited": {
       "url": "stickers/pkm-base-charizard-4-unlimited.webp",
@@ -4187,6 +4187,265 @@
       "height": 526,
       "bytes": 39898,
       "source": "M55-2025-panini-prizm-fifa-soccer-hobby-box.webp"
+    },
+    "op-500-years-in-the-future-boa-hancock-op07-051": {
+      "url": "stickers/op-500-years-in-the-future-boa-hancock-op07-051.webp",
+      "width": 355,
+      "height": 499,
+      "bytes": 58784,
+      "source": "M01-boa-hancock-op07-051-500-years-in-the-future-english-2024.webp"
+    },
+    "op-paramount-war-edwardnewgate-alternate-art-op02-001": {
+      "url": "stickers/op-paramount-war-edwardnewgate-alternate-art-op02-001.webp",
+      "width": 361,
+      "height": 463,
+      "bytes": 57512,
+      "source": "M02-edward-newgate-op02-001-alternate-art-paramount-war-english-2023.webp"
+    },
+    "op-op01-luffy-alt-art-024": {
+      "url": "stickers/op-op01-luffy-alt-art-024.webp",
+      "width": 392,
+      "height": 505,
+      "bytes": 90672,
+      "source": "M03-monkey-d-luffy-op01-024-alternate-art-romance-dawn-english-2022.webp"
+    },
+    "op-japanese-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119": {
+      "url": "stickers/op-japanese-awakening-of-the-new-era-monkeydluffy-alternate-art-manga-op05-119.webp",
+      "width": 294,
+      "height": 543,
+      "bytes": 56078,
+      "source": "M04-monkey-d-luffy-op05-119-alternate-art-manga-awakening-of-the-new-era-j.webp"
+    },
+    "op-awakening-of-the-new-era-monkeydluffy-alternate-art-op05-119": {
+      "url": "stickers/op-awakening-of-the-new-era-monkeydluffy-alternate-art-op05-119.webp",
+      "width": 414,
+      "height": 545,
+      "bytes": 63108,
+      "source": "M05-monkey-d-luffy-op05-119-alternate-art-awakening-of-the-new-era-english.webp"
+    },
+    "op-awakening-of-the-new-era-monkeydluffy-op05-119": {
+      "url": "stickers/op-awakening-of-the-new-era-monkeydluffy-op05-119.webp",
+      "width": 347,
+      "height": 486,
+      "bytes": 63378,
+      "source": "M06-monkey-d-luffy-op05-119-awakening-of-the-new-era-english-2023.webp"
+    },
+    "op-jp-op01-nami-manga-016": {
+      "url": "stickers/op-jp-op01-nami-manga-016.webp",
+      "width": 312,
+      "height": 501,
+      "bytes": 58338,
+      "source": "M07-nami-op01-016-manga-premium-booster-prb-01-printing-japanese.webp"
+    },
+    "op-japanese-paramount-war-portgasdace-manga-op02-013": {
+      "url": "stickers/op-japanese-paramount-war-portgasdace-manga-op02-013.webp",
+      "width": 370,
+      "height": 523,
+      "bytes": 80842,
+      "source": "M08-portgas-d-ace-op02-013-manga-paramount-war-japanese-2023.webp"
+    },
+    "op-romance-dawn-shanks-alternate-art-op01-120": {
+      "url": "stickers/op-romance-dawn-shanks-alternate-art-op01-120.webp",
+      "width": 294,
+      "height": 429,
+      "bytes": 39762,
+      "source": "M10-shanks-op01-120-alternate-art-romance-dawn-english-2022.webp"
+    },
+    "op-romance-dawn-shanks-op01-120": {
+      "url": "stickers/op-romance-dawn-shanks-op01-120.webp",
+      "width": 372,
+      "height": 532,
+      "bytes": 52422,
+      "source": "M12-shanks-op01-120-romance-dawn-english-2022.webp"
+    },
+    "pkm-evolutions-charizard-11": {
+      "url": "stickers/pkm-evolutions-charizard-11.webp",
+      "width": 395,
+      "height": 551,
+      "bytes": 55826,
+      "source": "M18-charizard-11-evolutions-2016.webp"
+    },
+    "pkm-base-set-2-charizard-4": {
+      "url": "stickers/pkm-base-set-2-charizard-4.webp",
+      "width": 390,
+      "height": 548,
+      "bytes": 64366,
+      "source": "M20-charizard-4-base-set-2-2000.webp"
+    },
+    "pkm-expedition-charizard-40": {
+      "url": "stickers/pkm-expedition-charizard-40.webp",
+      "width": 423,
+      "height": 544,
+      "bytes": 59526,
+      "source": "M22-charizard-40-expedition-2002.webp"
+    },
+    "pkm-brilliant-stars-charizard-v-154": {
+      "url": "stickers/pkm-brilliant-stars-charizard-v-154.webp",
+      "width": 396,
+      "height": 535,
+      "bytes": 62626,
+      "source": "M23-charizard-v-154-brilliant-stars-2022.webp"
+    },
+    "pkm-paldean-fates-mew-ex-232": {
+      "url": "stickers/pkm-paldean-fates-mew-ex-232.webp",
+      "width": 420,
+      "height": 533,
+      "bytes": 69690,
+      "source": "M26-mew-ex-232-paldean-fates-2024.webp"
+    },
+    "spt-basketball-2003-topps-chrome-dwyane-wade-115": {
+      "url": "stickers/spt-basketball-2003-topps-chrome-dwyane-wade-115.webp",
+      "width": 323,
+      "height": 471,
+      "bytes": 57640,
+      "source": "M43-dwyane-wade-115-rookie-2003-topps-chrome-basketball.webp"
+    },
+    "spt-2023-donruss-yamal-177": {
+      "url": "stickers/spt-2023-donruss-yamal-177.webp",
+      "width": 420,
+      "height": 523,
+      "bytes": 44246,
+      "source": "M44-lamine-yamal-177-rated-rookie-2023-24-panini-donruss-soccer.webp"
+    },
+    "op-romance-dawn-booster-box-blue-bottom": {
+      "url": "stickers/op-romance-dawn-booster-box-blue-bottom.webp",
+      "width": 555,
+      "height": 521,
+      "bytes": 121310,
+      "source": "M17-one-piece-romance-dawn-booster-box-blue-bottom-english.webp"
+    },
+    "pkm-shrouded-fable-elite-trainer-box": {
+      "url": "stickers/pkm-shrouded-fable-elite-trainer-box.webp",
+      "width": 559,
+      "height": 505,
+      "bytes": 76820,
+      "source": "M35-pok-mon-shrouded-fable-elite-trainer-box-2024.webp"
+    },
+    "pkm-stellar-crown-elite-trainer-box": {
+      "url": "stickers/pkm-stellar-crown-elite-trainer-box.webp",
+      "width": 511,
+      "height": 557,
+      "bytes": 68216,
+      "source": "M36-pok-mon-stellar-crown-elite-trainer-box-2024.webp"
+    },
+    "pkm-temporal-forces-elite-trainer-box-iron-leaves": {
+      "url": "stickers/pkm-temporal-forces-elite-trainer-box-iron-leaves.webp",
+      "width": 511,
+      "height": 557,
+      "bytes": 61940,
+      "source": "M37-pok-mon-temporal-forces-elite-trainer-box-iron-leaves-2024.webp"
+    },
+    "pkm-twilight-masquerade-elite-trainer-box": {
+      "url": "stickers/pkm-twilight-masquerade-elite-trainer-box.webp",
+      "width": 551,
+      "height": 433,
+      "bytes": 49074,
+      "source": "M39-pok-mon-twilight-masquerade-elite-trainer-box-2024.webp"
+    },
+    "pkm-white-flare-elite-trainer-box": {
+      "url": "stickers/pkm-white-flare-elite-trainer-box.webp",
+      "width": 491,
+      "height": 413,
+      "bytes": 29984,
+      "source": "M40-pok-mon-white-flare-elite-trainer-box-2025.webp"
+    },
+    "pkm-prismatic-etb": {
+      "url": "stickers/pkm-prismatic-etb.webp",
+      "width": 529,
+      "height": 437,
+      "bytes": 37552,
+      "source": "M41-prismatic-evolutions-elite-trainer-box-9-packs-17-jan-2025.webp"
+    },
+    "pkm-prismatic-pc-etb": {
+      "url": "stickers/pkm-prismatic-pc-etb.webp",
+      "width": 529,
+      "height": 463,
+      "bytes": 35740,
+      "source": "M42-prismatic-evolutions-pok-mon-center-elite-trainer-box-11-packs-2025.webp"
+    },
+    "spt-basketball-2023-panini-prizm-hobby-box": {
+      "url": "stickers/spt-basketball-2023-panini-prizm-hobby-box.webp",
+      "width": 553,
+      "height": 399,
+      "bytes": 57326,
+      "source": "M48-2023-panini-prizm-basketball-hobby-box.webp"
+    },
+    "spt-baseball-2024-bowman-chrome-hobby-box": {
+      "url": "stickers/spt-baseball-2024-bowman-chrome-hobby-box.webp",
+      "width": 479,
+      "height": 527,
+      "bytes": 62070,
+      "source": "M49-2024-bowman-chrome-baseball-hobby-box.webp"
+    },
+    "spt-basketball-2024-panini-prizm-hobby-box": {
+      "url": "stickers/spt-basketball-2024-panini-prizm-hobby-box.webp",
+      "width": 519,
+      "height": 409,
+      "bytes": 51712,
+      "source": "M50-2024-panini-prizm-basketball-hobby-box.webp"
+    },
+    "spt-football-2024-panini-prizm-blaster-box": {
+      "url": "stickers/spt-football-2024-panini-prizm-blaster-box.webp",
+      "width": 287,
+      "height": 547,
+      "bytes": 38134,
+      "source": "M51-2024-panini-prizm-football-blaster-box.webp"
+    },
+    "spt-f1-2024-topps-chrome-formula-1-blaster-box": {
+      "url": "stickers/spt-f1-2024-topps-chrome-formula-1-blaster-box.webp",
+      "width": 203,
+      "height": 329,
+      "bytes": 14730,
+      "source": "M52-2024-topps-chrome-formula-1-blaster-box.webp"
+    },
+    "spt-baseball-2025-bowman-chrome-hobby-box": {
+      "url": "stickers/spt-baseball-2025-bowman-chrome-hobby-box.webp",
+      "width": 553,
+      "height": 373,
+      "bytes": 56264,
+      "source": "M53-2025-bowman-chrome-baseball-hobby-box.webp"
+    },
+    "spt-2025-prizm-football-blaster-box": {
+      "url": "stickers/spt-2025-prizm-football-blaster-box.webp",
+      "width": 283,
+      "height": 465,
+      "bytes": 41848,
+      "source": "M56-2025-panini-prizm-football-blaster-box.webp"
+    },
+    "spt-football-2025-panini-prizm-mega-box": {
+      "url": "stickers/spt-football-2025-panini-prizm-mega-box.webp",
+      "width": 551,
+      "height": 397,
+      "bytes": 55844,
+      "source": "M57-2025-panini-prizm-football-mega-box.webp"
+    },
+    "spt-basketball-2025-topps-chrome-mega-box": {
+      "url": "stickers/spt-basketball-2025-topps-chrome-mega-box.webp",
+      "width": 509,
+      "height": 525,
+      "bytes": 55240,
+      "source": "M60-2025-topps-chrome-basketball-mega-box.webp"
+    },
+    "spt-football-2025-topps-chrome-hobby-box": {
+      "url": "stickers/spt-football-2025-topps-chrome-hobby-box.webp",
+      "width": 333,
+      "height": 509,
+      "bytes": 49486,
+      "source": "M61-2025-topps-chrome-football-hobby-box.webp"
+    },
+    "spt-football-2025-topps-chrome-mega-box": {
+      "url": "stickers/spt-football-2025-topps-chrome-mega-box.webp",
+      "width": 381,
+      "height": 435,
+      "bytes": 43852,
+      "source": "M62-2025-topps-chrome-football-mega-box.webp"
+    },
+    "spt-2026-topps-chrome-football-mega-box": {
+      "url": "stickers/spt-2026-topps-chrome-football-mega-box.webp",
+      "width": 411,
+      "height": 495,
+      "bytes": 63142,
+      "source": "M63-2026-topps-chrome-football-mega-box-42-cards.webp"
     }
   }
 }

@@ -603,7 +603,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-prismatic-etb.webp"
     },
     {
       "id": "pkm-prismatic-pc-etb",
@@ -655,7 +656,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-prismatic-pc-etb.webp"
     },
     {
       "id": "op-op01-booster-box-white-bottom",
@@ -974,7 +976,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-2025-prizm-football-blaster-box.webp"
     },
     {
       "id": "spt-2026-topps-chrome-football-mega-box",
@@ -1001,7 +1004,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 16
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-2026-topps-chrome-football-mega-box.webp"
     },
     {
       "id": "spt-2025-prizm-fifa-soccer-hobby-box",
@@ -1708,7 +1712,8 @@
       },
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-romance-dawn-booster-box-blue-bottom.webp"
     },
     {
       "id": "op-royal-blood-booster-box",
@@ -3390,7 +3395,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-shrouded-fable-elite-trainer-box.webp"
     },
     {
       "id": "pkm-silver-tempest-booster-box",
@@ -3483,7 +3489,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-stellar-crown-elite-trainer-box.webp"
     },
     {
       "id": "pkm-surging-sparks-booster-box",
@@ -3766,7 +3773,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-temporal-forces-elite-trainer-box-iron-leaves.webp"
     },
     {
       "id": "pkm-temporal-forces-elite-trainer-box-walking-wake",
@@ -3850,7 +3858,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-twilight-masquerade-elite-trainer-box.webp"
     },
     {
       "id": "pkm-white-flare-elite-trainer-box",
@@ -3888,7 +3897,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/pkm-white-flare-elite-trainer-box.webp"
     },
     {
       "id": "spt-baseball-2024-bowman-chrome-hobby-box",
@@ -3927,7 +3937,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-baseball-2024-bowman-chrome-hobby-box.webp"
     },
     {
       "id": "spt-baseball-2025-bowman-chrome-hobby-box",
@@ -3966,7 +3977,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-baseball-2025-bowman-chrome-hobby-box.webp"
     },
     {
       "id": "spt-baseball-2025-topps-chrome-mega-box",
@@ -4224,7 +4236,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-basketball-2023-panini-prizm-hobby-box.webp"
     },
     {
       "id": "spt-basketball-2023-panini-prizm-mega-box",
@@ -4307,7 +4320,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-basketball-2024-panini-prizm-hobby-box.webp"
     },
     {
       "id": "spt-basketball-2025-topps-chrome-hobby-box",
@@ -4377,7 +4391,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-basketball-2025-topps-chrome-mega-box.webp"
     },
     {
       "id": "spt-football-2024-panini-prizm-blaster-box",
@@ -4416,7 +4431,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-football-2024-panini-prizm-blaster-box.webp"
     },
     {
       "id": "spt-football-2025-panini-prizm-mega-box",
@@ -4451,7 +4467,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-football-2025-panini-prizm-mega-box.webp"
     },
     {
       "id": "spt-football-2025-topps-chrome-hobby-box",
@@ -4490,7 +4507,8 @@
       },
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-football-2025-topps-chrome-hobby-box.webp"
     },
     {
       "id": "spt-football-2025-topps-chrome-mega-box",
@@ -4525,7 +4543,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-football-2025-topps-chrome-mega-box.webp"
     },
     {
       "id": "spt-f1-2024-topps-chrome-formula-1-blaster-box",
@@ -4564,7 +4583,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-f1-2024-topps-chrome-formula-1-blaster-box.webp"
     },
     {
       "id": "spt-soccer-2025-panini-prizm-fifa-blaster-box",
