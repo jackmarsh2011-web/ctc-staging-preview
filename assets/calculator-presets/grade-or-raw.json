@@ -1526,7 +1526,8 @@
       "estimate_fields": [
         "grade8",
         "psa10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/spt-2026-topps-chrome-f1-verstappen-hc5-blue.webp"
     },
     {
       "id": "op-500-years-in-the-future-boa-hancock-alternate-art-manga-op07-051",
@@ -7199,7 +7200,8 @@
       },
       "estimate_fields": [
         "bgs10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/pkm-skyridge-umbreon-32.webp"
     },
     {
       "id": "pkm-surging-sparks-pikachu-ex-238",

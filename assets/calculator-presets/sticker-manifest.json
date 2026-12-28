@@ -1,6 +1,6 @@
 {
   "total_presets": 649,
-  "matched_stickers": 648,
+  "matched_stickers": 650,
   "stickers": {
     "pkm-base-charizard-4-unlimited": {
       "url": "stickers/pkm-base-charizard-4-unlimited.webp",
@@ -4537,6 +4537,20 @@
       "height": 600,
       "bytes": 62964,
       "source": "15-2025-26-topps-chrome-basketball-hobby-box.webp"
+    },
+    "pkm-skyridge-umbreon-32": {
+      "url": "stickers/pkm-skyridge-umbreon-32.webp",
+      "width": 445,
+      "height": 600,
+      "bytes": 56806,
+      "source": "jack-replacement-umbreon-32-skyridge.jpg"
+    },
+    "spt-2026-topps-chrome-f1-verstappen-hc5-blue": {
+      "url": "stickers/spt-2026-topps-chrome-f1-verstappen-hc5-blue.webp",
+      "width": 457,
+      "height": 600,
+      "bytes": 81000,
+      "source": "jack-replacement-verstappen-hc5-blue-136-150.jpg"
     }
   }
 }
