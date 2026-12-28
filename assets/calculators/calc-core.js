@@ -103,6 +103,27 @@
       return grossUsd - pctFee - perOrder;
     }
     if (feeKey === "goldin") return grossUsd * (1 - 0.083);
+    if (feeKey === "whatnot") {
+      var whatnotCommission = Math.min(grossUsd * 0.08, 120);
+      return grossUsd - whatnotCommission - (grossUsd * 0.029) - 0.30;
+    }
+    if (feeKey === "stockx") {
+      var stockxTx = Math.max(grossUsd * 0.09, 5);
+      return grossUsd - stockxTx - (grossUsd * 0.03);
+    }
+    if (feeKey === "tcgplayer") {
+      var tcgCommission = Math.min(grossUsd * 0.1075, 75);
+      return grossUsd - tcgCommission - (grossUsd * 0.025) - 0.30;
+    }
+    if (feeKey === "cardmarket") {
+      var eurRate = (curMeta && curMeta.EUR && curMeta.EUR.rate) || 0.934731;
+      var cardmarketCapUsd = 100 / eurRate;
+      var cardmarketCommission = Math.min(grossUsd * 0.05, cardmarketCapUsd);
+      return grossUsd - cardmarketCommission;
+    }
+    if (feeKey === "fanatics") return grossUsd * (1 - 0.06);
+    if (feeKey === "mercari") return grossUsd * (1 - 0.10);
+    if (feeKey === "vinted") return grossUsd;
     var pct = Math.max(0, Math.min(50, Number(customPct) || 0)) / 100;
     return grossUsd * (1 - pct);
   }
