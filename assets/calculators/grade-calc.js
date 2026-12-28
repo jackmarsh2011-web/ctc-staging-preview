@@ -9,6 +9,20 @@
   var PAGE_SIZE = 24;
   var el = function (id) { return document.getElementById(id); };
 
+  function isNum(v) { return typeof v === "number" && isFinite(v); }
+  function numOrNull(v) { return isNum(v) ? v : null; }
+  function belowRawNote(p) {
+    if (!p || !p.prices_usd) return "";
+    var raw = p.prices_usd.raw;
+    if (!isNum(raw)) return "";
+    var labels = [];
+    [["grade8", "Grade 8"], ["grade9", "Grade 9"], ["psa10", "PSA 10"], ["cgc10", "CGC 10"], ["bgs10", "BGS 10"]].forEach(function (pair) {
+      var v = p.prices_usd[pair[0]];
+      if (isNum(v) && v < raw) labels.push(pair[1]);
+    });
+    if (!labels.length) return "";
+    return "A graded guide is below the raw price: " + labels.join(", ") + ".";
+  }
   var DATA = null;
   var CUR_META = null;
   var GRADER_TIERS = { PSA: [], CGC: [], BGS: [] };
@@ -192,11 +206,11 @@
     state.presetId = id;
     var p = currentPreset();
     if (!p) return;
-    state.rawUsd = p.prices_usd.raw || 0;
-    state.g8Usd = p.prices_usd.grade8 || 0;
-    state.g9Usd = p.prices_usd.grade9 || 0;
-    var g10Key = (state.grader === "CGC" && p.prices_usd.cgc10) ? "cgc10" : ((state.grader === "BGS" && p.prices_usd.bgs10) ? "bgs10" : "psa10");
-    state.g10Usd = p.prices_usd[g10Key] || p.prices_usd.psa10 || 0;
+    state.rawUsd = numOrNull(p.prices_usd.raw);
+    state.g8Usd = numOrNull(p.prices_usd.grade8);
+    state.g9Usd = numOrNull(p.prices_usd.grade9);
+    var g10Key = (state.grader === "CGC" && isNum(p.prices_usd.cgc10)) ? "cgc10" : ((state.grader === "BGS" && isNum(p.prices_usd.bgs10)) ? "bgs10" : "psa10");
+    state.g10Usd = isNum(p.prices_usd[g10Key]) ? p.prices_usd[g10Key] : numOrNull(p.prices_usd.psa10);
     syncInputsFromState(); renderLoadedCard(p); renderPresets(); recalc();
   }
 
@@ -217,17 +231,19 @@
       "<span class=\"mini-tag cy\">" + C.escapeHtml(C.eraLabel(p.era, p.category)) + "</span>" +
       (p.sport ? "<span class=\"mini-tag\">" + C.escapeHtml(p.sport) + "</span>" : "");
     el("g-name").textContent = p.name;
-    el("g-source").innerHTML = p.source ? "Guide prices: <a href=\"" + C.escapeHtml(p.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + C.escapeHtml(p.source.name) + "</a>, checked " + C.escapeHtml(p.source.checked) + "." : "";
+    el("g-source").innerHTML = p.source ? "Guide prices: <a href=\"" + C.escapeHtml(p.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + C.escapeHtml(p.source.name) + "</a>. Prices checked " + C.escapeHtml(p.source.checked) + "." : "";
     var cav = p.review_flag || p.caveat || "";
+    var below = belowRawNote(p);
+    if (below) cav = cav ? (cav + " " + below) : below;
     if (cav) { el("g-caveat").classList.remove("is-hidden"); el("g-caveat-text").innerHTML = "<b>Data note:</b> " + C.escapeHtml(cav); }
     else { el("g-caveat").classList.add("is-hidden"); }
   }
 
   function syncInputsFromState() {
-    el("in-raw").value = C.toDisplayNum(state.rawUsd, state.cur, CUR_META);
-    el("in-g8").value = C.toDisplayNum(state.g8Usd, state.cur, CUR_META);
-    el("in-g9").value = C.toDisplayNum(state.g9Usd, state.cur, CUR_META);
-    el("in-g10").value = C.toDisplayNum(state.g10Usd, state.cur, CUR_META);
+    el("in-raw").value = state.rawUsd === null ? "" : C.toDisplayNum(state.rawUsd, state.cur, CUR_META);
+    el("in-g8").value = state.g8Usd === null ? "" : C.toDisplayNum(state.g8Usd, state.cur, CUR_META);
+    el("in-g9").value = state.g9Usd === null ? "" : C.toDisplayNum(state.g9Usd, state.cur, CUR_META);
+    el("in-g10").value = state.g10Usd === null ? "" : C.toDisplayNum(state.g10Usd, state.cur, CUR_META);
     el("in-gfee").value = C.toDisplayNum(state.feeUsd, state.cur, CUR_META);
     el("in-ship").value = state.shipUsd ? C.toDisplayNum(state.shipUsd, state.cur, CUR_META) : "";
   }
@@ -246,6 +262,7 @@
 
   function recalc() {
     var p = state.cat === "custom" ? null : currentPreset();
+    var missingGrade = (state.mode === "prob" && (state.g8Usd === null || state.g9Usd === null || state.g10Usd === null)) || (state.mode !== "prob" && ((state.singleGrade === 8 && state.g8Usd === null) || (state.singleGrade === 9 && state.g9Usd === null) || (state.singleGrade !== 8 && state.singleGrade !== 9 && state.g10Usd === null)));
     var rawNet = C.sellingNetUsd(state.rawUsd || 0, state.feePlat, state.customFee, CUR_META);
     var w8 = state.p8 / 100, w9 = state.p9 / 100, w10 = state.p10 / 100;
     var expectedGross = state.mode === "prob"
@@ -265,10 +282,12 @@
     if (pctDiff > 15) { vText = "GRADE IT"; vClass = "verdict"; headline = "Grading beats selling raw on these numbers"; }
     else if (pctDiff < -15) { vText = "SELL RAW"; vClass = "verdict is-red"; headline = "Selling raw beats grading on these numbers"; }
 
+    if (missingGrade) { vText = "Graded guide unavailable"; vClass = "verdict is-gold"; headline = "No sourced guide price for this grade."; }
     el("r-verdict").className = vClass; el("r-verdict").textContent = vText;
     el("r-headline").textContent = headline;
     var mDesc = state.mode === "prob" ? "Weighted across your grade chances, grading" : "At Grade " + state.singleGrade + ", grading";
     el("r-summary").innerHTML = mDesc + " nets about <b>" + C.fmtMoney(gradedNet, state.cur, CUR_META) + "</b> after fees, compared with <b>" + C.fmtMoney(rawNet, state.cur, CUR_META) + "</b> sold raw.";
+    if (missingGrade) el("r-summary").textContent = "No sourced guide price for this grade.";
 
     el("k-raw").textContent = C.fmtMoney(rawNet, state.cur, CUR_META);
     el("k-ev-lbl").textContent = state.mode === "prob" ? "Expected net if graded" : "Net at Grade " + state.singleGrade;
@@ -369,8 +388,8 @@
         b.classList.add("is-on"); state.grader = b.dataset.grader; populateTiers();
         var p = currentPreset();
         if (p && state.cat !== "custom") {
-          var g10Key = (state.grader === "CGC" && p.prices_usd.cgc10) ? "cgc10" : ((state.grader === "BGS" && p.prices_usd.bgs10) ? "bgs10" : "psa10");
-          state.g10Usd = p.prices_usd[g10Key] || p.prices_usd.psa10 || 0;
+          var g10Key = (state.grader === "CGC" && isNum(p.prices_usd.cgc10)) ? "cgc10" : ((state.grader === "BGS" && isNum(p.prices_usd.bgs10)) ? "bgs10" : "psa10");
+          state.g10Usd = isNum(p.prices_usd[g10Key]) ? p.prices_usd[g10Key] : numOrNull(p.prices_usd.psa10);
           el("in-g10").value = C.toDisplayNum(state.g10Usd, state.cur, CUR_META);
         }
         recalc();

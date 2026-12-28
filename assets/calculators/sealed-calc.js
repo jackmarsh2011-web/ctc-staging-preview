@@ -199,11 +199,14 @@
     el("s-tags").innerHTML = "<span class=\"mini-tag\">" + C.escapeHtml(C.formatCatLabel(p.category)) + "</span>" +
       "<span class=\"mini-tag cy\">" + C.escapeHtml(C.formatTypeLabel(p.format || p.product_type)) + "</span>" + msrpTag;
     el("s-name").textContent = p.name;
-    el("s-source").innerHTML = p.source ? "Sealed price: <a href=\"" + C.escapeHtml(p.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + C.escapeHtml(p.source.name) + "</a>, checked " + C.escapeHtml(p.source.checked) + "." : "";
+    el("s-source").innerHTML = p.source ? "Sealed price: <a href=\"" + C.escapeHtml(p.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + C.escapeHtml(p.source.name) + "</a>. Prices checked " + C.escapeHtml(p.source.checked) + "." : "";
     var cav = p.review_flag || p.caveat || "";
     if (cav) { el("s-caveat").classList.remove("is-hidden"); el("s-caveat-text").innerHTML = "<b>Data note:</b> " + C.escapeHtml(cav); }
     else { el("s-caveat").classList.add("is-hidden"); }
     var oddsNote = (p.pull_odds && (p.pull_odds.description || p.pull_odds.note)) ? (p.pull_odds.description || p.pull_odds.note) : ((p.top_chase && p.top_chase.note) || p.top_chase_note || "Pull odds and chase values can be edited to match your set.");
+    var basis = p.pull_odds && p.pull_odds.odds_basis;
+    if (basis === "study") oddsNote = "Odds source: study. " + oddsNote;
+    else if (basis === "official") oddsNote = "Odds source: official. " + oddsNote;
     el("s-odds-note").textContent = oddsNote;
     var past = computePastCagr(p);
     el("btn-past-trend").disabled = !past;
@@ -246,7 +249,7 @@
     el("sr-verdict").className = vCls; el("sr-verdict").textContent = vText;
     el("sr-headline").textContent = head;
     if (evNet !== null) {
-      el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b>. " + (chaseOnly ? "Chase-only expected rip value (floor)" : "Expected rip value") + " is about <b>" + C.fmtMoney(evNet, state.cur, CUR_META) + "</b>.";
+      el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b>. " + (chaseOnly ? "Chase-only estimate is a minimum." : "Expected rip value") + " is about <b>" + C.fmtMoney(evNet, state.cur, CUR_META) + "</b>.";
     } else {
       el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b> after selling fees. Fill in pack count, top chase value and pull odds above to compare opening it.";
     }
@@ -287,7 +290,7 @@
     } else { el("sk-hold-wrap").classList.add("is-hidden"); }
 
     el("sc-sealed").textContent = C.fmtMoney(sealedNet, state.cur, CUR_META);
-    el("sc-ev-lbl").textContent = chaseOnly ? "Open packs (chase-only EV floor)" : "Open packs (expected value)";
+    el("sc-ev-lbl").textContent = chaseOnly ? "Open packs (chase-only estimate is a minimum)" : "Open packs (expected value)";
     el("sc-ev").textContent = evNet !== null ? C.fmtMoney(evNet, state.cur, CUR_META) : "N/A";
     var maxB = Math.max(1, sealedNet, evNet || 0);
     el("sc-sealed-bar").style.width = Math.max(4, (sealedNet / maxB) * 100).toFixed(1) + "%";
