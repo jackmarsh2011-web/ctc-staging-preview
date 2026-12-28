@@ -1027,7 +1027,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/spt-2025-prizm-fifa-soccer-hobby-box.webp"
     },
     {
       "id": "spt-2024-topps-chrome-f1-hobby-box",
@@ -1975,7 +1976,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 60
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/pkm-black-bolt-elite-trainer-box.webp"
     },
     {
       "id": "pkm-brilliant-stars-booster-box",
@@ -4118,7 +4120,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/spt-basketball-2018-panini-prizm-blaster-box.webp"
     },
     {
       "id": "spt-basketball-2018-panini-prizm-hobby-box",
@@ -4596,7 +4599,8 @@
       "origin": "existing",
       "sale_counts": {
         "sealed": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/spt-soccer-2025-panini-prizm-fifa-blaster-box.webp"
     },
     {
       "id": "pkm-scarlet-and-violet-151-binder-collection",

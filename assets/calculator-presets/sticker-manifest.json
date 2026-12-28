@@ -1,6 +1,6 @@
 {
-  "total_presets": 652,
-  "matched_stickers": 589,
+  "total_presets": 649,
+  "matched_stickers": 598,
   "stickers": {
     "pkm-base-charizard-4-unlimited": {
       "url": "stickers/pkm-base-charizard-4-unlimited.webp",
@@ -4124,6 +4124,69 @@
       "height": 600,
       "bytes": 49880,
       "source": "S036-2024-topps-chrome-baseball-hobby-box-sticker.webp"
+    },
+    "pkm-legendary-collection-charizard-3": {
+      "url": "stickers/pkm-legendary-collection-charizard-3.webp",
+      "width": 455,
+      "height": 600,
+      "bytes": 53626,
+      "source": "M19-charizard-3-110-non-holo-legendary-collection-2002.webp"
+    },
+    "pkm-celebrations-charizard-4": {
+      "url": "stickers/pkm-celebrations-charizard-4.webp",
+      "width": 439,
+      "height": 600,
+      "bytes": 64530,
+      "source": "M21-charizard-4-celebrations-2021.webp"
+    },
+    "pkm-skyridge-gengar-h9": {
+      "url": "stickers/pkm-skyridge-gengar-h9.webp",
+      "width": 443,
+      "height": 600,
+      "bytes": 57330,
+      "source": "M24-gengar-h9-skyridge-2003.webp"
+    },
+    "pkm-mega-evolution-mega-lucario-ex-188": {
+      "url": "stickers/pkm-mega-evolution-mega-lucario-ex-188.webp",
+      "width": 452,
+      "height": 600,
+      "bytes": 66326,
+      "source": "M25-mega-lucario-ex-188-mega-evolution-2025.webp"
+    },
+    "pkm-black-bolt-elite-trainer-box": {
+      "url": "stickers/pkm-black-bolt-elite-trainer-box.webp",
+      "width": 600,
+      "height": 501,
+      "bytes": 44948,
+      "source": "M29-pok-mon-black-bolt-elite-trainer-box-2025.webp"
+    },
+    "spt-basketball-2018-panini-prizm-shai-gilgeous-alexander-184": {
+      "url": "stickers/spt-basketball-2018-panini-prizm-shai-gilgeous-alexander-184.webp",
+      "width": 448,
+      "height": 600,
+      "bytes": 42876,
+      "source": "M46-shai-gilgeous-alexander-184-rookie-2018-panini-prizm-basketball.webp"
+    },
+    "spt-basketball-2018-panini-prizm-blaster-box": {
+      "url": "stickers/spt-basketball-2018-panini-prizm-blaster-box.webp",
+      "width": 388,
+      "height": 600,
+      "bytes": 49362,
+      "source": "M47-2018-panini-prizm-basketball-blaster-box.webp"
+    },
+    "spt-soccer-2025-panini-prizm-fifa-blaster-box": {
+      "url": "stickers/spt-soccer-2025-panini-prizm-fifa-blaster-box.webp",
+      "width": 473,
+      "height": 600,
+      "bytes": 39638,
+      "source": "M54-2025-panini-prizm-fifa-soccer-blaster-box.webp"
+    },
+    "spt-2025-prizm-fifa-soccer-hobby-box": {
+      "url": "stickers/spt-2025-prizm-fifa-soccer-hobby-box.webp",
+      "width": 600,
+      "height": 526,
+      "bytes": 39898,
+      "source": "M55-2025-panini-prizm-fifa-soccer-hobby-box.webp"
     }
   }
 }

@@ -4222,7 +4222,8 @@
         "psa10": 30,
         "cgc10": 30,
         "bgs10": 30
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/pkm-celebrations-charizard-4.webp"
     },
     {
       "id": "pkm-crown-zenith-giratina-vstar-gg69",
@@ -5800,7 +5801,8 @@
       },
       "estimate_fields": [
         "bgs10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/pkm-legendary-collection-charizard-3.webp"
     },
     {
       "id": "pkm-lost-origin-giratina-v-186",
@@ -6001,7 +6003,8 @@
       },
       "estimate_fields": [
         "bgs10"
-      ]
+      ],
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/pkm-mega-evolution-mega-lucario-ex-188.webp"
     },
     {
       "id": "pkm-neo-destiny-shining-charizard-107",
@@ -7046,7 +7049,8 @@
         "psa10": 29,
         "cgc10": 29,
         "bgs10": 1
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/pkm-skyridge-gengar-h9.webp"
     },
     {
       "id": "pkm-skyridge-umbreon-32",
@@ -8769,7 +8773,8 @@
         "psa10": 30,
         "cgc10": 10,
         "bgs10": 1
-      }
+      },
+      "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/spt-basketball-2018-panini-prizm-shai-gilgeous-alexander-184.webp"
     },
     {
       "id": "spt-football-2017-panini-prizm-patrick-mahomes-ii-269",
