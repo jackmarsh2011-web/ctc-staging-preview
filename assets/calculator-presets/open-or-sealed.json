@@ -706,7 +706,7 @@
    "format": "blaster_box",
    "sport": "NFL",
    "name": "2025 Panini Prizm Football blaster box",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -725,11 +725,22 @@
    "format": "mega_box",
    "sport": "NFL",
    "name": "2026 Topps Chrome Football mega box (42 cards)",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Official Topps Mega odds: Base Gold Refractor 1 in 1,186 packs; Retail Rookie Autographs 1 in 228 packs; Base Refractor 1 in 2 packs. The sheet does not print a unit; Checklist Insider copies these ratios as pack odds, matching earlier Topps sheets.",
+    "specific_chase_odds": "1 in 1,186 packs (Base Gold Refractor)",
+    "per_pack_denominator": 1186,
+    "per_pack_specific": 0.00084317,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps official odds sheet, 2026 Topps Chrome Football",
+     "url": "https://cdn.sanity.io/files/hj34sz77/production/d5a571a07afc1559a4631db5fcf20e9334e9d0b6.pdf",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "2026 Topps Chrome football mega box sealed",
    "caveat": "Recent sold listings were mostly $57–$72. Some listings were unsealed.",
    "product_type": "mega_box",
@@ -745,7 +756,7 @@
    "format": "hobby_box",
    "sport": "Football/Soccer",
    "name": "2025 Panini Prizm FIFA soccer hobby box",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -981,7 +992,18 @@
     "value_usd": 6573.65,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-13 comic parallel about 1 in 105.3 boxes, 3 kinds. The site's equal-likelihood figure for one specific comic parallel is about 1 in 315.8 boxes, about 1 in 7,579 packs. This is the regular manga, not the rarer red super parallel.",
+    "specific_chase_odds": "about 1 in 7,579 packs",
+    "per_pack_denominator": 7579,
+    "per_pack_specific": 0.00013194,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op13/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Carrying on His Will booster box, Japanese (2025) sealed",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-024-op-13-carrying-on-his-will-japanese-booster-box-sticker.webp",
@@ -1008,7 +1030,18 @@
     "value_usd": 4688.25,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-09 gold super parallel about 1 in 703 boxes. It is the only gold super parallel, Gol D. Roger OP09-118, so about 1 in 16,872 packs.",
+    "specific_chase_odds": "about 1 in 16,872 packs",
+    "per_pack_denominator": 16872,
+    "per_pack_specific": 5.927e-05,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op09/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Emperors in the New World booster box, Japanese (2024) sealed",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-023-op-09-emperors-in-the-new-world-japanese-booster-box-sticker.webp",
@@ -1035,7 +1068,18 @@
     "value_usd": 1419.11,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-02 comic parallel about 1 in 132 boxes. The comic parallel is Portgas D. Ace OP02-013 only, so about 1 in 3,168 packs.",
+    "specific_chase_odds": "about 1 in 3,168 packs",
+    "per_pack_denominator": 3168,
+    "per_pack_specific": 0.00031566,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op02/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Paramount War booster box, Japanese (2023) sealed",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-020-op-02-paramount-war-japanese-booster-box-sticker.webp",
@@ -1062,7 +1106,18 @@
     "value_usd": 825.38,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-01 comic parallel about 1 in 91 boxes. The comic parallel is Shanks OP01-120 only, so about 1 in 2,184 packs.",
+    "specific_chase_odds": "about 1 in 2,184 packs",
+    "per_pack_denominator": 2184,
+    "per_pack_specific": 0.00045788,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op01/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Romance Dawn booster box, Japanese (2022) sealed",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-019-op-01-romance-dawn-japanese-booster-box-sticker.webp",
@@ -1495,7 +1550,7 @@
    "era": "modern",
    "format": "upc_collection_box",
    "name": "Pokémon Celebrations Ultra-Premium Collection",
-   "packs": null,
+   "packs": 17,
    "sealed_price_usd": 831.74,
    "msrp": null,
    "top_chase": {
@@ -1673,7 +1728,18 @@
     "value_usd": 811.97,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Gengar VMAX alternate art about 0.13% of packs, about 1 in 769 packs. Reddit tally of Fusion Strike openings, n=4,197 packs. The author noted too few alternate-art VMAX pulls for a 95% confidence range (14 alternate-art VMAX in the sample).",
+    "specific_chase_odds": "1 in 769 packs",
+    "per_pack_denominator": 769,
+    "per_pack_specific": 0.00130039,
+    "odds_basis": "study",
+    "source": {
+     "name": "Reddit r/PokemonTCG, Fusion Strike Pull Rates, statistical analysis on 4,000+ packs",
+     "url": "https://www.reddit.com/r/PokemonTCG/comments/qqpiol/fusion_strike_pull_rates_statistical_analysis_on/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Fusion Strike booster box sealed",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-17-fusion-strike-booster-box-sticker.webp",
@@ -2781,7 +2847,7 @@
    "era": "mid",
    "format": "hobby_box",
    "name": "1996 Topps Chrome Basketball hobby box",
-   "packs": null,
+   "packs": 20,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2800,7 +2866,7 @@
    "era": "modern",
    "format": "blaster_box",
    "name": "2018 Panini Prizm Basketball blaster box",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2819,7 +2885,7 @@
    "era": "modern",
    "format": "hobby_box",
    "name": "2018 Panini Prizm Basketball hobby box",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2838,7 +2904,7 @@
    "era": "modern",
    "format": "hobby_box",
    "name": "2023 Panini Prizm Basketball hobby box",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2857,7 +2923,7 @@
    "era": "modern",
    "format": "mega_box",
    "name": "2023 Panini Prizm Basketball mega box",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2876,7 +2942,7 @@
    "era": "modern",
    "format": "hobby_box",
    "name": "2024 Panini Prizm Basketball hobby box",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2955,7 +3021,7 @@
    "era": "modern",
    "format": "blaster_box",
    "name": "2024 Panini Prizm Football blaster box",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -2974,7 +3040,7 @@
    "era": "modern",
    "format": "mega_box",
    "name": "2025 Panini Prizm Football mega box",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -3087,7 +3153,7 @@
    "era": "modern",
    "format": "blaster_box",
    "name": "2025 Panini Prizm FIFA soccer blaster box",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -3359,7 +3425,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T09-30th-celebration-binder-collection-sticker.png",
-   "packs": null,
+   "packs": 5,
    "sealed_price_usd": 45.66,
    "msrp": null,
    "top_chase": {
@@ -3464,7 +3530,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T18-30th-celebration-ditto-premium-collection-sticker.png",
-   "packs": null,
+   "packs": 8,
    "sealed_price_usd": 71.16,
    "msrp": null,
    "top_chase": {
@@ -3534,7 +3600,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T15-30th-celebration-ex-box-greninja-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 39.39,
    "msrp": null,
    "top_chase": {
@@ -3569,7 +3635,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T14-30th-celebration-ex-box-sylveon-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 39.85,
    "msrp": null,
    "top_chase": {
@@ -3604,7 +3670,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T22-30th-celebration-ex-tin-greninja-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 40.88,
    "msrp": null,
    "top_chase": {
@@ -3639,7 +3705,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T21-30th-celebration-ex-tin-sylveon-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 41.57,
    "msrp": null,
    "top_chase": {
@@ -3674,7 +3740,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T19-30th-celebration-figure-collection-mew-sticker.png",
-   "packs": null,
+   "packs": 5,
    "sealed_price_usd": 51.97,
    "msrp": null,
    "top_chase": {
@@ -3709,7 +3775,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T20-30th-celebration-figure-collection-mewtwo-sticker.png",
-   "packs": null,
+   "packs": 5,
    "sealed_price_usd": 51.75,
    "msrp": null,
    "top_chase": {
@@ -3744,7 +3810,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T13-30th-celebration-knock-out-collection-sticker.png",
-   "packs": null,
+   "packs": 2,
    "sealed_price_usd": 24.38,
    "msrp": null,
    "top_chase": {
@@ -3849,7 +3915,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T08-30th-celebration-poster-collection-sticker.png",
-   "packs": null,
+   "packs": 3,
    "sealed_price_usd": 29.32,
    "msrp": null,
    "top_chase": {
@@ -3884,7 +3950,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T10-30th-celebration-tech-sticker-collection-alolan-exeggutor-sticker.png",
-   "packs": null,
+   "packs": 3,
    "sealed_price_usd": 28.76,
    "msrp": null,
    "top_chase": {
@@ -3919,7 +3985,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T11-30th-celebration-tech-sticker-collection-lucario-sticker.png",
-   "packs": null,
+   "packs": 3,
    "sealed_price_usd": 29.05,
    "msrp": null,
    "top_chase": {
@@ -3954,7 +4020,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T04-30th-celebration-ultra-premium-collection-day-sticker.png",
-   "packs": null,
+   "packs": 29,
    "sealed_price_usd": 324.11,
    "msrp": null,
    "top_chase": {
@@ -3989,7 +4055,7 @@
    "year": 2026,
    "set": "30th Celebration",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/02-30th-celebration/stickers/T05-30th-celebration-ultra-premium-collection-night-sticker.png",
-   "packs": null,
+   "packs": 29,
    "sealed_price_usd": 363.31,
    "msrp": null,
    "top_chase": {
@@ -4345,7 +4411,18 @@
     "value_usd": 354.34,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 62.81 packs (n=2,010). Burning Shadows has 13 rainbow Pokémon GX (148/147–160/147). Assuming equal likelihood within that rarity, a specific rainbow such as Charizard GX #150 is about 1 in 817 packs.",
+    "specific_chase_odds": "1 in 817 packs",
+    "per_pack_denominator": 817,
+    "per_pack_specific": 0.00122399,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Burning Shadows Booster Box (2017) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -4369,7 +4446,18 @@
     "value_usd": 354.34,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 62.81 packs (n=2,010). Burning Shadows has 13 rainbow Pokémon GX (148/147–160/147). Assuming equal likelihood within that rarity, a specific rainbow such as Charizard GX #150 is about 1 in 817 packs.",
+    "specific_chase_odds": "1 in 817 packs",
+    "per_pack_denominator": 817,
+    "per_pack_specific": 0.00122399,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Burning Shadows Sleeved Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -4409,7 +4497,7 @@
    "year": null,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C07-celebrations-collection-dark-sylveon-v-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 152.08,
    "msrp": null,
    "top_chase": {
@@ -4433,7 +4521,7 @@
    "year": null,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C05-celebrations-collection-dragapult-prime-sticker.png",
-   "packs": null,
+   "packs": 2,
    "sealed_price_usd": 71.96,
    "msrp": null,
    "top_chase": {
@@ -4457,7 +4545,7 @@
    "year": null,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C06-celebrations-collection-lance-s-charizard-v-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 135.9,
    "msrp": null,
    "top_chase": {
@@ -4481,7 +4569,7 @@
    "year": 2021,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C12-celebrations-collector-chest-sticker.png",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": 157.49,
    "msrp": null,
    "top_chase": {
@@ -4505,7 +4593,7 @@
    "year": null,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C08-celebrations-deluxe-pin-collection-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 128.34,
    "msrp": null,
    "top_chase": {
@@ -4601,7 +4689,7 @@
    "year": 2021,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C10-celebrations-premium-figure-collection-pikachu-vmax-sticker.png",
-   "packs": null,
+   "packs": 8,
    "sealed_price_usd": 211.19,
    "msrp": null,
    "top_chase": {
@@ -4625,7 +4713,7 @@
    "year": null,
    "set": "Celebrations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C09-celebrations-special-collection-pikachu-v-union-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 137.82,
    "msrp": null,
    "top_chase": {
@@ -4657,7 +4745,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -4673,7 +4772,7 @@
    "year": null,
    "set": "Champion's Path",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/06-champions-path/stickers/P03-champion-s-path-collection-dubwool-v-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 67.74,
    "msrp": null,
    "top_chase": {
@@ -4681,7 +4780,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Sealed Collection: Dubwool V sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4697,7 +4807,7 @@
    "year": null,
    "set": "Champion's Path",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/06-champions-path/stickers/P04-champion-s-path-collection-hatterene-v-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 67.36,
    "msrp": null,
    "top_chase": {
@@ -4705,7 +4815,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Sealed Collection: Hatterene V sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4729,7 +4850,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Elite Trainer Box sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -4745,7 +4877,7 @@
    "year": null,
    "set": "Champion's Path",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/06-champions-path/stickers/P06-champion-s-path-pin-collection-turffield-gym-representative-sticker.png",
-   "packs": null,
+   "packs": 3,
    "sealed_price_usd": 56.65,
    "msrp": null,
    "top_chase": {
@@ -4753,7 +4885,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Sealed Pin Collection: Turffield Gym sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4769,7 +4912,7 @@
    "year": null,
    "set": "Champion's Path",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/06-champions-path/stickers/P05-champion-s-path-premium-collection-marnie-sticker.png",
-   "packs": null,
+   "packs": 8,
    "sealed_price_usd": 126.01,
    "msrp": null,
    "top_chase": {
@@ -4777,7 +4920,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Premium Collection: Marnie sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4793,7 +4947,7 @@
    "year": null,
    "set": "Champion's Path",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/06-champions-path/stickers/P07-champion-s-path-special-pin-collection-stow-on-side-representative-sticker.png",
-   "packs": null,
+   "packs": 5,
    "sealed_price_usd": 149.62,
    "msrp": null,
    "top_chase": {
@@ -4801,7 +4955,18 @@
     "value_usd": 255.09,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: Secret Rare Pokémon (Shiny Charizard V) about 1 in 228 packs. Elite Fourum tally of English Champion's Path openings, n=3,192 packs.",
+    "specific_chase_odds": "1 in 228 packs",
+    "per_pack_denominator": 228,
+    "per_pack_specific": 0.00438596,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Champion's Path Special Pin Collection: Stow-On-Side sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4922,7 +5087,7 @@
    "year": 2022,
    "set": "Sword & Shield",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-68-charizard-ultra-premium-collection-sticker.webp",
-   "packs": null,
+   "packs": 16,
    "sealed_price_usd": 503.97,
    "msrp": null,
    "top_chase": null,
@@ -4974,7 +5139,18 @@
     "value_usd": 594.29,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: full-art Pokémon ultra rare about 1 in 37.33 packs (n=3,136). Cosmic Eclipse full-art Pokémon are 210/236–227/236 (18 cards), including the alternate art #221. Assuming equal likelihood within that rarity, a specific full art such as Arceus & Dialga & Palkia GX #221 is about 1 in 672 packs.",
+    "specific_chase_odds": "1 in 672 packs",
+    "per_pack_denominator": 672,
+    "per_pack_specific": 0.0014881,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Cosmic Eclipse 3-Pack Blister sealed",
    "product_type": "blister",
    "origin": "batch2",
@@ -4998,7 +5174,18 @@
     "value_usd": 594.29,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: full-art Pokémon ultra rare about 1 in 37.33 packs (n=3,136). Cosmic Eclipse full-art Pokémon are 210/236–227/236 (18 cards), including the alternate art #221. Assuming equal likelihood within that rarity, a specific full art such as Arceus & Dialga & Palkia GX #221 is about 1 in 672 packs.",
+    "specific_chase_odds": "1 in 672 packs",
+    "per_pack_denominator": 672,
+    "per_pack_specific": 0.0014881,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Cosmic Eclipse Booster Box (2019) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -5022,7 +5209,18 @@
     "value_usd": 594.29,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: full-art Pokémon ultra rare about 1 in 37.33 packs (n=3,136). Cosmic Eclipse full-art Pokémon are 210/236–227/236 (18 cards), including the alternate art #221. Assuming equal likelihood within that rarity, a specific full art such as Arceus & Dialga & Palkia GX #221 is about 1 in 672 packs.",
+    "specific_chase_odds": "1 in 672 packs",
+    "per_pack_denominator": 672,
+    "per_pack_specific": 0.0014881,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Cosmic Eclipse Elite Trainer Box (2019) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -5525,7 +5723,18 @@
     "value_usd": 48.39,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: regular holo rare VMAX about 1 in 25.98 packs (n=5,040). Darkness Ablaze has 7 regular VMAX. Assuming equal likelihood, a specific regular VMAX such as Charizard VMAX #020 is about 1 in 182 packs.",
+    "specific_chase_odds": "1 in 182 packs",
+    "per_pack_denominator": 182,
+    "per_pack_specific": 0.00549451,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Darkness Ablaze Sleeved Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -5855,7 +6064,18 @@
     "value_usd": 211.31,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: gold secret Pokémon about 1 in 389 packs (n=389, a small special-set sample; the author counted 3 gold pulls). Ultra Necrozma GX #78/70 is the gold secret Pokémon, so about 1 in 389 packs.",
+    "specific_chase_odds": "1 in 389 packs",
+    "per_pack_denominator": 389,
+    "per_pack_specific": 0.00257069,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Dragon Majesty Booster Pack (2018) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -6104,7 +6324,18 @@
     "value_usd": 7052.55,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 0.5 Gold Star cards per 36-pack box. Deoxys has 3 Gold Star cards. Using the category rate divided by 3, a specific Gold Star such as Rayquaza Gold Star #107 is about 1 in 216 packs.",
+    "specific_chase_odds": "1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Deoxys Booster Box (2005) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6128,7 +6359,18 @@
     "value_usd": 1476.51,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 0.5 Gold Star cards per 36-pack box, and Dragon Frontiers has 2 Gold Star cards, so 0.25 of each Gold Star per box. A specific Gold Star such as Charizard Gold Star #100 is about 1 in 144 packs. The posted “.3 of each” was rounded to the nearest tenth; the author later confirmed 0.25.",
+    "specific_chase_odds": "1 in 144 packs",
+    "per_pack_denominator": 144,
+    "per_pack_specific": 0.00694444,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Dragon Frontiers Booster Box (2006) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6152,7 +6394,18 @@
     "value_usd": 1476.51,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 0.5 Gold Star cards per 36-pack box, and Dragon Frontiers has 2 Gold Star cards, so 0.25 of each Gold Star per box. A specific Gold Star such as Charizard Gold Star #100 is about 1 in 144 packs. The posted “.3 of each” was rounded to the nearest tenth; the author later confirmed 0.25.",
+    "specific_chase_odds": "1 in 144 packs",
+    "per_pack_denominator": 144,
+    "per_pack_specific": 0.00694444,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Dragon Frontiers Booster Pack (2006) sealed",
    "product_type": "vintage_booster_pack",
    "origin": "batch2",
@@ -6200,7 +6453,18 @@
     "value_usd": 707.66,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 3 Pokémon-ex per 36-pack box. Hidden Legends has 9 Pokémon-ex (93/101–101/101). Using the category rate divided by 9, a specific ex such as Kyogre ex #95 is about 1 in 108 packs.",
+    "specific_chase_odds": "1 in 108 packs",
+    "per_pack_denominator": 108,
+    "per_pack_specific": 0.00925926,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Legends Booster Box (2004) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6296,7 +6560,18 @@
     "value_usd": 80.38,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 6 Pokémon-ex per 36-pack box. Ruby & Sapphire has 8 Pokémon-ex (96/109–103/109). Using the category rate divided by 8, a specific ex such as Mewtwo ex #101 is about 1 in 48 packs. The guide's own “each” figures are rounded to the nearest tenth.",
+    "specific_chase_odds": "1 in 48 packs",
+    "per_pack_denominator": 48,
+    "per_pack_specific": 0.02083333,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Ruby & Sapphire Booster Box (2003) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6320,7 +6595,18 @@
     "value_usd": 113.97,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 6 Pokémon-ex per 36-pack box. Sandstorm has 7 Pokémon-ex (94/100–100/100). Using the category rate divided by 7, a specific ex such as Raichu ex #98 is about 1 in 42 packs. The guide's own “each” figures are rounded to the nearest tenth.",
+    "specific_chase_odds": "1 in 42 packs",
+    "per_pack_denominator": 42,
+    "per_pack_specific": 0.02380952,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sandstorm Booster Box (2003) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6344,7 +6630,18 @@
     "value_usd": 133.45,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 3 Pokémon-ex per 36-pack box. Team Magma vs Team Aqua has 7 Pokémon-ex (89/95–95/95). Using the category rate divided by 7, a specific ex such as Suicune ex #94 is about 1 in 84 packs.",
+    "specific_chase_odds": "1 in 84 packs",
+    "per_pack_denominator": 84,
+    "per_pack_specific": 0.01190476,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Team Magma & Team Aqua Booster Box (2004) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6368,7 +6665,18 @@
     "value_usd": 8935.59,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 0.5 Gold Star cards per 36-pack box. Team Rocket Returns has 3 Gold Star cards. Using the category rate divided by 3, a specific Gold Star such as Torchic Gold Star #108 is about 1 in 216 packs.",
+    "specific_chase_odds": "1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Team Rocket Returns Booster Box (2004) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6392,7 +6700,18 @@
     "value_usd": 8935.59,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Guide: 0.5 Gold Star cards per 36-pack box. Team Rocket Returns has 3 Gold Star cards. Using the category rate divided by 3, a specific Gold Star such as Torchic Gold Star #108 is about 1 in 216 packs.",
+    "specific_chase_odds": "1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Elite Fourum, Zorloth, Guide to early EX Series pull rates",
+     "url": "https://www.elitefourum.com/t/guide-to-early-ex-series-pull-rates/30710",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Team Rocket Returns Booster Pack (2004) sealed",
    "product_type": "vintage_booster_pack",
    "origin": "batch2",
@@ -6611,7 +6930,7 @@
    "year": null,
    "set": "Generations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/03-generations/stickers/G04-generations-mythical-pokemon-collection-mew-representative-sticker.png",
-   "packs": null,
+   "packs": 2,
    "sealed_price_usd": 2443.26,
    "msrp": null,
    "top_chase": {
@@ -6635,7 +6954,7 @@
    "year": null,
    "set": "Generations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/03-generations/stickers/G06-generations-red-and-blue-collection-blastoise-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 1594.99,
    "msrp": null,
    "top_chase": {
@@ -6659,7 +6978,7 @@
    "year": null,
    "set": "Generations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/03-generations/stickers/G05-generations-red-and-blue-collection-charizard-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 1447.94,
    "msrp": null,
    "top_chase": {
@@ -6683,7 +7002,7 @@
    "year": null,
    "set": "Generations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/03-generations/stickers/G08-generations-red-and-blue-collection-pikachu-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 2480.5,
    "msrp": null,
    "top_chase": {
@@ -6707,7 +7026,7 @@
    "year": 2016,
    "set": "Generations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/03-generations/stickers/G07-generations-red-and-blue-collection-venusaur-ex-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 1332.02,
    "msrp": null,
    "top_chase": {
@@ -6731,7 +7050,7 @@
    "year": null,
    "set": "Generations",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/03-generations/stickers/G03-generations-super-premium-collection-mew-and-mewtwo-sticker.png",
-   "packs": null,
+   "packs": 10,
    "sealed_price_usd": 3131.22,
    "msrp": null,
    "top_chase": {
@@ -6763,7 +7082,18 @@
     "value_usd": 84.95,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 77.33 packs (n=2,088). Guardians Rising has 15 rainbow Pokémon GX (146/145–160/145). Assuming equal likelihood within that rarity, a specific rainbow such as Sylveon GX #158 is about 1 in 1,160 packs.",
+    "specific_chase_odds": "1 in 1,160 packs",
+    "per_pack_denominator": 1160,
+    "per_pack_specific": 0.00086207,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Guardians Rising 3-Pack Blister [Turtonator] sealed",
    "product_type": "blister",
    "origin": "batch2",
@@ -6931,7 +7261,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Booster Pack (2019) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -6947,7 +7288,7 @@
    "year": null,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H12-hidden-fates-collection-charizard-gx-representative-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 163.02,
    "msrp": null,
    "top_chase": {
@@ -6955,7 +7296,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Hidden Fates Collection [Charizard GX] sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -6979,7 +7331,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Elite Trainer Box (2019) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -6995,7 +7358,7 @@
    "year": null,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H09-hidden-fates-great-ball-collection-shiny-zoroark-gx-sticker.png",
-   "packs": null,
+   "packs": 10,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": {
@@ -7003,7 +7366,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Sealed Great Ball Collection sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7019,7 +7393,7 @@
    "year": null,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H11-hidden-fates-premium-powers-collection-sticker.png",
-   "packs": null,
+   "packs": 7,
    "sealed_price_usd": 593.99,
    "msrp": null,
    "top_chase": {
@@ -7027,7 +7401,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Premium Powers Collection sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7043,7 +7428,7 @@
    "year": 2019,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H06-hidden-fates-tin-charizard-gx-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 151.63,
    "msrp": null,
    "top_chase": {
@@ -7051,7 +7436,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Charizard GX Tin (2019) sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -7067,7 +7463,7 @@
    "year": 2019,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H07-hidden-fates-tin-gyarados-gx-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 129.74,
    "msrp": null,
    "top_chase": {
@@ -7075,7 +7471,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Gyarados GX Tin (2019) sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -7091,7 +7498,7 @@
    "year": 2019,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H08-hidden-fates-tin-raichu-gx-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 137.6,
    "msrp": null,
    "top_chase": {
@@ -7099,7 +7506,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Raichu GX Hidden Fates Tin (2019) sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -7115,7 +7533,7 @@
    "year": null,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H10-hidden-fates-ultra-ball-collection-shiny-metagross-gx-sticker.png",
-   "packs": null,
+   "packs": 10,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": {
@@ -7123,7 +7541,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Ultra Ball Collection sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7139,7 +7568,7 @@
    "year": null,
    "set": "Hidden Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/04-hidden-fates/stickers/H03-hidden-fates-ultra-premium-collection-sticker.png",
-   "packs": null,
+   "packs": 15,
    "sealed_price_usd": 839.03,
    "msrp": null,
    "top_chase": {
@@ -7147,7 +7576,18 @@
     "value_usd": 427.42,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny GX about 1 in 8.81 packs (n=1,580). Hidden Fates Shiny Vault has 35 shiny GX labelled Shiny rare (SV46–SV80); the four Tapu GX SV91–SV94 are Secret Rare and are not in this pool. Assuming equal likelihood, a specific shiny GX such as Charizard GX SV49 is about 1 in 308 packs.",
+    "specific_chase_odds": "1 in 308 packs",
+    "per_pack_denominator": 308,
+    "per_pack_specific": 0.00324675,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Hidden Fates Ultra Premium Collection Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7556,7 +7996,7 @@
    "year": 2021,
    "set": "Sword & Shield",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/06-champions-path/stickers/P08-marnie-premium-tournament-collection-sticker.png",
-   "packs": null,
+   "packs": 7,
    "sealed_price_usd": 82.47,
    "msrp": null,
    "top_chase": null,
@@ -7576,7 +8016,7 @@
    "year": 2025,
    "set": "Phantasmal Flames",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-70-mega-charizard-x-ex-ultra-premium-collection-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": 201.28,
    "msrp": null,
    "top_chase": null,
@@ -8819,7 +9259,18 @@
     "value_usd": 45.14,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: full-art trainer ultra rare about 1 in 136.80 packs (n=2,736). Rebel Clash full-art trainers are 189/192–192/192 (4 cards). Assuming equal likelihood, a specific full-art trainer such as Boss's Orders #189 is about 1 in 547 packs.",
+    "specific_chase_odds": "1 in 547 packs",
+    "per_pack_denominator": 547,
+    "per_pack_specific": 0.00182815,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Rebel Clash Sleeved Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9101,7 +9552,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9117,7 +9579,7 @@
    "year": null,
    "set": "Shining Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/05-shining-fates/stickers/S03-shining-fates-collection-pikachu-v-sticker.png",
-   "packs": null,
+   "packs": 4,
    "sealed_price_usd": 56.68,
    "msrp": null,
    "top_chase": {
@@ -9125,7 +9587,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Pikachu V Collection Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -9141,7 +9614,7 @@
    "year": 2021,
    "set": "Shining Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/05-shining-fates/stickers/S09-shining-fates-collection-shiny-boltund-v-representative-sticker.png",
-   "packs": null,
+   "packs": 5,
    "sealed_price_usd": 63.31,
    "msrp": null,
    "top_chase": {
@@ -9149,7 +9622,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Boltund V Tin (2021) sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -9173,7 +9657,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Elite Trainer Box (2021) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -9197,7 +9692,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Shining Fates Mini Tin sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -9213,7 +9719,7 @@
    "year": null,
    "set": "Shining Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/05-shining-fates/stickers/S04-shining-fates-premium-collection-shiny-crobat-vmax-sticker.png",
-   "packs": null,
+   "packs": 7,
    "sealed_price_usd": 92.24,
    "msrp": null,
    "top_chase": {
@@ -9221,7 +9727,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Premium Collection Box [Crobat] sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -9237,7 +9754,7 @@
    "year": null,
    "set": "Shining Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/05-shining-fates/stickers/S05-shining-fates-premium-collection-shiny-dragapult-vmax-sticker.png",
-   "packs": null,
+   "packs": 7,
    "sealed_price_usd": 103.76,
    "msrp": null,
    "top_chase": {
@@ -9245,7 +9762,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Premium Collection Box [Dragapult] sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -9261,7 +9789,7 @@
    "year": 2021,
    "set": "Shining Fates",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/05-shining-fates/stickers/S06-shining-fates-v-tin-cramorant-v-representative-sticker.png",
-   "packs": null,
+   "packs": 5,
    "sealed_price_usd": 63.47,
    "msrp": null,
    "top_chase": {
@@ -9269,7 +9797,18 @@
     "value_usd": 130.13,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: shiny rare V or VMAX about 1 in 11.16 packs (n=2,187). Shining Fates Shiny Vault has 9 shiny V and 7 shiny VMAX (16 cards). Assuming equal likelihood, a specific shiny VMAX such as Charizard VMAX SV107 is about 1 in 179 packs.",
+    "specific_chase_odds": "1 in 179 packs",
+    "per_pack_denominator": 179,
+    "per_pack_specific": 0.00558659,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Fates Cramorant V Tin (2021) sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -9293,7 +9832,18 @@
     "value_usd": 484.39,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rare Secret Pokémon (“Tube” Mewtwo GX #78/73) about 1 in 109.71 packs (n=1,536). This category is the gold Mewtwo itself, so about 1 in 110 packs.",
+    "specific_chase_odds": "1 in 110 packs",
+    "per_pack_denominator": 110,
+    "per_pack_specific": 0.00909091,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Shining Legends Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9459,7 +10009,18 @@
     "value_usd": 69.89,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 68.16 packs (n=7,020). Sun & Moon has 8 rainbow Pokémon GX (150/149–157/149). Assuming equal likelihood within that rarity, a specific rainbow such as Umbreon GX #154 is about 1 in 545 packs.",
+    "specific_chase_odds": "1 in 545 packs",
+    "per_pack_denominator": 545,
+    "per_pack_specific": 0.00183486,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sun & Moon Booster Box (2017) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -9483,7 +10044,18 @@
     "value_usd": 69.89,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 68.16 packs (n=7,020). Sun & Moon has 8 rainbow Pokémon GX (150/149–157/149). Assuming equal likelihood within that rarity, a specific rainbow such as Umbreon GX #154 is about 1 in 545 packs.",
+    "specific_chase_odds": "1 in 545 packs",
+    "per_pack_denominator": 545,
+    "per_pack_specific": 0.00183486,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sun & Moon Elite Trainer Box [Lunala] (2017) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -9507,7 +10079,18 @@
     "value_usd": 69.89,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 68.16 packs (n=7,020). Sun & Moon has 8 rainbow Pokémon GX (150/149–157/149). Assuming equal likelihood within that rarity, a specific rainbow such as Umbreon GX #154 is about 1 in 545 packs.",
+    "specific_chase_odds": "1 in 545 packs",
+    "per_pack_denominator": 545,
+    "per_pack_specific": 0.00183486,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sun & Moon Elite Trainer Box [Solgaleo] (2017) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -9531,7 +10114,18 @@
     "value_usd": 69.89,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow rare about 1 in 68.16 packs (n=7,020). Sun & Moon has 8 rainbow Pokémon GX (150/149–157/149). Assuming equal likelihood within that rarity, a specific rainbow such as Umbreon GX #154 is about 1 in 545 packs.",
+    "specific_chase_odds": "1 in 545 packs",
+    "per_pack_denominator": 545,
+    "per_pack_specific": 0.00183486,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sun & Moon Booster Pack (2017) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9625,7 +10219,18 @@
     "value_usd": 90.12,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow Pokémon about 1 in 201.22 packs (n=4,628). Sword & Shield rainbow VMAX Pokémon are 203/202–206/202 (4 cards). Assuming equal likelihood, a specific rainbow such as Snorlax VMAX #206 is about 1 in 805 packs.",
+    "specific_chase_odds": "1 in 805 packs",
+    "per_pack_denominator": 805,
+    "per_pack_specific": 0.00124224,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sword & Shield Booster Box [Base Set] (2019) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -9649,7 +10254,18 @@
     "value_usd": 90.12,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow Pokémon about 1 in 201.22 packs (n=4,628). Sword & Shield rainbow VMAX Pokémon are 203/202–206/202 (4 cards). Assuming equal likelihood, a specific rainbow such as Snorlax VMAX #206 is about 1 in 805 packs.",
+    "specific_chase_odds": "1 in 805 packs",
+    "per_pack_denominator": 805,
+    "per_pack_specific": 0.00124224,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sword & Shield Elite Trainer Box [Zacian] (2020) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -9673,7 +10289,18 @@
     "value_usd": 90.12,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: rainbow Pokémon about 1 in 201.22 packs (n=4,628). Sword & Shield rainbow VMAX Pokémon are 203/202–206/202 (4 cards). Assuming equal likelihood, a specific rainbow such as Snorlax VMAX #206 is about 1 in 805 packs.",
+    "specific_chase_odds": "1 in 805 packs",
+    "per_pack_denominator": 805,
+    "per_pack_specific": 0.00124224,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Sword & Shield Sleeved Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9732,7 +10359,18 @@
     "value_usd": 2099.47,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: full-art Pokémon ultra rare about 1 in 41.52 packs (n=872). Team Up full-art Pokémon are 159/181–171/181 (13 cards), including the alternate art #170. Assuming equal likelihood within that rarity, a specific full art such as Latias & Latios GX #170 is about 1 in 540 packs.",
+    "specific_chase_odds": "1 in 540 packs",
+    "per_pack_denominator": 540,
+    "per_pack_specific": 0.00185185,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Team Up Booster Box (2019) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -9756,7 +10394,18 @@
     "value_usd": 2099.47,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Study: full-art Pokémon ultra rare about 1 in 41.52 packs (n=872). Team Up full-art Pokémon are 159/181–171/181 (13 cards), including the alternate art #170. Assuming equal likelihood within that rarity, a specific full art such as Latias & Latios GX #170 is about 1 in 540 packs.",
+    "specific_chase_odds": "1 in 540 packs",
+    "per_pack_denominator": 540,
+    "per_pack_specific": 0.00185185,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, burpies, Pull Rates in Sun & Moon - Sword & Shield Sets",
+     "url": "https://www.elitefourum.com/t/pull-rates-in-sun-moon-sword-shield-sets/25220",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "Pokemon Team Up Booster Pack (2019) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9842,7 +10491,7 @@
    "year": 2024,
    "set": "Promo",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-69-terapagos-ex-ultra-premium-collection-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": 193.98,
    "msrp": null,
    "top_chase": null,
@@ -10219,7 +10868,18 @@
     "value_usd": 3929.32,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-05 comic parallels plus the signed Luffy about 1 in 100 boxes, 4 kinds. Assuming equal likelihood, the Luffy comic parallel OP05-119 is about 1 in 400 boxes, about 1 in 9,600 packs.",
+    "specific_chase_odds": "about 1 in 9,600 packs",
+    "per_pack_denominator": 9600,
+    "per_pack_specific": 0.00010417,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op05/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Awakening of the New Era Booster Box, Japanese (2023) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -10463,7 +11123,18 @@
     "value_usd": 469.69,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-03 comic parallel about 1 in 72.5 boxes. The comic parallel is Sogeking OP03-122 only, so about 1 in 1,740 packs.",
+    "specific_chase_odds": "about 1 in 1,740 packs",
+    "per_pack_denominator": 1740,
+    "per_pack_specific": 0.00057471,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op03/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Pillars of Strength Booster Box, Japanese (2023) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -10512,7 +11183,18 @@
     "value_usd": 825.38,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "トレカの地図 (トレチズ調べ): Japanese OP-01 comic parallel about 1 in 91 boxes. The comic parallel is Shanks OP01-120 only, so about 1 in 2,184 packs.",
+    "specific_chase_odds": "about 1 in 2,184 packs",
+    "per_pack_denominator": 2184,
+    "per_pack_specific": 0.00045788,
+    "odds_basis": "study",
+    "source": {
+     "name": "トレカの地図, pull-rate survey (トレチズ調べ)",
+     "url": "https://torecamap.co.jp/column/op01/",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "One Piece Romance Dawn Booster Pack, Japanese (2022) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -10768,7 +11450,7 @@
    "year": 1990,
    "set": "1990 Fleer",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S006-1990-91-fleer-basketball-wax-box-sticker.webp",
-   "packs": null,
+   "packs": 36,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10789,7 +11471,7 @@
    "year": 1997,
    "set": "1997 Topps Chrome",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S008-1997-98-topps-chrome-basketball-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 24,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10810,7 +11492,7 @@
    "year": 2001,
    "set": "2001 Topps Chrome",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S031-2001-topps-chrome-baseball-series-2-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 24,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10859,7 +11541,7 @@
    "year": 2012,
    "set": "2012 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S019-2012-panini-prizm-football-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 20,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10880,7 +11562,7 @@
    "year": 2012,
    "set": "2012 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S011-2012-13-panini-prizm-basketball-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 20,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10901,7 +11583,7 @@
    "year": 2014,
    "set": "2014 Panini Prizm World Cup",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S037-2014-panini-prizm-world-cup-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 24,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10922,7 +11604,7 @@
    "year": 2017,
    "set": "2017 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S020-2017-panini-prizm-football-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10943,7 +11625,7 @@
    "year": 2017,
    "set": "2017 Topps Chrome UEFA Champions League",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S040-2017-18-topps-chrome-ucl-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10964,7 +11646,7 @@
    "year": 2018,
    "set": "2018 Panini Prizm World Cup",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S038-2018-panini-prizm-world-cup-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 24,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -10985,7 +11667,7 @@
    "year": 2018,
    "set": "2018 Topps Chrome Update",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S033-2018-topps-chrome-update-mega-box-sticker.webp",
-   "packs": null,
+   "packs": 7,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11006,7 +11688,7 @@
    "year": 2019,
    "set": "2019 Bowman Chrome",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S034-2019-bowman-chrome-baseball-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11027,7 +11709,7 @@
    "year": 2019,
    "set": "2019 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S013-2019-20-panini-prizm-basketball-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11048,7 +11730,7 @@
    "year": 2019,
    "set": "2019 Topps Chrome UEFA Champions League",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S041-2019-20-topps-chrome-ucl-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11069,7 +11751,7 @@
    "year": 2020,
    "set": "2020 Bowman Chrome",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S035-2020-bowman-chrome-baseball-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11090,7 +11772,7 @@
    "year": 2020,
    "set": "2020 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S021-2020-panini-prizm-football-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11111,7 +11793,7 @@
    "year": 2020,
    "set": "2020 Topps Chrome Formula 1",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S044-2020-topps-chrome-formula-1-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11132,7 +11814,7 @@
    "year": 2020,
    "set": "2020 Topps Chrome Formula 1",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S045-2020-topps-chrome-sapphire-edition-formula-1-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 8,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11153,7 +11835,7 @@
    "year": 2020,
    "set": "2020 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S014-2020-21-panini-prizm-basketball-blaster-box-sticker.webp",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11174,7 +11856,7 @@
    "year": 2021,
    "set": "2021 Panini Donruss Optic",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S023-2021-panini-optic-football-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 20,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11195,7 +11877,7 @@
    "year": 2021,
    "set": "2021 Topps Chrome Formula 1",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S046-2021-topps-chrome-formula-1-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11216,7 +11898,7 @@
    "year": 2022,
    "set": "2022 Panini Prizm World Cup",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S039-2022-panini-prizm-world-cup-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11237,7 +11919,7 @@
    "year": 2022,
    "set": "2022 Topps Chrome Formula 1",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S047-2022-topps-chrome-formula-1-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 18,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11258,11 +11940,22 @@
    "year": 2022,
    "set": "2022 Topps Chrome UEFA Club Competitions",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S042-2022-23-topps-chrome-ucl-hobby-lite-box-sticker.webp",
-   "packs": null,
+   "packs": 16,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Official Topps Lite hobby pack odds: Base Gold Refractor 1 in 550 packs; Base Refractor 1 in 4 packs. Lite Chrome autographs are not listed on the sheet. Pack odds are used, not the separate hobby box odds column.",
+    "specific_chase_odds": "1 in 550 packs (Base Gold Refractor)",
+    "per_pack_denominator": 550,
+    "per_pack_specific": 0.00181818,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps official odds sheet, 2022-23 Topps Chrome UEFA Club Competitions",
+     "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2023ToppsUEFAChromeOdds.pdf",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "2022 Topps Chrome UEFA Club Competitions Soccer Hobby Box [LITE] sealed",
    "sport": "Football/Soccer",
    "product_type": "hobby_lite_box",
@@ -11279,7 +11972,7 @@
    "year": 2023,
    "set": "2023 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S024-2023-panini-prizm-football-blaster-box-sticker.webp",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11300,7 +11993,7 @@
    "year": 2024,
    "set": "2024 Panini Prizm",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S025-2024-panini-prizm-football-mega-box-sticker.webp",
-   "packs": null,
+   "packs": 6,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
@@ -11321,11 +12014,22 @@
    "year": 2024,
    "set": "2024 Topps Chrome",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat4-sports-sealed/stickers/S036-2024-topps-chrome-baseball-hobby-box-sticker.webp",
-   "packs": null,
+   "packs": 24,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Official Topps Hobby odds: Rookie Autographs 1 in 43 packs; Base Refractor 1 in 3 packs; Base Gold Refractor 1 in 714 packs.",
+    "specific_chase_odds": "1 in 43 packs (Rookie Autograph)",
+    "per_pack_denominator": 43,
+    "per_pack_specific": 0.02325581,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps official odds sheet, 2024 Topps Chrome Baseball",
+     "url": "https://cdn.shopify.com/s/files/1/0662/9749/5709/files/2024ToppsChromeBaseballOddsv2.pdf",
+     "checked": "2026-12-29"
+    }
+   },
    "ebay_query": "2024 Topps Chrome Baseball Hobby Box sealed",
    "sport": "MLB",
    "product_type": "hobby_box",
