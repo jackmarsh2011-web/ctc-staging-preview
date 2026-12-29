@@ -22,7 +22,7 @@
     cur: DEF_CUR,
     feePlat: "ebay_uk_private",
     customFee: 10,
-    sealedUsd: 2296.98,
+    sealedUsd: null,
     costUsd: null,
     packs: 36,
     chaseName: "Umbreon VMAX #215",
@@ -125,7 +125,7 @@
       return "<button type=\"button\" class=\"preset" + on + "\" data-id=\"" + C.escapeHtml(p.id) + "\">" +
         "<span class=\"pn\">" + C.escapeHtml(p.name) + "</span>" +
         "<span class=\"pe\">" + C.escapeHtml(C.formatTypeLabel(p.format || p.product_type)) + "</span>" +
-        "<span class=\"pp\"><span><small>Sealed</small>" + C.fmtMoney(p.sealed_price_usd, state.cur, CUR_META) + ((p.estimate_fields && p.estimate_fields.indexOf("sealed") !== -1) ? " <span class='est-mark'>Estimate</span>" : "") + "</span>" +
+        "<span class=\"pp\"><span><small>Sealed</small>" + priceOrPrompt(p.sealed_price_usd) + "</span>" +
         "<span><small>" + pk + "</small></span></span>" +
         C.sparkSvg(pts) + "</button>";
     }).join("");
@@ -194,6 +194,14 @@
     if (near) near.classList.toggle("is-hidden", !same);
   }
 
+  function priceOrPrompt(v) {
+    return (typeof v === "number" && isFinite(v)) ? C.fmtMoney(v, state.cur, CUR_META) : "Enter price";
+  }
+
+  function priceFileDate() {
+    return (DATA && DATA.meta && DATA.meta.price_file_date) || "29 Dec 2026";
+  }
+
   function currentPreset() {
     return DATA.presets.find(function (p) { return p.id === state.presetId; }) || null;
   }
@@ -215,7 +223,7 @@
     state.presetId = id;
     var p = currentPreset();
     if (!p) return;
-    state.sealedUsd = p.sealed_price_usd || 0;
+    state.sealedUsd = (typeof p.sealed_price_usd === "number" && isFinite(p.sealed_price_usd)) ? p.sealed_price_usd : null;
     state.costUsd = null;
     state.packs = p.packs !== undefined ? p.packs : null;
     state.chaseName = (p.top_chase && p.top_chase.name) || "Top chase card";
@@ -234,7 +242,7 @@
       el("s-name").textContent = "Custom sealed product";
       el("s-source").textContent = "Enter sealed price, pack count, chase value and pull odds below.";
       el("s-caveat").classList.add("is-hidden"); el("s-odds-note").textContent = "";
-      el("btn-past-trend").disabled = true; return;
+      el("btn-past-trend").disabled = true; el("btn-past-trend").classList.add("is-hidden"); if (el("s-trend-note")) el("s-trend-note").classList.add("is-hidden"); return;
     }
     if (p.sticker) {
       box.classList.remove("no-sticker");
@@ -244,7 +252,11 @@
     el("s-tags").innerHTML = "<span class=\"mini-tag\">" + C.escapeHtml(C.formatCatLabel(p.category)) + "</span>" +
       "<span class=\"mini-tag cy\">" + C.escapeHtml(C.formatTypeLabel(p.format || p.product_type)) + "</span>" + msrpTag;
     el("s-name").textContent = p.name;
-    el("s-source").innerHTML = p.source ? "Sealed price: <a href=\"" + C.escapeHtml(p.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + C.escapeHtml(p.source.name) + "</a>. Prices checked " + C.escapeHtml(p.source.checked) + "." : "";
+    if (p.price_source === "cardmarket" && typeof p.sealed_price_usd === "number") {
+      el("s-source").innerHTML = "Sealed price from <a href=\"https://www.cardmarket.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Cardmarket</a>, price file " + C.escapeHtml(priceFileDate()) + ". Cardmarket prices cover all languages and conditions.";
+    } else {
+      el("s-source").textContent = "No sealed price is filled in for this product. Enter the sealed price yourself.";
+    }
     var cav = p.review_flag || p.caveat || "";
     if (cav) { el("s-caveat").classList.remove("is-hidden"); el("s-caveat-text").innerHTML = "<b>Data note:</b> " + C.escapeHtml(cav); }
     else { el("s-caveat").classList.add("is-hidden"); }
@@ -255,6 +267,8 @@
     el("s-odds-note").textContent = oddsNote;
     var past = computePastCagr(p);
     el("btn-past-trend").disabled = !past;
+    el("btn-past-trend").classList.toggle("is-hidden", !past);
+    if (el("s-trend-note")) el("s-trend-note").classList.toggle("is-hidden", !past);
     el("btn-past-trend").textContent = past ? "Use past trend (" + (past.pct >= 0 ? "+" : "") + past.pct + "%/yr)" : "No multi-point trend yet";
   }
 
@@ -271,6 +285,7 @@
   function recalc() {
     updateSealedEstimateMarks();
     var p = state.cat === "custom" ? null : currentPreset();
+    var sealedMissing = state.sealedUsd === null;
     var sealedNet = C.sellingNetUsd(state.sealedUsd || 0, state.feePlat, state.customFee, CUR_META);
     var packs = Math.max(0, Number(state.packs) || 0);
     var chaseUsd = state.chaseUsd !== null ? Number(state.chaseUsd) : null;
@@ -292,13 +307,16 @@
       else if (state.forFun) { vText = "RIP FOR FUN: EXPECT A LOSS"; vCls = "verdict is-gold"; head = "Expected value is below sealed, so treat the difference as entertainment cost"; }
     } else { head = "Enter chase value and pack odds to calculate rip EV"; }
 
+    if (sealedMissing) { vText = "Enter the sealed price"; vCls = "verdict is-gold"; head = "Enter the sealed price to compare."; }
     el("sr-verdict").className = vCls; el("sr-verdict").textContent = vText;
     el("sr-headline").textContent = head;
     if (evNet !== null) {
       el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b>. " + (chaseOnly ? "Chase-only estimate is a minimum." : "Expected rip value") + " is about <b>" + C.fmtMoney(evNet, state.cur, CUR_META) + "</b>.";
     } else {
-      el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b> after selling fees. Fill in pack count, top chase value and pull odds above to compare opening it.";
+      el("sr-summary").innerHTML = sealedMissing ? "Enter the sealed price to compare." : "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b> after selling fees. Fill in pack count, top chase value and pull odds above to compare opening it.";
     }
+
+    if (sealedMissing) el("sr-summary").textContent = "Enter the sealed price to compare.";
 
     var chaseLabel = state.chaseName || "the top chase";
     if (chaseUsd && chaseUsd > 0) {
@@ -310,7 +328,7 @@
       el("sr-breakeven").textContent = "To match selling it sealed, your pulls need to net at least " + C.fmtMoney(sealedNet, state.cur, CUR_META) + " after fees.";
     }
 
-    el("sk-sealed").textContent = C.fmtMoney(sealedNet, state.cur, CUR_META);
+    el("sk-sealed").textContent = sealedMissing ? "—" : C.fmtMoney(sealedNet, state.cur, CUR_META);
     el("sk-ev-lbl").textContent = chaseOnly ? "Chase-only EV (floor)" : "Expected rip value (EV)";
     el("sk-ev").textContent = evNet !== null ? C.fmtMoney(evNet, state.cur, CUR_META) : "Enter odds + chase";
     el("sk-ev").className = (evNet !== null && evNet > sealedNet) ? "cy" : (evNet !== null ? "rd" : "");
@@ -335,7 +353,7 @@
       el("sk-hold").textContent = C.fmtMoney(projNet, state.cur, CUR_META);
     } else { el("sk-hold-wrap").classList.add("is-hidden"); }
 
-    el("sc-sealed").textContent = C.fmtMoney(sealedNet, state.cur, CUR_META);
+    el("sc-sealed").textContent = sealedMissing ? "—" : C.fmtMoney(sealedNet, state.cur, CUR_META);
     el("sc-ev-lbl").textContent = chaseOnly ? "Open packs (chase-only estimate is a minimum)" : "Open packs (expected value)";
     el("sc-ev").textContent = evNet !== null ? C.fmtMoney(evNet, state.cur, CUR_META) : "N/A";
     var maxB = Math.max(1, sealedNet, evNet || 0);
@@ -348,8 +366,13 @@
       ? "Chase-only EV ignores bulk and smaller hits, so treat it as a floor. Enter an average value per pack for other cards to model the full box."
       : "Chance of no top chase is exact from the odds entered. A full probability of losing money requires a complete per-pack value distribution, which is not published.";
 
-    el("ssb-verdict").textContent = vText;
-    el("ssb-net").textContent = C.fmtMoney(sealedNet, state.cur, CUR_META) + " sealed" + (evNet !== null ? " vs " + C.fmtMoney(evNet, state.cur, CUR_META) + " EV" : "");
+    var stickyVerdict = {
+      ja: { "Enter the sealed price": "未開封価格を入力" },
+      es: { "Enter the sealed price": "Introduce el precio sellado" },
+      fr: { "Enter the sealed price": "Saisissez le prix scellé" }
+    };
+    el("ssb-verdict").textContent = (stickyVerdict[LANG] && stickyVerdict[LANG][vText]) || vText;
+    el("ssb-net").textContent = sealedMissing ? "" : (C.fmtMoney(sealedNet, state.cur, CUR_META) + " sealed" + (evNet !== null ? " vs " + C.fmtMoney(evNet, state.cur, CUR_META) + " EV" : ""));
 
     var histSec = el("s-hist");
     var histPts = getSealedHistory(p);
@@ -357,7 +380,7 @@
       var ok = C.drawHistoryChart(el("s-chart"), [{ pts: histPts, color: "#29b6e8" }], state.cur, CUR_META);
       if (ok) {
         histSec.classList.remove("is-hidden");
-        el("s-hist-sub").textContent = (p.source ? p.source.name : "Market") + " sealed guide prices, shown in " + CUR_META[state.cur].sym;
+        el("s-hist-sub").textContent = "Cardmarket monthly snapshots, shown in " + CUR_META[state.cur].sym;
         var msrpTxt = (p.msrp && p.msrp.amount) ? "Launch MSRP: " + C.fmtMoney(p.msrp.amount, state.cur, CUR_META) + ". " : "";
         el("s-hist-ctx").textContent = msrpTxt + (p.context || "");
       } else histSec.classList.add("is-hidden");
@@ -365,7 +388,7 @@
 
     var qName = p ? (p.ebay_query || p.name) : "sealed booster box trading cards";
     el("slnk-ebay").href = C.ebaySearchUrl(qName, true, LANG);
-    el("slnk-ebay-txt").textContent = p ? "eBay sealed sold listings: " + p.name.slice(0, 44) : "eBay sealed sold comps";
+    el("slnk-ebay-txt").textContent = "Check recent eBay sales";
     var caseQ = (p && /etb|trainer/i.test((p.format || "") + " " + p.name)) ? "UV acrylic Elite Trainer Box ETB display case" : "UV acrylic booster box display case";
     el("slnk-amz").href = C.amazonSearchUrl(caseQ, LANG);
     el("slnk-amz-txt").textContent = LANG === "ja" ? "Amazon.co.jp: \u30a2\u30af\u30ea\u30eb\u30dc\u30c3\u30af\u30b9\u4fdd\u8b77\u30b1\u30fc\u30b9" : "Amazon: UV acrylic display cases";
@@ -392,7 +415,7 @@
     });
     el("s-fee-plat").addEventListener("change", function (e) { state.feePlat = e.target.value; el("s-custom-fee-wrap").classList.toggle("is-hidden", state.feePlat !== "custom"); recalc(); });
     el("s-custom-fee").addEventListener("input", function (e) { state.customFee = Number(e.target.value) || 0; recalc(); });
-    el("in-sealed").addEventListener("input", function (e) { state.sealedUsd = C.fromDisplayNum(e.target.value, state.cur, CUR_META) || 0; recalc(); });
+    el("in-sealed").addEventListener("input", function (e) { state.sealedUsd = C.fromDisplayNum(e.target.value, state.cur, CUR_META); recalc(); });
     el("in-cost").addEventListener("input", function (e) { state.costUsd = C.fromDisplayNum(e.target.value, state.cur, CUR_META); recalc(); });
     el("in-packs").addEventListener("input", function (e) { state.packs = e.target.value === "" ? null : Number(e.target.value); recalc(); });
     el("in-chase-val").addEventListener("input", function (e) { state.chaseUsd = C.fromDisplayNum(e.target.value, state.cur, CUR_META); recalc(); });
@@ -410,7 +433,7 @@
       var past = computePastCagr(currentPreset());
       if (!past) return;
       state.cagrPct = past.pct; el("in-cagr").value = String(past.pct);
-      el("s-trend-note").textContent = "Filled from sourced guide history (" + past.from + " to " + past.to + ", " + past.yrs + " yr): " + (past.pct >= 0 ? "+" : "") + past.pct + "%/yr. Past trend only, not a forecast.";
+      el("s-trend-note").textContent = "Filled from monthly Cardmarket snapshots (" + past.from + " to " + past.to + ", " + past.yrs + " yr): " + (past.pct >= 0 ? "+" : "") + past.pct + "%/yr. Past trend only, not a forecast.";
       recalc();
     });
     el("s-share").addEventListener("click", function () {

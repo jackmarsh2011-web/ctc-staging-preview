@@ -42,7 +42,7 @@
     mode: "prob",
     singleGrade: 9,
     p8: 25, p9: 55, p10: 20,
-    rawUsd: 300, g8Usd: 1112.5, g9Usd: 3066.37, g10Usd: 32950.07,
+    rawUsd: null, g8Usd: null, g9Usd: null, g10Usd: null,
     feeUsd: 39.99, shipUsd: 0,
     manualFeeOverride: false
   };
@@ -147,8 +147,8 @@
       return "<button type=\"button\" class=\"preset" + on + "\" data-id=\"" + C.escapeHtml(p.id) + "\">" +
         "<span class=\"pn\">" + C.escapeHtml(p.name) + "</span>" +
         "<span class=\"pe\">" + C.escapeHtml(sub) + "</span>" +
-        "<span class=\"pp\"><span><small>Raw</small>" + C.fmtMoney(p.prices_usd.raw, state.cur, CUR_META) + "</span>" +
-        "<span><small>PSA 10</small>" + C.fmtMoney(p.prices_usd.psa10, state.cur, CUR_META) + (isEstimate(p, "psa10") ? " <span class='est-mark'>Estimate</span>" : "") + "</span></span>" +
+        "<span class=\"pp\"><span><small>Raw</small>" + priceOrPrompt(p.prices_usd && p.prices_usd.raw) + "</span>" +
+        "</span></span>" +
         C.sparkSvg(pts) + "</button>";
     }).join("");
     if (list.length > shown.length) {
@@ -270,6 +270,14 @@
     if (near) near.classList.toggle("is-hidden", !used);
   }
 
+  function priceOrPrompt(v) {
+    return (typeof v === "number" && isFinite(v)) ? C.fmtMoney(v, state.cur, CUR_META) : "Enter price";
+  }
+
+  function priceFileDate() {
+    return (DATA && DATA.meta && DATA.meta.price_file_date) || "29 Dec 2026";
+  }
+
   function currentPreset() {
     return DATA.presets.find(function (p) { return p.id === state.presetId; }) || null;
   }
@@ -303,7 +311,11 @@
       "<span class=\"mini-tag cy\">" + C.escapeHtml(C.eraLabel(p.era, p.category)) + "</span>" +
       (p.sport ? "<span class=\"mini-tag\">" + C.escapeHtml(p.sport) + "</span>" : "");
     el("g-name").textContent = p.name;
-    el("g-source").innerHTML = p.source ? "Guide prices: <a href=\"" + C.escapeHtml(p.source.url) + "\" target=\"_blank\" rel=\"noopener noreferrer\">" + C.escapeHtml(p.source.name) + "</a>. Prices checked " + C.escapeHtml(p.source.checked) + "." : "";
+    if (p.price_source === "cardmarket" && p.prices_usd && typeof p.prices_usd.raw === "number") {
+      el("g-source").innerHTML = "Raw price from <a href=\"https://www.cardmarket.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Cardmarket</a>, price file " + C.escapeHtml(priceFileDate()) + ". Cardmarket prices cover all languages and conditions. Enter Grade 8, Grade 9 and the 10 price yourself.";
+    } else {
+      el("g-source").textContent = "No price is filled in for this card. Enter the raw price and the graded prices yourself.";
+    }
     var cav = p.review_flag || p.caveat || "";
     var below = belowRawNote(p);
     if (below) cav = cav ? (cav + " " + below) : below;
@@ -334,7 +346,8 @@
 
   function recalc() {
     var p = state.cat === "custom" ? null : currentPreset();
-    var missingGrade = (state.mode === "prob" && (state.g8Usd === null || state.g9Usd === null || state.g10Usd === null)) || (state.mode !== "prob" && ((state.singleGrade === 8 && state.g8Usd === null) || (state.singleGrade === 9 && state.g9Usd === null) || (state.singleGrade !== 8 && state.singleGrade !== 9 && state.g10Usd === null)));
+    var missingRaw = state.rawUsd === null;
+    var missingGrade = missingRaw || (state.mode === "prob" && (state.g8Usd === null || state.g9Usd === null || state.g10Usd === null)) || (state.mode !== "prob" && ((state.singleGrade === 8 && state.g8Usd === null) || (state.singleGrade === 9 && state.g9Usd === null) || (state.singleGrade !== 8 && state.singleGrade !== 9 && state.g10Usd === null)));
     var rawNet = C.sellingNetUsd(state.rawUsd || 0, state.feePlat, state.customFee, CUR_META);
     var w8 = state.p8 / 100, w9 = state.p9 / 100, w10 = state.p10 / 100;
     var expectedGross = state.mode === "prob"
@@ -354,30 +367,30 @@
     if (pctDiff > 15) { vText = "GRADE IT"; vClass = "verdict"; headline = "Grading beats selling raw on these numbers"; }
     else if (pctDiff < -15) { vText = "SELL RAW"; vClass = "verdict is-red"; headline = "Selling raw beats grading on these numbers"; }
 
-    if (missingGrade) { vText = "Graded guide unavailable"; vClass = "verdict is-gold"; headline = "No sourced guide price for this grade."; }
+    if (missingGrade) { vText = "Enter your prices"; vClass = "verdict is-gold"; headline = "Enter the raw price and the graded prices to compare."; }
     el("r-verdict").className = vClass; el("r-verdict").textContent = vText;
     el("r-headline").textContent = headline;
     var mDesc = state.mode === "prob" ? "Weighted across your grade chances, grading" : "At Grade " + state.singleGrade + ", grading";
     el("r-summary").innerHTML = mDesc + " nets about <b>" + C.fmtMoney(gradedNet, state.cur, CUR_META) + "</b> after fees, compared with <b>" + C.fmtMoney(rawNet, state.cur, CUR_META) + "</b> sold raw.";
-    if (missingGrade) el("r-summary").textContent = "No sourced guide price for this grade.";
+    if (missingGrade) el("r-summary").textContent = "Enter the raw price and the graded prices to compare.";
     updateEstimateMarks();
 
     el("k-raw").textContent = C.fmtMoney(rawNet, state.cur, CUR_META);
     el("k-ev-lbl").textContent = state.mode === "prob" ? "Expected net if graded" : "Net at Grade " + state.singleGrade;
-    el("k-ev").textContent = C.fmtMoney(gradedNet, state.cur, CUR_META);
+    el("k-ev").textContent = missingGrade ? "—" : C.fmtMoney(gradedNet, state.cur, CUR_META);
     el("k-ev").className = gradedNet >= rawNet ? "cy" : "rd";
 
     var beText = "No grade up to 10 beats raw", beGrade = null;
     if (n8 > rawNet) { beText = "Even a grade 8"; beGrade = 8; }
     else if (n9 > rawNet) { beText = "Grade 9 or higher"; beGrade = 9; }
     else if (n10 > rawNet) { beText = state.grader + " 10 only"; beGrade = 10; }
-    el("k-be").textContent = beText;
-    el("k-roi").textContent = spend > 0 ? (roi >= 0 ? "+" : "") + Math.round(roi).toLocaleString() + "%" : "N/A";
+    el("k-be").textContent = missingGrade ? "—" : beText;
+    el("k-roi").textContent = missingGrade ? "—" : (spend > 0 ? (roi >= 0 ? "+" : "") + Math.round(roi).toLocaleString() + "%" : "N/A");
     el("k-roi").className = roi >= 0 ? "cy" : "rd";
 
     el("c-raw").textContent = C.fmtMoney(rawNet, state.cur, CUR_META);
     el("c-ev-lbl").textContent = state.mode === "prob" ? "Grade, probability-weighted" : "Grade " + state.singleGrade + " net";
-    el("c-ev").textContent = C.fmtMoney(gradedNet, state.cur, CUR_META);
+    el("c-ev").textContent = missingGrade ? "—" : C.fmtMoney(gradedNet, state.cur, CUR_META);
     var maxB = Math.max(1, Math.abs(rawNet), Math.abs(gradedNet));
     el("c-raw-bar").style.width = Math.min(100, Math.max(4, (Math.abs(rawNet) / maxB) * 100)).toFixed(1) + "%";
     el("c-raw-bar").className = rawNet < 0 ? "neg" : (rawNet > gradedNet ? "hi" : "");
@@ -391,6 +404,7 @@
     ];
     el("g-table").innerHTML = rows.map(function (r) {
       var d = r[2] - rawNet;
+      if (missingGrade) return "<tr><td>" + C.escapeHtml(r[0]) + "</td><td>" + r[1] + "</td><td>—</td><td>—</td></tr>";
       return "<tr" + (r[3] === beGrade ? " class=\"be\"" : "") + "><td>" + C.escapeHtml(r[0]) + "</td><td>" + r[1] + "</td><td>" + C.fmtMoney(r[2], state.cur, CUR_META) + "</td><td class=\"" + (d >= 0 ? "pos" : "neg") + "\">" + (d >= 0 ? "+" : "") + C.fmtMoney(d, state.cur, CUR_META) + "</td></tr>";
     }).join("");
 
@@ -406,8 +420,13 @@
     var turn = (up.active && up.active.turnaround) ? up.active.turnaround : "varies by tier";
     el("r-turnaround").textContent = "Estimated turnaround for " + state.grader + " " + (up.active ? up.active.tier : "") + ": " + turn + " (grader estimate, not guaranteed). Prices can move while the card is away.";
 
-    el("sb-verdict").textContent = vText;
-    el("sb-net").textContent = C.fmtMoney(gradedNet, state.cur, CUR_META) + " graded vs " + C.fmtMoney(rawNet, state.cur, CUR_META) + " raw";
+    var stickyVerdict = {
+      ja: { "Enter your prices": "価格を入力してください" },
+      es: { "Enter your prices": "Introduce tus precios" },
+      fr: { "Enter your prices": "Saisissez vos prix" }
+    };
+    el("sb-verdict").textContent = (stickyVerdict[LANG] && stickyVerdict[LANG][vText]) || vText;
+    el("sb-net").textContent = missingGrade ? "" : (C.fmtMoney(gradedNet, state.cur, CUR_META) + " graded vs " + C.fmtMoney(rawNet, state.cur, CUR_META) + " raw");
 
     var histSec = el("g-hist");
     if (p && p.history_usd) {
@@ -418,14 +437,14 @@
       ], state.cur, CUR_META);
       if (ok) {
         histSec.classList.remove("is-hidden");
-        el("g-hist-sub").textContent = (p.source ? p.source.name : "Market") + " guide prices, shown in " + CUR_META[state.cur].sym;
+        el("g-hist-sub").textContent = "Cardmarket monthly snapshots, shown in " + CUR_META[state.cur].sym;
         el("g-hist-ctx").textContent = p.context || "";
       } else histSec.classList.add("is-hidden");
     } else histSec.classList.add("is-hidden");
 
     var qName = p ? (p.ebay_query || p.name) : "trading card graded";
     el("lnk-ebay").href = C.ebaySearchUrl(qName, true, LANG);
-    el("lnk-ebay-txt").textContent = p ? "eBay sold listings: " + p.name.slice(0, 48) : "eBay sold card comps";
+    el("lnk-ebay-txt").textContent = "Check recent eBay sales";
     el("lnk-amz").href = C.amazonSearchUrl("penny sleeves Card Saver 1 semi rigid trading card holders", LANG);
     el("lnk-amz-txt").textContent = LANG === "ja" ? "Amazon.co.jp: \u30b9\u30ea\u30fc\u30d6\u30fb\u30ab\u30fc\u30c9\u30bb\u30fc\u30d0\u30fc" : "Amazon: penny sleeves and Card Saver I holders";
   }
@@ -460,11 +479,6 @@
         el("g-grader").querySelectorAll("button").forEach(function (x) { x.classList.remove("is-on"); });
         b.classList.add("is-on"); state.grader = b.dataset.grader; populateTiers();
         var p = currentPreset();
-        if (p && state.cat !== "custom") {
-          var g10Key = state.grader === "CGC" ? "cgc10" : (state.grader === "BGS" ? "bgs10" : "psa10");
-          state.g10Usd = numOrNull(p.prices_usd[g10Key]);
-          el("in-g10").value = C.toDisplayNum(state.g10Usd, state.cur, CUR_META);
-        }
         recalc();
       });
     });
@@ -478,7 +492,10 @@
     el("g-fee-plat").addEventListener("change", function (e) { state.feePlat = e.target.value; el("g-custom-fee-wrap").classList.toggle("is-hidden", state.feePlat !== "custom"); recalc(); });
     el("g-custom-fee").addEventListener("input", function (e) { state.customFee = Number(e.target.value) || 0; recalc(); });
     [["in-raw","rawUsd"],["in-g8","g8Usd"],["in-g9","g9Usd"],["in-g10","g10Usd"],["in-ship","shipUsd"]].forEach(function (pair) {
-      el(pair[0]).addEventListener("input", function (e) { state[pair[1]] = C.fromDisplayNum(e.target.value, state.cur, CUR_META) || 0; recalc(); });
+      el(pair[0]).addEventListener("input", function (e) { var parsed = C.fromDisplayNum(e.target.value, state.cur, CUR_META);
+        if (pair[1] === "shipUsd") state.shipUsd = parsed || 0;
+        else state[pair[1]] = parsed;
+        recalc(); });
     });
     el("in-gfee").addEventListener("input", function (e) { state.feeUsd = C.fromDisplayNum(e.target.value, state.cur, CUR_META) || 0; state.manualFeeOverride = true; recalc(); });
     el("g-mode").querySelectorAll("button").forEach(function (b) {
