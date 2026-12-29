@@ -31,9 +31,9 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/ctc-staging-preview/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/ctc-staging-preview/apple-touch-icon.png">
   <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=394b675f">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Grader ou vendre sans grader", "description": "Comparez les frais PSA, CGC et BGS, les commissions de vente et le seuil de rentabilité pour savoir s'il vaut mieux grader votre carte. Saisissez les prix gradés et consultez les ventes récentes sur eBay.", "url": "https://cardtimecapsule.com/fr/tools/grade-or-sell-raw/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceDevise": "EUR"}, "inLanguage": "fr"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Grader ou vendre sans grader", "description": "Comparez les frais PSA, CGC et BGS, les commissions de vente et le seuil de rentabilité pour savoir s'il vaut mieux grader votre carte. Saisissez les prix gradés et consultez les ventes récentes sur eBay.", "url": "https://cardtimecapsule.com/fr/tools/grade-or-sell-raw/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "fr"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://cardtimecapsule.com/fr/"}, {"@type": "ListItem", "position": 2, "name": "Gradation", "item": "https://cardtimecapsule.com/fr/grading/"}, {"@type": "ListItem", "position": 3, "name": "Grader ou vendre sans grader", "item": "https://cardtimecapsule.com/fr/tools/grade-or-sell-raw/"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quand vaut-il la peine de faire grader une carte ?", "acceptedAnswer": {"@type": "Answer", "text": "Lorsque la valeur nette attendue apres frais de gradation, port et commissions depasse le net obtenu en la vendant brute."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Quand vaut-il la peine de faire grader une carte ?", "acceptedAnswer": {"@type": "Answer", "text": "Lorsque la valeur nette attendue après frais de gradation, port et commissions dépasse le net obtenu en la vendant brute."}}]}</script>
 <style id="compact-aff-css">p.aff-note-compact, .page-header p.aff-note-compact, main p.aff-note-compact{display:inline-block;max-width:100%;box-sizing:border-box;font-size:0.84rem;line-height:1.45;color:#d5dbe6;background:rgba(255,255,255,0.05);border:1px solid rgba(213,219,230,0.32);border-radius:10px;padding:5px 11px;margin:10px 0 12px}p.aff-note-compact a{color:#eef2f8;text-decoration:underline;text-underline-offset:2px}p.aff-note-compact a:hover{color:#ffffff}#affiliate-disclosure{scroll-margin-top:80px}</style><script id="compact-aff-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#affiliate-disclosure"]');if(!a)return;var t=document.getElementById('affiliate-disclosure');if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'instant',block:'start'});if(history.replaceState)history.replaceState(null,'','#affiliate-disclosure');});</script>
 </head>
 <body>
@@ -64,23 +64,22 @@
       <span class="card-tag">Calculateur collectionneur</span>
       <h1>Grader ou vendre sans grader</h1>
 <p class="aff-note-compact">Note d’affiliation : certains liens de cette page nous rapportent une petite commission, sans frais supplémentaires pour vous. <a href="#affiliate-disclosure">Divulgation complète ci-dessous.</a></p>
-<p class="checker-limit">Un vérificateur ne peut pas prouver l’authenticité. Utilisez-le avec le guide lié et les contrôles de contrefaçon.</p>
-      <p class="lede">Choisissez une carte ou saisissez vos montants pour comparer le net apres frais de gradation et de vente.</p>
-      <p class="page-byline">Par l&#x27;equipe Card Time Capsule</p>
+      <p class="lede">Choisissez une carte ou saisissez vos montants pour comparer le net après frais de gradation et de vente. Certaines cartes Pokémon et One Piece ont un prix brut issu de Cardmarket ; saisissez vous-même les prix manquants, y compris ceux des cartes gradées et des cartes de sport.</p>
+      <p class="page-byline">Par l’équipe Card Time Capsule</p>
     </div>
   <link rel="stylesheet" href="../../../assets/calculators/calc.css">
   <div class="calc-wrap" id="grade-calc-app" data-base="../../../" data-lang="fr" data-cur="EUR">
-    <div class="calc-restants">
-      <section class="calc" aria-label="Card preset and inputs">
+    <div class="calc-left">
+      <section class="calc" aria-label="Choix de la carte et saisie">
         <p class="block-label"><span>1. Choisissez une carte</span><span class="r" id="g-count">Chargement des présélections...</span></p>
         <div class="tabs" role="tablist" aria-label="Franchise" id="g-tabs"></div>
-        <div class="chips" id="g-eras" aria-label="Era filter"></div>
-        <div class="chips is-hidden" id="g-types" aria-label="Product or sport filter"></div>
+        <div class="chips" id="g-eras" aria-label="Filtrer par époque"></div>
+        <div class="chips is-hidden" id="g-types" aria-label="Filtrer par produit ou sport"></div>
         <div class="search-box" id="g-search-wrap">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <input id="g-search" type="search" placeholder="Rechercher des cartes (ex. Dracaufeu, Jordan, Luffy, Mantle)..." autocomplete="off">
         </div>
-        <div class="presets" id="g-presets" aria-label="Card presets"></div>
+        <div class="presets" id="g-presets" aria-label="Cartes présélectionnées"></div>
 
         <div class="loaded no-sticker" id="g-loaded">
           <div class="thumb" id="g-thumb"></div>
@@ -93,7 +92,7 @@
         <div class="warn is-hidden" id="g-caveat"><span class="ic">!</span><div id="g-caveat-text"></div></div>
 
         <p class="block-label"><span>2. Société de gradation et frais</span></p>
-        <div class="seg" style="margin-bottom:10px" id="g-grader" role="group" aria-label="Grading company">
+        <div class="seg" style="margin-bottom:10px" id="g-grader" role="group" aria-label="Société de gradation">
           <button type="button" class="is-on" data-grader="PSA">PSA</button>
           <button type="button" data-grader="CGC">CGC</button>
           <button type="button" data-grader="BGS">BGS</button>
@@ -115,10 +114,10 @@
           <div class="field">
             <label for="g-fee-plat">Frais de vente</label>
             <select class="inp" id="g-fee-plat">
-              <option value="ebay_uk_private">eBay UK private seller (0%)</option>
-              <option value="ebay_uk_business">eBay UK business (10.9% + fees)</option>
-              <option value="ebay_us">eBay US cartes (13.25% + $0.40)</option>
-              <option value="goldin">Goldin marketplace (8.3%)</option>
+              <option value="ebay_uk_private">eBay Royaume-Uni, vendeur particulier (0 %)</option>
+              <option value="ebay_uk_business">eBay Royaume-Uni, professionnel (10,9 % + frais)</option>
+              <option value="ebay_us">eBay États-Unis, cartes (13,25 % + 0,40 $)</option>
+              <option value="goldin">Place de marché Goldin (8,3 %)</option>
               <option value="whatnot">Whatnot (8 % + 2,9 % + 0,30 $)</option>
               <option value="stockx">StockX (niveau 1 : 12 %)</option>
               <option value="tcgplayer">TCGplayer (10,75 % + 2,5 % + 0,30 $)</option>
@@ -146,13 +145,13 @@
         </div>
 
         <p class="block-label"><span>4. Mode de résultat</span></p>
-        <div class="seg" style="margin-bottom:8px" id="g-mode" role="group" aria-label="Outcome mode">
+        <div class="seg" style="margin-bottom:8px" id="g-mode" role="group" aria-label="Mode de résultat">
           <button type="button" data-mode="single">Une seule note</button>
           <button type="button" class="is-on" data-mode="prob">Mode probabilité</button>
         </div>
 
         <div id="g-single-wrap" class="is-hidden" style="margin-bottom:10px">
-          <div class="seg" id="g-single-grade" role="group" aria-label="Expected grade">
+          <div class="seg" id="g-single-grade" role="group" aria-label="Note prévue">
             <button type="button" data-grade="8">Note 8</button>
             <button type="button" class="is-on" data-grade="9">Note 9</button>
             <button type="button" data-grade="10" id="btn-single-10">PSA 10</button>
@@ -186,7 +185,7 @@
           <div><div class="cl"><span id="c-ev-lbl">Grader, pondéré par probabilité</span><b id="c-ev"></b></div><div class="track"><i id="c-ev-bar"></i></div></div>
         </div>
         <table class="grades">
-          <thead><tr><th>Résultat</th><th>Chance</th><th>Net après frais</th><th>par rapport au brut</th></tr></thead>
+          <thead><tr><th>Résultat</th><th>Probabilité</th><th>Net après frais</th><th>par rapport au brut</th></tr></thead>
           <tbody id="g-table"></tbody>
         </table>
         <div class="warn is-hidden" id="r-upcharge"><span class="ic">!</span><div id="r-upcharge-text"></div></div>
@@ -196,7 +195,7 @@
       <section class="hist is-hidden" id="g-hist">
         <h3>Historique des prix</h3>
         <p class="sub" id="g-hist-sub"></p>
-        <svg id="g-chart" viewBox="0 0 380 190" role="img" aria-label="Card price history chart"></svg>
+        <svg id="g-chart" viewBox="0 0 380 190" role="img" aria-label="Graphique de l’historique des prix de la carte"></svg>
         <div class="legend">
           <span><i style="background:#f6cb7e"></i>Brut</span>
           <span><i style="background:#29b6e8"></i>Note 9</span>
@@ -208,22 +207,22 @@
       <div class="share"><button type="button" id="g-share">Partager ce résultat</button></div>
       <div class="links" id="g-links">
         <a id="lnk-ebay" href="https://www.ebay.fr/sch/i.html?_nkw=trading+cartes&amp;LH_Sold=1&amp;LH_Complete=1&amp;mkcid=1&amp;mkevt=1&amp;toolid=80004&amp;mkrid=709-53476-19255-0&amp;siteid=71&amp;campid=5339289034&amp;customid=cardtimecapsule" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="lnk-ebay-txt">Voir les ventes récentes sur eBay</span><span>&rarr;</span></a>
-        <a id="lnk-amz" href="https://www.amazon.co.uk/s?k=penny+sleeves+Card+Saver+1&amp;tag=cardtimecapsu-21" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="lnk-amz-txt">Amazon: penny sleeves and Card Saver I holders</span><span>&rarr;</span></a>
-        <a href="../../../fr/grading/"><span>Grading hub: PSA, CGC and BGS fees</span><span>&rarr;</span></a>
-        <a href="../../../fr/tools/open-or-keep-sealed/"><span>Vous avez un produit scelle ? Essayez Ouvrir ou garder scelle</span><span>&rarr;</span></a>
+        <a id="lnk-amz" href="https://www.amazon.co.uk/s?k=penny+sleeves+Card+Saver+1&amp;tag=cardtimecapsu-21" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="lnk-amz-txt">Amazon : pochettes souples et protections Card Saver I</span><span>&rarr;</span></a>
+        <a href="../../../fr/grading/"><span>Guide de gradation : frais PSA, CGC et BGS</span><span>&rarr;</span></a>
+        <a href="../../../fr/tools/open-or-keep-sealed/"><span>Vous avez un produit scellé ? Essayez Ouvrir ou garder scellé</span><span>&rarr;</span></a>
       </div>
     </div>
   </div>
   <section class="calc-faq">
     <h2>Questions fréquentes</h2>
-    <details><summary>Quand vaut-il la peine de faire grader une carte ?</summary><p>Lorsque la valeur nette attendue apres frais de gradation, port et commissions depasse le net obtenu en la vendant brute.</p></details>
+    <details><summary>Quand vaut-il la peine de faire grader une carte ?</summary><p>Lorsque la valeur nette attendue après frais de gradation, port et commissions dépasse le net obtenu en la vendant brute.</p></details>
   </section>
-  <div class="sticky-bar" id="g-sticky" role="button" tabindex="0" aria-label="Jump to calculator verdict">
+  <div class="sticky-bar" id="g-sticky" role="button" tabindex="0" aria-label="Aller au résultat du calculateur">
     <div><div class="sb-v" id="sb-verdict">LA GRADER</div><div class="sb-n" id="sb-net"></div></div>
     <span class="sb-cta">Détail complet &uarr;</span>
   </div>
-  <script src="../../../assets/calculators/calc-core.js" defer></script>
-  <script src="../../../assets/calculators/grade-calc.js" defer></script>
+  <script src="../../../assets/calculators/calc-core.js?v=20261229-polish" defer></script>
+  <script src="../../../assets/calculators/grade-calc.js?v=20261229-polish" defer></script>
       
 <div class="slim-footer-stack" data-slim-footer="1">
 <nav class="slim-foot-bar slim-return" aria-label="Guides de notre hub / Franchises de notre hub"><span class="slim-foot-label">Guides de notre hub / Franchises de notre hub</span><a class="slim-foot-link" href="/ctc-staging-preview/fr/guides/">Guides de notre hub &rarr;</a><a class="slim-foot-link" href="/ctc-staging-preview/fr/franchises/">Franchises de notre hub &rarr;</a></nav>
@@ -286,7 +285,7 @@
     </div>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45cb6d6cb3ae497ba48a57a6d82d17b4"}'></script><!-- End Cloudflare Web Analytics -->
-  <script src="../../../assets/calculators/calc-i18n.js" defer></script>
-  <script src="../../../assets/calculators/calc-i18n-apply.js" defer></script>
+  <script src="../../../assets/calculators/calc-i18n.js?v=20261229-polish" defer></script>
+  <script src="../../../assets/calculators/calc-i18n-apply.js?v=20261229-polish" defer></script>
 </body>
 </html>

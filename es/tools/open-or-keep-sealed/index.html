@@ -31,9 +31,9 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/ctc-staging-preview/assets/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/ctc-staging-preview/apple-touch-icon.png">
   <link rel="stylesheet" href="/ctc-staging-preview/assets/style.css?v=394b675f">
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Abrir o mantener sellado", "description": "Compara el valor esperado de abrir una caja de sobres, ETB o hobby box frente a lo que vale sellada hoy.", "url": "https://cardtimecapsule.com/es/tools/open-or-keep-sealed/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceMoneda": "EUR"}, "inLanguage": "es"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Abrir o mantener sellado", "description": "Compara el valor esperado de abrir una caja de sobres, ETB o hobby box frente a lo que vale sellada hoy.", "url": "https://cardtimecapsule.com/es/tools/open-or-keep-sealed/", "applicationCategory": "FinanceApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "inLanguage": "es"}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://cardtimecapsule.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Gradeo", "item": "https://cardtimecapsule.com/es/grading/"}, {"@type": "ListItem", "position": 3, "name": "Abrir o mantener sellado", "item": "https://cardtimecapsule.com/es/tools/open-or-keep-sealed/"}]}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Conviene abrir una caja o dejarla sellada?", "acceptedAnswer": {"@type": "Answer", "text": "En terminos financieros, mantener el producto sellado suele superar el valor esperado de abrirlo."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Conviene abrir una caja o dejarla sellada?", "acceptedAnswer": {"@type": "Answer", "text": "En términos financieros, mantener el producto sellado suele superar el valor esperado de abrirlo."}}]}</script>
 <style id="compact-aff-css">p.aff-note-compact, .page-header p.aff-note-compact, main p.aff-note-compact{display:inline-block;max-width:100%;box-sizing:border-box;font-size:0.84rem;line-height:1.45;color:#d5dbe6;background:rgba(255,255,255,0.05);border:1px solid rgba(213,219,230,0.32);border-radius:10px;padding:5px 11px;margin:10px 0 12px}p.aff-note-compact a{color:#eef2f8;text-decoration:underline;text-underline-offset:2px}p.aff-note-compact a:hover{color:#ffffff}#affiliate-disclosure{scroll-margin-top:80px}</style><script id="compact-aff-js">document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href="#affiliate-disclosure"]');if(!a)return;var t=document.getElementById('affiliate-disclosure');if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'instant',block:'start'});if(history.replaceState)history.replaceState(null,'','#affiliate-disclosure');});</script>
 </head>
 <body>
@@ -61,26 +61,25 @@
   <main class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/ctc-staging-preview/es/">Inicio</a> / <a href="/ctc-staging-preview/es/grading/">Gradeo</a> / Abrir o mantener sellado</nav>
     <div class="page-header">
-      <span class="card-tag">Calculadora coleccionista</span>
+      <span class="card-tag">Calculadora para coleccionistas</span>
       <h1>Abrir o mantener sellado</h1>
 <p class="aff-note-compact">Nota de afiliación: algunos enlaces de esta página nos generan una pequeña comisión sin coste adicional para ti. <a href="#affiliate-disclosure">Divulgación completa más abajo.</a></p>
-<p class="checker-limit">Un comprobador no puede demostrar la autenticidad. Úsalo junto con la guía enlazada y las comprobaciones de falsificaciones.</p>
-      <p class="lede">Elige un producto sellado para ver su valor actual, precio de lanzamiento y que tendrias que sacar para igualarlo.</p>
+      <p class="lede">Elige un producto sellado para comparar su valor sellado, su precio de lanzamiento y las cartas que tendrías que sacar para igualarlo. Algunos productos incluyen un precio sellado de Cardmarket; si falta, introduce tu propio precio.</p>
       <p class="page-byline">Por el equipo de Card Time Capsule</p>
     </div>
   <link rel="stylesheet" href="../../../assets/calculators/calc.css">
   <div class="calc-wrap" id="sealed-calc-app" data-base="../../../" data-lang="es" data-cur="EUR">
-    <div class="calc-restantes">
-      <section class="calc" aria-label="Sealed product preset and inputs">
+    <div class="calc-left">
+      <section class="calc" aria-label="Selección de producto sellado y datos">
         <p class="block-label"><span>1. Elige un producto sellado</span><span class="r" id="s-count">Cargando opciones...</span></p>
-        <div class="tabs" role="tablist" aria-label="Franchise" id="s-tabs"></div>
-        <div class="chips" id="s-eras" aria-label="Era filter"></div>
-        <div class="chips" id="s-formats" aria-label="Product type filter"></div>
+        <div class="tabs" role="tablist" aria-label="Franquicia" id="s-tabs"></div>
+        <div class="chips" id="s-eras" aria-label="Filtrar por época"></div>
+        <div class="chips" id="s-formats" aria-label="Filtrar por tipo de producto"></div>
         <div class="search-box" id="s-search-wrap">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
           <input id="s-search" type="search" placeholder="Buscar cajas, ETB y sobres (p. ej. Evolving Skies, Ascended Heroes)..." autocomplete="off">
         </div>
-        <div class="presets" id="s-presets" aria-label="Sealed product presets"></div>
+        <div class="presets" id="s-presets" aria-label="Productos sellados sugeridos"></div>
 
         <div class="loaded no-sticker" id="s-loaded">
           <div class="thumb" id="s-thumb"></div>
@@ -105,15 +104,15 @@
           <div class="field">
             <label for="s-fee-plat">Comisiones de venta</label>
             <select class="inp" id="s-fee-plat">
-              <option value="ebay_uk_private">eBay UK private seller (0%)</option>
-              <option value="ebay_uk_business">eBay UK business (10.9% + fees)</option>
-              <option value="ebay_us">eBay US cartas (13.25% + $0.40)</option>
-              <option value="goldin">Goldin marketplace (8.3%)</option>
+              <option value="ebay_uk_private">eBay Reino Unido, vendedor particular (0%)</option>
+              <option value="ebay_uk_business">eBay Reino Unido, empresa (10,9% + comisiones)</option>
+              <option value="ebay_us">eBay EE. UU., cartas (13,25% + $0.40)</option>
+              <option value="goldin">Mercado de Goldin (8,3%)</option>
               <option value="whatnot">Whatnot (8% + 2,9% + $0.30)</option>
               <option value="stockx">StockX (nivel 1: 12%)</option>
               <option value="tcgplayer">TCGplayer (10,75% + 2,5% + $0.30)</option>
               <option value="cardmarket">Cardmarket (5%)</option>
-              <option value="fanatics">Fanatics Collect Buy Now (6%)</option>
+              <option value="fanatics">Fanatics Collect, compra inmediata (6%)</option>
               <option value="mercari">Mercari EE. UU. / Japón (10%)</option>
               <option value="vinted">Vinted / efectivo en feria (0%)</option>
               <option value="custom">% personalizado</option>
@@ -129,24 +128,24 @@
         <p class="block-label"><span>3. Datos de la caja y de la carta chase</span><span class="r">Editable</span></p>
         <div class="row2">
           <div class="field"><label for="in-sealed">Precio sellado actual</label><input class="inp" id="in-sealed" type="number" min="0" step="any" placeholder="Introduce el precio"></div>
-          <div class="field"><label for="in-cost">Coste pagado <small>(opcional)</small></label><input class="inp" id="in-cost" type="number" min="0" step="any" placeholder="Optional"></div>
-          <div class="field"><label for="in-packs">Sobres incluidos</label><input class="inp" id="in-packs" type="number" min="1" step="1" placeholder="e.g. 36"></div>
+          <div class="field"><label for="in-cost">Coste pagado <small>(opcional)</small></label><input class="inp" id="in-cost" type="number" min="0" step="any" placeholder="Opcional"></div>
+          <div class="field"><label for="in-packs">Sobres incluidos</label><input class="inp" id="in-packs" type="number" min="1" step="1" placeholder="p. ej. 36"></div>
           <div class="field"><label for="in-chase-val">Valor de la carta chase principal</label><input class="inp" id="in-chase-val" type="number" min="0" step="any" placeholder="Introduce un valor"></div>
-          <div class="field"><label for="in-odds">Probabilidad de la carta chase <small>(1 de cada N sobres)</small></label><input class="inp" id="in-odds" type="number" min="1" step="1" placeholder="e.g. 1440"></div>
+          <div class="field"><label for="in-odds">Probabilidad de la carta chase <small>(1 de cada N sobres)</small></label><input class="inp" id="in-odds" type="number" min="1" step="1" placeholder="p. ej. 1440"></div>
           <div class="field"><label for="in-other">Media de otras cartas / sobre <small>(opcional)</small></label><input class="inp" id="in-other" type="number" min="0" step="any" placeholder="En blanco = solo chase"></div>
         </div>
         <p class="hint" id="s-odds-note"></p>
 
         <label class="check-row"><input type="checkbox" id="in-fun"><span>Lo abro por diversión (mostrar el enfoque de entretenimiento si el VE es negativo)</span></label>
 
-        <p class="block-label"><span>4. Proyección del horizonte de conservación</span><span class="r" id="s-hold-yr-lbl">3 years</span></p>
+        <p class="block-label"><span>4. Proyección del horizonte de conservación</span><span class="r" id="s-hold-yr-lbl">3 años</span></p>
         <div class="probs">
-          <div class="prob-row"><label for="sl-hold">Horizonte de conservación</label><input id="sl-hold" type="range" min="1" max="5" step="1" value="3"><b id="v-hold">3 yr</b></div>
+          <div class="prob-row"><label for="sl-hold">Horizonte de conservación</label><input id="sl-hold" type="range" min="1" max="5" step="1" value="3"><b id="v-hold">3 años</b></div>
         </div>
         <div class="row2 stack-xs" style="align-items:end">
           <div class="field" style="margin-bottom:4px">
             <label for="in-cagr">Supuesto de cambio anual % <small>(opcional)</small></label>
-            <input class="inp" id="in-cagr" type="number" min="-90" max="300" step="0.5" placeholder="Enter %">
+            <input class="inp" id="in-cagr" type="number" min="-90" max="300" step="0.5" placeholder="Introduce %">
           </div>
           <div class="field" style="margin-bottom:4px">
             <button type="button" class="trend-btn" id="btn-past-trend">Usar la tendencia pasada de este producto</button>
@@ -171,8 +170,8 @@
           <div class="kpi wide is-hidden" id="sk-hold-wrap"><small id="sk-hold-lbl">Neto sellado proyectado</small><b class="cy" id="sk-hold"></b></div>
         </div>
         <div class="cmp">
-          <div><div class="cl"><span>Keep sealed (net)</span><b id="sc-sealed"></b></div><div class="track"><i id="sc-sealed-bar"></i></div></div>
-          <div><div class="cl"><span id="sc-ev-lbl">Open packs (expected value)</span><b id="sc-ev"></b></div><div class="track"><i id="sc-ev-bar"></i></div></div>
+          <div><div class="cl"><span>Mantener sellado (neto)</span><b id="sc-sealed"></b></div><div class="track"><i id="sc-sealed-bar"></i></div></div>
+          <div><div class="cl"><span id="sc-ev-lbl">Abrir sobres (valor esperado)</span><b id="sc-ev"></b></div><div class="track"><i id="sc-ev-bar"></i></div></div>
         </div>
         <p class="note" id="sr-note"></p>
       </section>
@@ -180,7 +179,7 @@
       <section class="hist is-hidden" id="s-hist">
         <h3>Trayectoria del precio sellado</h3>
         <p class="sub" id="s-hist-sub"></p>
-        <svg id="s-chart" viewBox="0 0 380 190" role="img" aria-label="Sealed product price history chart"></svg>
+        <svg id="s-chart" viewBox="0 0 380 190" role="img" aria-label="Gráfico del historial de precios del producto sellado"></svg>
         <div class="legend"><span><i style="background:#29b6e8"></i>Precio de mercado sellado</span></div>
         <p class="ctx" id="s-hist-ctx"></p>
       </section>
@@ -188,22 +187,22 @@
       <div class="share"><button type="button" id="s-share">Compartir este resultado</button></div>
       <div class="links">
         <a id="slnk-ebay" href="https://www.ebay.es/sch/i.html?_nkw=trading+cartas&amp;LH_Sold=1&amp;LH_Complete=1&amp;mkcid=1&amp;mkevt=1&amp;toolid=80004&amp;mkrid=1185-53479-19255-0&amp;siteid=186&amp;campid=5339289034&amp;customid=cardtimecapsule" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="slnk-ebay-txt">Consultar ventas recientes en eBay</span><span>&rarr;</span></a>
-        <a id="slnk-amz" href="https://www.amazon.co.uk/s?k=UV+acrylic+booster+box+display+case&amp;tag=cardtimecapsu-21" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="slnk-amz-txt">Amazon: UV acrylic display cases</span><span>&rarr;</span></a>
-        <a href="../../../es/tools/grade-or-sell-raw/"><span>Ya sacaste una carta clave? Prueba Gradear o vender sin gradear</span><span>&rarr;</span></a>
-        <a href="../../../es/grading/"><span>Grading hub: PSA, CGC and BGS fees</span><span>&rarr;</span></a>
+        <a id="slnk-amz" href="https://www.amazon.co.uk/s?k=UV+acrylic+booster+box+display+case&amp;tag=cardtimecapsu-21" target="_blank" rel="sponsored nofollow noopener noreferrer"><span id="slnk-amz-txt">Amazon: vitrinas de acrílico con protección UV</span><span>&rarr;</span></a>
+        <a href="../../../es/tools/grade-or-sell-raw/"><span>¿Ya sacaste una carta clave? Prueba Gradear o vender sin gradear</span><span>&rarr;</span></a>
+        <a href="../../../es/grading/"><span>Guía de gradeo: tarifas de PSA, CGC y BGS</span><span>&rarr;</span></a>
       </div>
     </div>
   </div>
   <section class="calc-faq">
     <h2>Preguntas frecuentes</h2>
-    <details><summary>Conviene abrir una caja o dejarla sellada?</summary><p>En terminos financieros, mantener el producto sellado suele superar el valor esperado de abrirlo.</p></details>
+    <details><summary>¿Conviene abrir una caja o dejarla sellada?</summary><p>En términos financieros, mantener el producto sellado suele superar el valor esperado de abrirlo.</p></details>
   </section>
-  <div class="sticky-bar" id="s-sticky" role="button" tabindex="0" aria-label="Jump to calculator verdict">
+  <div class="sticky-bar" id="s-sticky" role="button" tabindex="0" aria-label="Ir al resultado de la calculadora">
     <div><div class="sb-v" id="ssb-verdict">MANTENER SELLADO</div><div class="sb-n" id="ssb-net"></div></div>
     <span class="sb-cta">Desglose completo &uarr;</span>
   </div>
-  <script src="../../../assets/calculators/calc-core.js" defer></script>
-  <script src="../../../assets/calculators/sealed-calc.js" defer></script>
+  <script src="../../../assets/calculators/calc-core.js?v=20261229-polish" defer></script>
+  <script src="../../../assets/calculators/sealed-calc.js?v=20261229-polish" defer></script>
       
 <div class="slim-footer-stack" data-slim-footer="1">
 <nav class="slim-foot-bar slim-return" aria-label="Guías de nuestro hub / Franquicias de nuestro hub"><span class="slim-foot-label">Guías de nuestro hub / Franquicias de nuestro hub</span><a class="slim-foot-link" href="/ctc-staging-preview/es/guides/">Guías de nuestro hub &rarr;</a><a class="slim-foot-link" href="/ctc-staging-preview/es/franchises/">Franquicias de nuestro hub &rarr;</a></nav>
@@ -266,7 +265,7 @@
     </div>
   </footer>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45cb6d6cb3ae497ba48a57a6d82d17b4"}'></script><!-- End Cloudflare Web Analytics -->
-  <script src="../../../assets/calculators/calc-i18n.js" defer></script>
-  <script src="../../../assets/calculators/calc-i18n-apply.js" defer></script>
+  <script src="../../../assets/calculators/calc-i18n.js?v=20261229-polish" defer></script>
+  <script src="../../../assets/calculators/calc-i18n-apply.js?v=20261229-polish" defer></script>
 </body>
 </html>

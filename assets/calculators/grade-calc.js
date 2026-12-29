@@ -367,12 +367,22 @@
     if (pctDiff > 15) { vText = "GRADE IT"; vClass = "verdict"; headline = "Grading beats selling raw on these numbers"; }
     else if (pctDiff < -15) { vText = "SELL RAW"; vClass = "verdict is-red"; headline = "Selling raw beats grading on these numbers"; }
 
-    if (missingGrade) { vText = "Enter your prices"; vClass = "verdict is-gold"; headline = "Enter the raw price and the graded prices to compare."; }
+    if (missingGrade) {
+      vText = "Enter your prices"; vClass = "verdict is-gold";
+      if (!missingRaw) headline = "Enter the graded prices to compare.";
+      else {
+        var gradesPresent = state.mode === "prob"
+          ? (state.g8Usd !== null && state.g9Usd !== null && state.g10Usd !== null)
+          : (state.singleGrade === 8 ? state.g8Usd !== null : (state.singleGrade === 9 ? state.g9Usd !== null : state.g10Usd !== null));
+        headline = gradesPresent ? "Enter the raw price to compare." : "Enter the raw price and the graded prices to compare.";
+      }
+    }
     el("r-verdict").className = vClass; el("r-verdict").textContent = vText;
     el("r-headline").textContent = headline;
     var mDesc = state.mode === "prob" ? "Weighted across your grade chances, grading" : "At Grade " + state.singleGrade + ", grading";
     el("r-summary").innerHTML = mDesc + " nets about <b>" + C.fmtMoney(gradedNet, state.cur, CUR_META) + "</b> after fees, compared with <b>" + C.fmtMoney(rawNet, state.cur, CUR_META) + "</b> sold raw.";
-    if (missingGrade) el("r-summary").textContent = "Enter the raw price and the graded prices to compare.";
+    el("r-summary").classList.toggle("is-hidden", missingGrade);
+    if (missingGrade) el("r-summary").textContent = "";
     updateEstimateMarks();
 
     el("k-raw").textContent = C.fmtMoney(rawNet, state.cur, CUR_META);

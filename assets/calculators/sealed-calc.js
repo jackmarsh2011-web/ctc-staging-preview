@@ -311,15 +311,18 @@
     el("sr-verdict").className = vCls; el("sr-verdict").textContent = vText;
     el("sr-headline").textContent = head;
     if (evNet !== null) {
-      el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b>. " + (chaseOnly ? "Chase-only estimate is a minimum." : "Expected rip value") + " is about <b>" + C.fmtMoney(evNet, state.cur, CUR_META) + "</b>.";
+      el("sr-summary").innerHTML = "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b>. " + (chaseOnly ? "The minimum estimate from the chase card alone is about <b>" : "The expected opening value is about <b>") + C.fmtMoney(evNet, state.cur, CUR_META) + "</b>.";
     } else {
       el("sr-summary").innerHTML = sealedMissing ? "Enter the sealed price to compare." : "Selling sealed nets about <b>" + C.fmtMoney(sealedNet, state.cur, CUR_META) + "</b> after selling fees. Fill in pack count, top chase value and pull odds above to compare opening it.";
     }
 
-    if (sealedMissing) el("sr-summary").textContent = "Enter the sealed price to compare.";
+    el("sr-summary").classList.toggle("is-hidden", sealedMissing);
+    if (sealedMissing) el("sr-summary").textContent = "";
 
     var chaseLabel = state.chaseName || "the top chase";
-    if (chaseUsd && chaseUsd > 0) {
+    if (sealedMissing) {
+      el("sr-breakeven").textContent = "";
+    } else if (chaseUsd && chaseUsd > 0) {
       var ratio = sealedNet / chaseUsd;
       el("sr-breakeven").textContent = ratio <= 1
         ? "To match selling it sealed at " + C.fmtMoney(sealedNet, state.cur, CUR_META) + " net, your pulls need to clear that amount. One " + chaseLabel + " (" + C.fmtMoney(chaseUsd, state.cur, CUR_META) + ") covers it on its own."
