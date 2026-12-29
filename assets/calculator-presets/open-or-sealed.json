@@ -5234,15 +5234,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Booster Bundle (2023) sealed",
@@ -5269,15 +5269,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Booster Pack (2023) sealed",
@@ -5304,15 +5304,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Regidrago V Collection sealed",
@@ -5339,15 +5339,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Regieleki V Collection sealed",
@@ -5374,15 +5374,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Mini Tin [Bede] sealed",
@@ -5409,15 +5409,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Pin Collection Rillaboom sealed",
@@ -5444,15 +5444,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Elite Trainer Box Plus (2023) sealed",
@@ -5479,15 +5479,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Shiny Zacian Premium Figure Collection Box sealed",
@@ -5514,15 +5514,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Shiny Zamazenta Premium Figure Collection Box sealed",
@@ -5549,15 +5549,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Morpeko V-Union Premium Playmat Collection Box (2022) sealed",
@@ -5584,15 +5584,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Pikachu VMax Special Collection (2023) sealed",
@@ -5619,15 +5619,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Lugia V & Unown V Special Collection sealed",
@@ -5654,15 +5654,15 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "Study: specific Galarian Gallery Gold Secret Rare (Giratina VSTAR #GG69) about 1 in 372 packs (0.27%); any Gold Secret Rare about 1 in 93 packs. TCGplayer opened more than 2,500 packs.",
-    "specific_chase_odds": "1 in 372 packs",
-    "per_pack_denominator": 372,
-    "per_pack_specific": 0.00268817,
+    "description": "Study: specific gold Galarian Gallery VSTAR, including Giratina VSTAR, about 1 in 600 packs. TCGplayer opened more than 1,900 packs.",
+    "specific_chase_odds": "1 in 600 packs",
+    "per_pack_denominator": 600,
+    "per_pack_specific": 0.0016666666666666668,
     "odds_basis": "study",
     "source": {
-     "name": "TCGplayer, Crown Zenith Pull Rates",
-     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/59a8d8d6-9c25-445e-9688-06584a70a08d/",
-     "checked": "2026-12-29"
+     "name": "TCGplayer pull-rate study",
+     "url": "https://www.tcgplayer.com/content/article/Pok%C3%A9mon-TCG-Crown-Zenith-Pull-Rates/56af3032-cb34-4da1-92fb-9cf206d10c0f/",
+     "checked": "2026-12-28"
     }
    },
    "ebay_query": "Pokemon Crown Zenith Galarian Articuno Tin (2023) sealed",
