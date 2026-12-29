@@ -91,16 +91,31 @@
     });
   }
 
+  function presetCompleteness(p) {
+    var hasS = typeof p.sealed_price_usd === "number" && isFinite(p.sealed_price_usd);
+    var hasC = Boolean(p.top_chase && typeof p.top_chase.value_usd === "number" && isFinite(p.top_chase.value_usd));
+    var hasO = Boolean(p.pull_odds && ((p.pull_odds.per_pack_denominator > 0) || (p.pull_odds.per_pack_specific > 0) || (p.pull_odds.per_pack > 0)));
+    var hasP = typeof p.packs === "number" && p.packs > 0;
+    if (hasS && hasC && hasO && hasP) return 4;
+    if (hasS && hasC && hasO) return 3;
+    if (hasS && (hasC || hasO)) return 2;
+    if (hasS || hasO) return 1;
+    return 0;
+  }
+
   function filteredPresets() {
     var q = state.q.trim().toLowerCase();
     var terms = q ? q.split(/\s+/) : [];
-    return DATA.presets.filter(function (p) {
+    var out = DATA.presets.filter(function (p) {
       if (state.cat !== "all" && state.cat !== "custom" && p.category !== state.cat) return false;
       if (state.era !== "all" && p.era !== state.era) return false;
       var f = p.format || p.product_type;
       if (state.fmt !== "all" && f !== state.fmt) return false;
       for (var i = 0; i < terms.length; i++) { if (p._q.indexOf(terms[i]) === -1) return false; }
       return true;
+    });
+    return out.sort(function (a, b) {
+      return presetCompleteness(b) - presetCompleteness(a);
     });
   }
 
@@ -121,7 +136,7 @@
     var htmlStr = shown.map(function (p) {
       var on = p.id === state.presetId ? " is-on" : "";
       var pts = getSealedHistory(p);
-      var pk = p.packs ? p.packs + " packs" : "Packs: edit";
+      var pk = p.packs ? p.packs + (p.packs === 1 ? " pack" : " packs") : "Packs: edit";
       return "<button type=\"button\" class=\"preset" + on + "\" data-id=\"" + C.escapeHtml(p.id) + "\">" +
         "<span class=\"pn\">" + C.escapeHtml(p.name) + "</span>" +
         "<span class=\"pe\">" + C.escapeHtml(C.formatTypeLabel(p.format || p.product_type)) + "</span>" +

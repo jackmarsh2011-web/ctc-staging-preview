@@ -29,7 +29,7 @@
 
   rule("(\\d+) of (\\d+) cards", "$2枚中$1枚", "$1 de $2 cartas", "$1 sur $2 cartes");
   rule("(\\d+) of (\\d+) products", "$2商品中$1商品", "$1 de $2 productos", "$1 sur $2 produits");
-  rule("1 packs", "1パック", "1 sobre", "1 booster");
+  rule("1 packs?", "1パック", "1 sobre", "1 booster");
   rule("(\\d+) packs", "$1パック", "$1 sobres", "$1 boosters");
   rule("Show (\\d+) more", "さらに$1件表示", "Mostrar $1 más", "Afficher $1 de plus");
   rule("\\((\\d+) left\\)", "（残り$1件）", "($1 restantes)", "($1 restants)");

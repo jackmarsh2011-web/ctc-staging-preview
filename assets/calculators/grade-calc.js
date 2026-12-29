@@ -111,10 +111,14 @@
     });
   }
 
+  function gradeCompleteness(p) {
+    return (p && p.prices_usd && typeof p.prices_usd.raw === "number" && isFinite(p.prices_usd.raw)) ? 1 : 0;
+  }
+
   function filteredPresets() {
     var q = state.q.trim().toLowerCase();
     var terms = q ? q.split(/\s+/) : [];
-    return DATA.presets.filter(function (p) {
+    var out = DATA.presets.filter(function (p) {
       if (state.cat !== "all" && state.cat !== "custom" && p.category !== state.cat) return false;
       if (state.era !== "all" && p.era !== state.era) return false;
       if (state.ptype !== "all") {
@@ -123,6 +127,9 @@
       }
       for (var i = 0; i < terms.length; i++) { if (p._q.indexOf(terms[i]) === -1) return false; }
       return true;
+    });
+    return out.sort(function (a, b) {
+      return gradeCompleteness(b) - gradeCompleteness(a);
     });
   }
 
