@@ -612,18 +612,7 @@
     "value_usd": 11736.4,
     "price_source": "cardmarket"
    },
-   "pull_odds": {
-    "description": "OP-09 Manga Rare: any Manga Rare about 1 in 48 boxes (1 in 1,152 packs); 5 Manga arts in set; specific chase about 1 in 240 boxes (1 in 5,760 packs) in OPLab's 12-box case simulator model. Bandai does not publish official pull rates.",
-    "specific_chase_odds": "about 1 in 5,760 packs",
-    "per_pack_denominator": 5760,
-    "per_pack_specific": 0.00017361,
-    "odds_basis": "model",
-    "source": {
-     "name": "OPLab pull rates (simulator model, not official; Bandai does not publish pull rates)",
-     "url": "https://oplab.gg/pull-rates",
-     "checked": "2026-12-29"
-    }
-   },
+   "pull_odds": null,
    "ebay_query": "One Piece OP-09 Emperors in the New World booster box english",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-009-op-09-emperors-in-the-new-world-english-booster-box-sticker.webp",
@@ -10928,18 +10917,7 @@
     "value_usd": 11736.4,
     "price_source": "cardmarket"
    },
-   "pull_odds": {
-    "description": "OP-09 Manga Rare: any Manga Rare about 1 in 48 boxes (1 in 1,152 packs); 5 Manga arts in set; specific chase about 1 in 240 boxes (1 in 5,760 packs) in OPLab's 12-box case simulator model. Bandai does not publish official pull rates.",
-    "specific_chase_odds": "about 1 in 5,760 packs",
-    "per_pack_denominator": 5760,
-    "per_pack_specific": 0.00017361,
-    "odds_basis": "model",
-    "source": {
-     "name": "OPLab pull rates (simulator model, not official; Bandai does not publish pull rates)",
-     "url": "https://oplab.gg/pull-rates",
-     "checked": "2026-12-29"
-    }
-   },
+   "pull_odds": null,
    "ebay_query": "One Piece Emperors in the New World Booster Pack, English (2024) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
