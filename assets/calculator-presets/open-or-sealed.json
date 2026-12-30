@@ -1967,7 +1967,18 @@
     "value_usd": 359.87,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 8 Lugia holos in 12 Neo Genesis boxes (432 packs), about 1 in 54 packs. Community estimate with a small sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 54 packs",
+    "per_pack_denominator": 54,
+    "per_pack_specific": 0.01851852,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 19)",
+     "url": "https://www.elitefourum.com/t/39762/19",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Neo Genesis booster pack sealed",
    "product_type": "vintage_booster_pack",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat1-pokemon-vintage-sealed/stickers/C1-55-neo-genesis-booster-pack-sticker.webp",
@@ -2963,12 +2974,23 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each US hobby box contains 2 autographs on average, along with 22 Prizms. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2023-24 Panini Prizm Basketball US hobby box",
+     "url": "/assets/calculator-presets/stickers/spt-basketball-2023-panini-prizm-hobby-box-us-20261230.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2023 Panini Prizm Basketball hobby box sealed",
    "sport": "NBA",
    "product_type": "hobby_box",
    "origin": "existing",
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-basketball-2023-panini-prizm-hobby-box.webp",
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/replacement-2026-12-30/spt-basketball-2023-panini-prizm-hobby-box-us-20261230.webp",
    "price_source": null
   },
   {
@@ -4175,7 +4197,18 @@
     "value_usd": 5336.48,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Aquapolis Crystal card at about 1 in 36 packs. There are 3 Crystal cards; assuming each is equally likely, Crystal Lugia #149/147 is about 1 in 108 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 108 packs",
+    "per_pack_denominator": 108,
+    "per_pack_specific": 0.00925926,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Aquapolis Booster Box (2003) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -4309,7 +4342,18 @@
     "value_usd": 183.05,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "A community tally of The Game Capital's pack openings recorded 28 alternate-art Tyranitar V #155/163 cards in 19,837 Battle Styles packs, about 1 in 708 packs. Community data, not an official rate.",
+    "specific_chase_odds": "about 1 in 708 packs",
+    "per_pack_denominator": 708,
+    "per_pack_specific": 0.00141243,
+    "odds_basis": "study",
+    "source": {
+     "name": "Reddit r/PokemonTCG, Battle Styles pull data (19,837 packs)",
+     "url": "https://www.reddit.com/r/PokemonTCG/comments/mx0gvz/battle_styles_pull_data_after_almost_20000_packs/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Battle Styles Jolteon 3-Pack Blister sealed",
    "product_type": "blister",
    "origin": "batch2",
@@ -4333,7 +4377,18 @@
     "value_usd": 87.62,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 2 cards in this group; assuming each is equally likely, Zekrom #114/114 is about 1 in 72 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 72 packs",
+    "per_pack_denominator": 72,
+    "per_pack_specific": 0.01388889,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Black & White Booster Box (2011) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6387,7 +6442,18 @@
     "value_usd": 897.8,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 10 regular holo Charizard #11/108 cards in 1,080 Evolutions packs, about 1 in 108 packs. The sample is mostly from 2016–2017; later print runs may differ.",
+    "specific_chase_odds": "about 1 in 108 packs",
+    "per_pack_denominator": 108,
+    "per_pack_specific": 0.00925926,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 139)",
+     "url": "https://www.elitefourum.com/t/39762/139",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Evolutions Booster Box (2016) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6411,7 +6477,18 @@
     "value_usd": 897.8,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 10 regular holo Charizard #11/108 cards in 1,080 Evolutions packs, about 1 in 108 packs. The sample is mostly from 2016–2017; later print runs may differ.",
+    "specific_chase_odds": "about 1 in 108 packs",
+    "per_pack_denominator": 108,
+    "per_pack_specific": 0.00925926,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 139)",
+     "url": "https://www.elitefourum.com/t/39762/139",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Evolutions Booster Pack (2016) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -6435,7 +6512,18 @@
     "value_usd": 897.8,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 10 regular holo Charizard #11/108 cards in 1,080 Evolutions packs, about 1 in 108 packs. The sample is mostly from 2016–2017; later print runs may differ.",
+    "specific_chase_odds": "about 1 in 108 packs",
+    "per_pack_denominator": 108,
+    "per_pack_specific": 0.00925926,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 139)",
+     "url": "https://www.elitefourum.com/t/39762/139",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Evolutions Elite Trainer Box [Charizard] (2016) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -6564,7 +6652,18 @@
     "value_usd": 2108.25,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Gold Star in most sets of this era at about 1 in 72 packs. This set has 2 Gold Stars; assuming each is equally likely, Alakazam Gold Star is about 1 in 144 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 144 packs",
+    "per_pack_denominator": 144,
+    "per_pack_specific": 0.00694444,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Crystal Guardians Booster Box (2006) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6752,7 +6851,18 @@
     "value_usd": 4281.12,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Gold Star in most sets of this era at about 1 in 72 packs. This set has 3 Gold Stars; assuming each is equally likely, Mewtwo Gold Star is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Holon Phantoms Booster Box (2006) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -7010,7 +7120,18 @@
     "value_usd": 3286.68,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Gold Star in most sets of this era at about 1 in 72 packs. This set has 3 Gold Stars; assuming each is equally likely, Entei Gold Star is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Unseen Forces Booster Box (2005) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -7187,7 +7308,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Booster Pack (2016) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -7211,7 +7343,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Elite Trainer Box sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -7235,7 +7378,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Mew Mythical Collection Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7259,7 +7413,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Blastoise EX: Red And Blue Collection sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7283,7 +7448,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Charizard EX: Red And Blue Collection sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7307,7 +7483,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Pikachu EX: Red and Blue Collection sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7331,7 +7518,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Venusaur EX: Red And Blue Collection (2016) sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7355,7 +7553,18 @@
     "value_usd": 123.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 686 Generations packs recorded 208 Radiant Collection ultra rares across 7 cards, which appear equally often on the known printing sheet. That gives about 1 in 23 packs for full-art Flareon EX #RC28/RC32. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 23 packs",
+    "per_pack_denominator": 23,
+    "per_pack_specific": 0.04347826,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 134)",
+     "url": "https://www.elitefourum.com/t/39762/134",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Generations Super-Premium Collection Box: Mew And Mewtwo sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -7414,7 +7623,18 @@
     "value_usd": 369.43,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 11 Gym Challenge box openings (396 packs) recorded 133 holos. Splitting these equally among the set's 20 holos gives about 1 in 60 packs for Blaine's Charizard. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 60 packs",
+    "per_pack_denominator": 60,
+    "per_pack_specific": 0.01666667,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 18)",
+     "url": "https://www.elitefourum.com/t/39762/18",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Gym Challenge Booster Box (2000) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -7438,7 +7658,18 @@
     "value_usd": 369.43,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 11 Gym Challenge box openings (396 packs) recorded 133 holos. Splitting these equally among the set's 20 holos gives about 1 in 60 packs for Blaine's Charizard. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 60 packs",
+    "per_pack_denominator": 60,
+    "per_pack_specific": 0.01666667,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 18)",
+     "url": "https://www.elitefourum.com/t/39762/18",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Gym Challenge Booster Pack (2000) sealed",
    "product_type": "vintage_booster_pack",
    "origin": "batch2",
@@ -7462,7 +7693,18 @@
     "value_usd": 247.58,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 9 Gym Heroes box openings (324 packs) recorded 106 holos. Splitting these equally among the set's 19 holos gives about 1 in 58 packs for Sabrina's Gengar. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 58 packs",
+    "per_pack_denominator": 58,
+    "per_pack_specific": 0.01724138,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 14)",
+     "url": "https://www.elitefourum.com/t/39762/14",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Gym Heroes Booster Box (2000) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -7486,7 +7728,18 @@
     "value_usd": 247.58,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis of 9 Gym Heroes box openings (324 packs) recorded 106 holos. Splitting these equally among the set's 19 holos gives about 1 in 58 packs for Sabrina's Gengar. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 58 packs",
+    "per_pack_denominator": 58,
+    "per_pack_specific": 0.01724138,
+    "odds_basis": "study_pool",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 14)",
+     "url": "https://www.elitefourum.com/t/39762/14",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Gym Heroes Booster Pack (2000) sealed",
    "product_type": "vintage_booster_pack",
    "origin": "batch2",
@@ -8505,7 +8758,18 @@
     "value_usd": 359.87,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 8 Lugia holos in 12 Neo Genesis boxes (432 packs), about 1 in 54 packs. Community estimate with a small sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 54 packs",
+    "per_pack_denominator": 54,
+    "per_pack_specific": 0.01851852,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 19)",
+     "url": "https://www.elitefourum.com/t/39762/19",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Neo Genesis Booster Box (2000) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -9257,7 +9521,18 @@
     "value_usd": 732.49,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 6 full-art Gengar EX cards in 28 Phantom Forces boxes (1,008 packs), about 1 in 168 packs. Community estimate with a small number of pulls, not an official rate.",
+    "specific_chase_odds": "about 1 in 168 packs",
+    "per_pack_denominator": 168,
+    "per_pack_specific": 0.00595238,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 125)",
+     "url": "https://www.elitefourum.com/t/39762/125",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Phantom Forces Booster Pack (2014) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9351,7 +9626,18 @@
     "value_usd": 809.91,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Secret Rare in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, Charizard #136/135 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Plasma Storm Booster Box (2013) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -9410,7 +9696,18 @@
     "value_usd": 809.91,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Secret Rare in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, Charizard #136/135 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Plasma Storm Elite Trainer Box (2013) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -9506,7 +9803,18 @@
     "value_usd": 185.68,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "An Elite Fourum analysis recorded 14 Charizard G LV.X cards in 28 Supreme Victors boxes (1,008 packs), about 1 in 72 packs. Community estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 72 packs",
+    "per_pack_denominator": 72,
+    "per_pack_specific": 0.01388889,
+    "odds_basis": "study",
+    "source": {
+     "name": "Elite Fourum, English Pokémon card rarity guide (post 81)",
+     "url": "https://www.elitefourum.com/t/39762/81",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Supreme Victors Booster Box (2009) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
