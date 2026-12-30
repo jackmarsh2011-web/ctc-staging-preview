@@ -308,7 +308,7 @@
       el("g-tags").innerHTML = "<span class=\"mini-tag\">Custom</span>";
       el("g-name").textContent = "Custom card calculation";
       el("g-source").textContent = "Enter your own raw, Grade 8, Grade 9 and Grade 10 values below.";
-      el("g-caveat").classList.add("is-hidden"); return;
+      el("g-caveat").classList.add("is-hidden"); if (window.CTCCalcDetails) window.CTCCalcDetails.render("grade", null); return;
     }
     if (p.sticker) {
       box.classList.remove("no-sticker");
@@ -328,6 +328,7 @@
     if (below) cav = cav ? (cav + " " + below) : below;
     if (cav) { el("g-caveat").classList.remove("is-hidden"); el("g-caveat-text").innerHTML = "<b>Data note:</b> " + C.escapeHtml(cav); }
     else { el("g-caveat").classList.add("is-hidden"); }
+    if (window.CTCCalcDetails) window.CTCCalcDetails.render("grade", p); /* jack-pack-grade */
   }
 
   function syncInputsFromState() {

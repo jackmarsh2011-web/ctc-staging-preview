@@ -246,7 +246,26 @@
     state.oddsIn = (p.pull_odds && p.pull_odds.per_pack_denominator) ? p.pull_odds.per_pack_denominator : ((p.pull_odds && (p.pull_odds.per_pack_specific || p.pull_odds.per_pack) > 0) ? Math.round(1 / (p.pull_odds.per_pack_specific || p.pull_odds.per_pack)) : null);
     state.otherUsd = null;
     state.cagrPct = null;
+    state.alternateChase = false; /* jack-pack-reset */
     syncInputsFromState(); renderLoadedCard(p); renderPresets(); recalc();
+  }
+
+  function renderJackDetails(p) { /* jack-pack-render */
+    if (!window.CTCCalcDetails) return;
+    window.CTCCalcDetails.render("sealed", state.cat === "custom" ? null : p, {
+      alternate: !!state.alternateChase,
+      choose: function (useAlternate) {
+        var current = currentPreset();
+        if (!current || !current.alternate_chase) return;
+        state.alternateChase = useAlternate;
+        var chase = useAlternate ? current.alternate_chase : (current.top_chase || {});
+        var odds = useAlternate ? current.alternate_chase.pull_odds : current.pull_odds;
+        state.chaseName = chase.name || "Top chase card";
+        state.chaseUsd = typeof chase.value_usd === "number" ? chase.value_usd : null;
+        state.oddsIn = odds && odds.per_pack_denominator ? odds.per_pack_denominator : null;
+        syncInputsFromState(); renderLoadedCard(current); recalc();
+      }
+    });
   }
 
   function renderLoadedCard(p) {
@@ -257,7 +276,7 @@
       el("s-name").textContent = "Custom sealed product";
       el("s-source").textContent = "Enter sealed price, pack count, chase value and pull odds below.";
       el("s-caveat").classList.add("is-hidden"); el("s-odds-note").textContent = "";
-      el("btn-past-trend").disabled = true; el("btn-past-trend").classList.add("is-hidden"); if (el("s-trend-note")) el("s-trend-note").classList.add("is-hidden"); return;
+      renderJackDetails(null); el("btn-past-trend").disabled = true; el("btn-past-trend").classList.add("is-hidden"); if (el("s-trend-note")) el("s-trend-note").classList.add("is-hidden"); return;
     }
     if (p.sticker) {
       box.classList.remove("no-sticker");
@@ -275,11 +294,13 @@
     var cav = p.review_flag || p.caveat || "";
     if (cav) { el("s-caveat").classList.remove("is-hidden"); el("s-caveat-text").innerHTML = "<b>Data note:</b> " + C.escapeHtml(cav); }
     else { el("s-caveat").classList.add("is-hidden"); }
-    var oddsNote = (p.pull_odds && (p.pull_odds.description || p.pull_odds.note)) ? (p.pull_odds.description || p.pull_odds.note) : ((p.top_chase && p.top_chase.note) || p.top_chase_note || "Pull odds and chase values can be edited to match your set.");
+    var shownOdds = (state.alternateChase && p.alternate_chase) ? p.alternate_chase.pull_odds : p.pull_odds; /* jack-pack-odds */
+    var oddsNote = (shownOdds && (shownOdds.description || shownOdds.note)) ? (shownOdds.description || shownOdds.note) : ((p.top_chase && p.top_chase.note) || p.top_chase_note || "Pull odds and chase values can be edited to match your set.");
     var basis = p.pull_odds && p.pull_odds.odds_basis;
     if (basis === "study") oddsNote = "Odds source: study. " + oddsNote;
     else if (basis === "official") oddsNote = "Odds source: official. " + oddsNote;
     el("s-odds-note").textContent = oddsNote;
+    renderJackDetails(p);
     var past = computePastCagr(p);
     el("btn-past-trend").disabled = !past;
     el("btn-past-trend").classList.toggle("is-hidden", !past);

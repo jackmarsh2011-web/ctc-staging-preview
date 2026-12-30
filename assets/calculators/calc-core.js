@@ -254,7 +254,7 @@
       (data.presets || []).forEach(function (p) {
         var st = smap[p.id];
         if (st && st.url) p.sticker = root + st.url;
-        p._q = [p.name, p.id, p.category, p.era, p.format, p.product_type, p.sport].filter(Boolean).join(" ").toLowerCase();
+        p._q = [p.name, p.id, p.category, p.era, p.format, p.product_type, p.sport, p.product_note && p.product_note.name ? Object.keys(p.product_note.name).map(function (k) { return p.product_note.name[k]; }).join(" ") : ""].filter(Boolean).join(" ").toLowerCase(); /* jack-pack-search */
       });
       return data;
     });

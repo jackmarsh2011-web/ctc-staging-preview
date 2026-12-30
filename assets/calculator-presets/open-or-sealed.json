@@ -493,7 +493,7 @@
    "category": "one_piece",
    "era": "vintage",
    "format": "booster_box",
-   "name": "One Piece OP-01 Romance Dawn booster box, English White Bottom (24 packs, Dec 2022)",
+   "name": "One Piece OP-01 Romance Dawn booster box, English White Bottom (Wave 2, reprint)",
    "packs": 24,
    "sealed_price_usd": 1217.46,
    "msrp": null,
@@ -503,16 +503,39 @@
     "price_source": "cardmarket"
    },
    "pull_odds": {
-    "description": "OP-01 Manga Rare: any Manga Rare about 1 in 48 boxes (1 in 1,152 packs); specific chase about 1 in 48 boxes (1 in 1,152 packs) in OPLab's 12-box case simulator model. Bandai does not publish official pull rates.",
-    "specific_chase_odds": "about 1 in 1,152 packs",
-    "per_pack_denominator": 1152,
-    "per_pack_specific": 0.00086806,
-    "odds_basis": "model",
+    "description": "Community estimate: Shanks (OP01-120) Manga Rare, about 1 in 37–48 English boxes. Bandai does not publish official pull rates. The calculation uses the midpoint of this range, 1 in 1,020 packs.",
+    "specific_chase_odds": "community estimate, about 1 in 37–48 boxes",
+    "per_pack_denominator": 1020,
+    "per_pack_specific": 0.00098039,
+    "odds_basis": "community",
+    "box_range": [
+     37,
+     48
+    ],
+    "confidence": "very low",
     "source": {
-     "name": "OPLab pull rates (simulator model, not official; Bandai does not publish pull rates)",
-     "url": "https://oplab.gg/pull-rates",
-     "checked": "2026-12-29"
-    }
+     "name": "Community estimates: WorthRipping, OnePiece Terminal, TCGTrading, TCGKing",
+     "url": "https://worthripping.com/onepiece/pull-rates/",
+     "checked": "2026-12-30"
+    },
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/pull-rates/"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/OP01"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/op01/box-ev"
+     },
+     {
+      "name": "TCGKing",
+      "url": "https://tcgking.it/blogs/collecting/top-10-chase-cards-in-op01-romance-dawn-one-piece-tcg"
+     }
+    ]
    },
    "cross_check": {
     "name": "OPBoxIndex",
@@ -523,7 +546,97 @@
    "product_type": "booster_box",
    "origin": "existing",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-replacements-2026-12-28/approved/op-op01-booster-box-white-bottom.webp",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 12,
+   "community_odds": {
+    "packs": 24,
+    "cards": 12,
+    "release": "2022-12-02",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "7"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "0.3–0.7"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "0.8–1.3"
+     },
+     "leader": {
+      "kind": "every",
+      "value": "3"
+     },
+     "manga": {
+      "kind": "every",
+      "value": "37–48"
+     }
+    },
+    "code": "OP01",
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/pull-rates/"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/OP01"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/op01/box-ev"
+     },
+     {
+      "name": "TCGKing",
+      "url": "https://tcgking.it/blogs/collecting/top-10-chase-cards-in-op01-romance-dawn-one-piece-tcg"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Community confidence is low or mixed, especially for manga cards.",
+     "ja": "コミュニティ推定の信頼度は低いか、項目によって異なります。特に漫画柄カードは不確かです。",
+     "es": "La fiabilidad de estas estimaciones es baja o desigual, sobre todo para las cartas de manga.",
+     "fr": "La fiabilité de ces estimations est faible ou variable, surtout pour les cartes manga."
+    },
+    "note": {
+     "en": "The range for any alternate-art Leader is about 1 in 3 boxes across 8 alternate-art Leaders; it is not the odds of one specific Leader.",
+     "ja": "パラレルリーダーは約3ボックスに1枚ですが、8種類のパラレルリーダー全体の値です。特定のリーダーの封入率ではありません。",
+     "es": "La estimación de aproximadamente 1 cada 3 cajas corresponde a cualquiera de los 8 líderes de arte alternativo, no a un líder concreto.",
+     "fr": "L’estimation d’environ 1 boîte sur 3 concerne n’importe lequel des 8 leaders en illustration alternative, et non un leader précis."
+    }
+   },
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ],
+    "name": {
+     "en": "One Piece OP-01 Romance Dawn booster box, English White Bottom (Wave 2, reprint)",
+     "ja": "One Piece OP-01 ROMANCE DAWN ブースターボックス（英語版・ホワイトボトム、Wave 2 再版）",
+     "es": "Caja de sobres One Piece OP-01 Romance Dawn, inglés, fondo blanco (Wave 2, reedición)",
+     "fr": "Display One Piece OP-01 Romance Dawn, anglais, fond blanc (Wave 2, réimpression)"
+    }
+   }
   },
   {
    "id": "op-op01-booster-pack",
@@ -1298,7 +1411,7 @@
    "category": "one_piece",
    "era": "vintage",
    "format": "booster_box",
-   "name": "One Piece Romance Dawn booster box, Blue Bottom, English",
+   "name": "One Piece OP-01 Romance Dawn booster box, English Blue Bottom (Wave 1, first print)",
    "packs": 24,
    "sealed_price_usd": 3341.37,
    "msrp": null,
@@ -1316,8 +1429,139 @@
     "checked": "2026-12-28",
     "note": "English and Japanese One Piece booster boxes are documented as 24 packs per box."
    },
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-romance-dawn-booster-box-blue-bottom.webp",
-   "price_source": "cardmarket"
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/jack-pack-20261230/op-romance-dawn-booster-box-blue-bottom-c2-jack-20261230.webp",
+   "price_source": "cardmarket",
+   "cards_per_pack": 12,
+   "community_odds": {
+    "packs": 24,
+    "cards": 12,
+    "release": "2022-12-02",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "7"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "0.3–0.7"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "0.8–1.3"
+     },
+     "leader": {
+      "kind": "every",
+      "value": "3"
+     },
+     "manga": {
+      "kind": "every",
+      "value": "37–48"
+     }
+    },
+    "code": "OP01",
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/pull-rates/"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/OP01"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/op01/box-ev"
+     },
+     {
+      "name": "TCGKing",
+      "url": "https://tcgking.it/blogs/collecting/top-10-chase-cards-in-op01-romance-dawn-one-piece-tcg"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Community confidence is low or mixed, especially for manga cards.",
+     "ja": "コミュニティ推定の信頼度は低いか、項目によって異なります。特に漫画柄カードは不確かです。",
+     "es": "La fiabilidad de estas estimaciones es baja o desigual, sobre todo para las cartas de manga.",
+     "fr": "La fiabilité de ces estimations est faible ou variable, surtout pour les cartes manga."
+    },
+    "note": {
+     "en": "The range for any alternate-art Leader is about 1 in 3 boxes across 8 alternate-art Leaders; it is not the odds of one specific Leader.",
+     "ja": "パラレルリーダーは約3ボックスに1枚ですが、8種類のパラレルリーダー全体の値です。特定のリーダーの封入率ではありません。",
+     "es": "La estimación de aproximadamente 1 cada 3 cajas corresponde a cualquiera de los 8 líderes de arte alternativo, no a un líder concreto.",
+     "fr": "L’estimation d’environ 1 boîte sur 3 concerne n’importe lequel des 8 leaders en illustration alternative, et non un leader précis."
+    }
+   },
+   "alternate_chase": {
+    "grade_id": "op-romance-dawn-shanks-manga-alternate-art-op01-120",
+    "name": "Shanks (OP01-120) Manga Rare, raw",
+    "value_usd": 3954.56,
+    "price_source": "cardmarket",
+    "pull_odds": {
+     "description": "Community estimate: Shanks (OP01-120) Manga Rare, about 1 in 37–48 English boxes. Bandai does not publish official pull rates. The calculation uses the midpoint of this range, 1 in 1,020 packs.",
+     "specific_chase_odds": "community estimate, about 1 in 37–48 boxes",
+     "per_pack_denominator": 1020,
+     "per_pack_specific": 0.00098039,
+     "odds_basis": "community",
+     "box_range": [
+      37,
+      48
+     ],
+     "confidence": "very low",
+     "source": {
+      "name": "Community estimates: WorthRipping, OnePiece Terminal, TCGTrading, TCGKing",
+      "url": "https://worthripping.com/onepiece/pull-rates/",
+      "checked": "2026-12-30"
+     },
+     "sources": [
+      {
+       "name": "WorthRipping",
+       "url": "https://worthripping.com/onepiece/pull-rates/"
+      },
+      {
+       "name": "OnePiece Terminal",
+       "url": "https://onepiece.app/set/OP01"
+      },
+      {
+       "name": "TCGTrading",
+       "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/op01/box-ev"
+      },
+      {
+       "name": "TCGKing",
+       "url": "https://tcgking.it/blogs/collecting/top-10-chase-cards-in-op01-romance-dawn-one-piece-tcg"
+      }
+     ]
+    }
+   },
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ],
+    "name": {
+     "en": "One Piece OP-01 Romance Dawn booster box, English Blue Bottom (Wave 1, first print)",
+     "ja": "One Piece OP-01 ROMANCE DAWN ブースターボックス（英語版・ブルーボトム、Wave 1 初版）",
+     "es": "Caja de sobres One Piece OP-01 Romance Dawn, inglés, fondo azul (Wave 1, primera impresión)",
+     "fr": "Display One Piece OP-01 Romance Dawn, anglais, fond bleu (Wave 1, premier tirage)"
+    }
+   }
   },
   {
    "id": "op-royal-blood-booster-box",
@@ -2969,20 +3213,20 @@
    "category": "sports",
    "era": "modern",
    "format": "hobby_box",
-   "name": "2023 Panini Prizm Basketball hobby box",
+   "name": "2023-24 Panini Prizm Basketball US hobby box",
    "packs": 12,
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
    "pull_odds": {
-    "description": "According to the packaging, each US hobby box contains 2 autographs on average, along with 22 Prizms. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "description": "According to the packaging, each US hobby box contains 12 packs of 12 cards (144 cards), with 2 autographs and 22 Prizms on average, plus 10 inserts. Two autographs per box averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
     "specific_chase_odds": "about 1 in 6 packs (autograph)",
     "per_pack_denominator": 6,
     "per_pack_specific": 0.16666667,
     "odds_basis": "official",
     "source": {
      "name": "Panini packaging, 2023-24 Panini Prizm Basketball US hobby box",
-     "url": "/assets/calculator-presets/stickers/spt-basketball-2023-panini-prizm-hobby-box-us-20261230.webp",
+     "url": "https://www.checklistinsider.com/2023-24-panini-prizm-basketball",
      "checked": "2026-12-30"
     }
    },
@@ -2990,8 +3234,39 @@
    "sport": "NBA",
    "product_type": "hobby_box",
    "origin": "existing",
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/replacement-2026-12-30/spt-basketball-2023-panini-prizm-hobby-box-us-20261230.webp",
-   "price_source": null
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/jack-pack-20261230/spt-basketball-2023-panini-prizm-hobby-box-c1-jack-20261230.webp",
+   "price_source": null,
+   "cards_per_pack": 12,
+   "product_note": {
+    "title": {
+     "en": "Box contents",
+     "ja": "ボックスの内容",
+     "es": "Contenido de la caja",
+     "fr": "Contenu de la boîte"
+    },
+    "text": {
+     "en": "US hobby box: 12 packs × 12 cards = 144 cards. On average, each box contains 2 autographs, 22 Prizms and 10 inserts. The international hobby box is different (5 cards per pack).",
+     "ja": "米国版ホビーボックス：12パック×12枚＝144枚。1ボックスに平均でサインカード2枚、Prizmカード22枚、インサートカード10枚が入ります。国際版ホビーボックス（1パック5枚）とは別の商品です。",
+     "es": "Caja hobby de EE. UU.: 12 sobres × 12 cartas = 144 cartas. De media, cada caja contiene 2 autógrafos, 22 Prizms y 10 inserts. La caja hobby internacional es diferente (5 cartas por sobre).",
+     "fr": "Boîte hobby américaine : 12 boosters × 12 cartes = 144 cartes. En moyenne, chaque boîte contient 2 autographes, 22 Prizms et 10 inserts. La boîte hobby internationale est différente (5 cartes par booster)."
+    },
+    "sources": [
+     {
+      "name": "Checklist Insider",
+      "url": "https://www.checklistinsider.com/2023-24-panini-prizm-basketball"
+     },
+     {
+      "name": "Midwest Cards",
+      "url": "https://www.midwestcards.com/products/2023-24-panini-prizm-nba-trading-cards-hobby-box"
+     }
+    ],
+    "name": {
+     "en": "2023-24 Panini Prizm Basketball US hobby box",
+     "ja": "2023-24 Panini Prizm Basketball 米国版ホビーボックス",
+     "es": "Caja hobby de EE. UU. 2023-24 Panini Prizm Basketball",
+     "fr": "Boîte hobby américaine 2023-24 Panini Prizm Basketball"
+    }
+   }
   },
   {
    "id": "spt-basketball-2023-panini-prizm-mega-box",
@@ -3099,7 +3374,7 @@
    "sport": "NBA",
    "product_type": "mega_box",
    "origin": "existing",
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-basketball-2025-topps-chrome-mega-box.webp",
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/jack-pack-20261230/spt-basketball-2025-topps-chrome-mega-box-c5-jack-20261230.webp",
    "price_source": null
   },
   {
@@ -3212,7 +3487,7 @@
    "sport": "NFL",
    "product_type": "mega_box",
    "origin": "existing",
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-football-2025-topps-chrome-mega-box.webp",
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/jack-pack-20261230/spt-football-2025-topps-chrome-mega-box-c6-jack-20261230.webp",
    "price_source": null
   },
   {
@@ -3242,8 +3517,28 @@
    "sport": "F1",
    "product_type": "blaster_box",
    "origin": "existing",
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/spt-f1-2024-topps-chrome-formula-1-blaster-box.webp",
-   "price_source": null
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/jack-pack-20261230/spt-f1-2024-topps-chrome-formula-1-blaster-box-c3-jack-20261230.webp",
+   "price_source": null,
+   "product_note": {
+    "title": {
+     "en": "Box contents",
+     "ja": "ボックスの内容",
+     "es": "Contenido de la caja",
+     "fr": "Contenu de la boîte"
+    },
+    "text": {
+     "en": "The packaging advertises 4 exclusive Sepia Refractors in this blaster box.",
+     "ja": "パッケージによると、このブラスターボックスには限定のSepia Refractorカードが4枚入ります。",
+     "es": "Según el embalaje, esta caja blaster contiene 4 Sepia Refractors exclusivos.",
+     "fr": "Selon l’emballage, cette boîte blaster contient 4 Sepia Refractors exclusifs."
+    },
+    "sources": [
+     {
+      "name": "SCHK Store (packaging)",
+      "url": "https://www.schkstore.com/products/2024-topps-chrome-f1-vaule-box"
+     }
+    ]
+   }
   },
   {
    "id": "spt-soccer-2025-panini-prizm-fifa-blaster-box",
@@ -3261,8 +3556,29 @@
    "sport": "Football/Soccer",
    "product_type": "blaster_box",
    "origin": "existing",
-   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/approved/spt-soccer-2025-panini-prizm-fifa-blaster-box.webp",
-   "price_source": null
+   "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/jack-pack-20261230/spt-soccer-2025-panini-prizm-fifa-blaster-box-c4-jack-20261230.webp",
+   "price_source": null,
+   "cards_per_pack": 4,
+   "product_note": {
+    "title": {
+     "en": "Box contents",
+     "ja": "ボックスの内容",
+     "es": "Contenido de la caja",
+     "fr": "Contenu de la boîte"
+    },
+    "text": {
+     "en": "2025 Panini Prizm FIFA Club World Cup blaster: 6 packs × 4 cards = 24 cards. Enter your own prices and pull odds to compare opening it with keeping it sealed.",
+     "ja": "2025 Panini Prizm FIFA Club World Cup ブラスター：6パック×4枚＝24枚。開封と未開封での保管を比較するには、価格と封入率を入力してください。",
+     "es": "Blaster 2025 Panini Prizm FIFA Club World Cup: 6 sobres × 4 cartas = 24 cartas. Introduce tus propios precios y probabilidades para comparar abrirla con conservarla sellada.",
+     "fr": "Blaster 2025 Panini Prizm FIFA Club World Cup : 6 boosters × 4 cartes = 24 cartes. Saisissez vos prix et probabilités pour comparer l’ouverture et la conservation sous scellés."
+    },
+    "sources": [
+     {
+      "name": "WaxStat",
+      "url": "https://www.waxstat.com/boxes/2025-panini-prizm-fifa-club-world-cup-soccer-blaster-box"
+     }
+    ]
+   }
   },
   {
    "id": "pkm-scarlet-and-violet-151-binder-collection",
@@ -11491,11 +11807,114 @@
     "value_usd": 3969.44,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community estimate: Monkey D. Luffy (EB02-061) Manga Rare, about 1 in 40–70 English boxes. Bandai does not publish official pull rates. The calculation uses the midpoint of this range, 1 in 1,320 packs.",
+    "specific_chase_odds": "community estimate, about 1 in 40–70 boxes",
+    "per_pack_denominator": 1320,
+    "per_pack_specific": 0.00075758,
+    "odds_basis": "community",
+    "box_range": [
+     40,
+     70
+    ],
+    "confidence": "very low",
+    "source": {
+     "name": "Community estimates: WorthRipping, OnePiece Terminal, OPMT, Assetra",
+     "url": "https://worthripping.com/onepiece/eb-02/",
+     "checked": "2026-12-30"
+    },
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/eb-02/"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/EB02"
+     },
+     {
+      "name": "OPMT",
+      "url": "https://opmt.cards/blog/one-piece-booster-box-expected-value"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/sets/one-piece-eb02-extra-booster-anime-25th-collection?variety=alternate-art"
+     }
+    ]
+   },
    "ebay_query": "One Piece Extra Booster Anime 25th Collection Booster Box, English (2025) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 12,
+   "community_odds": {
+    "packs": 24,
+    "cards": 12,
+    "release": "2025-05-09",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "6–7"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "0.25–0.6"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "1.3–2"
+     },
+     "leader": {
+      "kind": "text",
+      "text": {
+       "en": "Not enough data",
+       "ja": "データ不足",
+       "es": "Datos insuficientes",
+       "fr": "Données insuffisantes"
+      }
+     },
+     "sp": {
+      "kind": "every",
+      "value": "4–12"
+     },
+     "manga": {
+      "kind": "every",
+      "value": "40–70"
+     }
+    },
+    "code": "EB02",
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/eb-02/"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/EB02"
+     },
+     {
+      "name": "OPMT",
+      "url": "https://opmt.cards/blog/one-piece-booster-box-expected-value"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/sets/one-piece-eb02-extra-booster-anime-25th-collection?variety=alternate-art"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Community confidence is low or mixed, especially for manga cards.",
+     "ja": "コミュニティ推定の信頼度は低いか、項目によって異なります。特に漫画柄カードは不確かです。",
+     "es": "La fiabilidad de estas estimaciones es baja o desigual, sobre todo para las cartas de manga.",
+     "fr": "La fiabilité de ces estimations est faible ou variable, surtout pour les cartes manga."
+    },
+    "note": {
+     "en": "Sources disagree widely on the alternate-art Luffy Leader, so no figure is shown for that card.",
+     "ja": "ルフィのパラレルリーダーは情報源によって推定値が大きく異なるため、数値を掲載していません。",
+     "es": "Las fuentes difieren mucho sobre el líder Luffy de arte alternativo, por lo que no se muestra una cifra para esa carta.",
+     "fr": "Les sources divergent fortement sur le leader Luffy en illustration alternative ; aucun chiffre n’est donc indiqué pour cette carte."
+    }
+   }
   },
   {
    "id": "op-awakening-of-the-new-era-booster-pack",
@@ -11654,11 +12073,107 @@
     "value_usd": 3861.95,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community estimate: Tony Tony Chopper (EB01-006) Manga Rare, about 1 in 40–72 English boxes. Bandai does not publish official pull rates. The calculation uses the midpoint of this range, 1 in 1,344 packs.",
+    "specific_chase_odds": "community estimate, about 1 in 40–72 boxes",
+    "per_pack_denominator": 1344,
+    "per_pack_specific": 0.00074405,
+    "odds_basis": "community",
+    "box_range": [
+     40,
+     72
+    ],
+    "confidence": "very low",
+    "source": {
+     "name": "Community estimates: WorthRipping, FlexTCG, TCGTrading, FoilKraken, OnePiece Terminal",
+     "url": "https://worthripping.com/onepiece/pull-rates/",
+     "checked": "2026-12-30"
+    },
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/pull-rates/"
+     },
+     {
+      "name": "FlexTCG",
+      "url": "https://flextcg.app/pull-rates/op-EB01"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/eb01/box-ev"
+     },
+     {
+      "name": "FoilKraken",
+      "url": "https://foilkraken.com/one-piece/pull-rates"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/EB01"
+     }
+    ]
+   },
    "ebay_query": "One Piece Extra Booster Memorial Collection Sealed Booster Box, English (2024) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 12,
+   "community_odds": {
+    "packs": 24,
+    "cards": 12,
+    "release": "2024-05-03",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "7–10"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "0.25–0.75"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "1.3–2.5"
+     },
+     "leader": {
+      "kind": "box",
+      "value": "0.3–0.7"
+     },
+     "manga": {
+      "kind": "every",
+      "value": "40–72"
+     }
+    },
+    "code": "EB01",
+    "sources": [
+     {
+      "name": "WorthRipping",
+      "url": "https://worthripping.com/onepiece/pull-rates/"
+     },
+     {
+      "name": "FlexTCG",
+      "url": "https://flextcg.app/pull-rates/op-EB01"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/eb01/box-ev"
+     },
+     {
+      "name": "FoilKraken",
+      "url": "https://foilkraken.com/one-piece/pull-rates"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/EB01"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Community confidence is low or mixed, especially for manga cards.",
+     "ja": "コミュニティ推定の信頼度は低いか、項目によって異なります。特に漫画柄カードは不確かです。",
+     "es": "La fiabilidad de estas estimaciones es baja o desigual, sobre todo para las cartas de manga.",
+     "fr": "La fiabilité de ces estimations est faible ou variable, surtout pour les cartes manga."
+    }
+   }
   },
   {
    "id": "op-premium-booster-premium-booster-display-prb01",
@@ -11670,7 +12185,7 @@
    "year": 2024,
    "set": "Premium Booster",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-033-prb-01-one-piece-card-the-best-english-booster-box-sticker.webp",
-   "packs": 10,
+   "packs": 20,
    "sealed_price_usd": 567.53,
    "msrp": null,
    "top_chase": {
@@ -11682,7 +12197,78 @@
    "ebay_query": "One Piece Premium Booster Premium Booster Display [PRB01], English (2024) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 10,
+   "community_odds": {
+    "packs": 20,
+    "cards": 10,
+    "release": "2024-11-08",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "19"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "1.8–2"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "2"
+     },
+     "manga": {
+      "kind": "text",
+      "text": {
+       "en": "Estimates conflict too much to give a figure",
+       "ja": "推定値の差が大きく、数値は掲載していません",
+       "es": "Las estimaciones difieren demasiado para dar una cifra",
+       "fr": "Les estimations divergent trop pour donner un chiffre"
+      }
+     },
+     "gold": {
+      "kind": "text",
+      "text": {
+       "en": "about 2 per case",
+       "ja": "1カートンあたり約2枚",
+       "es": "unas 2 por case",
+       "fr": "environ 2 par carton"
+      }
+     }
+    },
+    "code": "PRB01",
+    "sources": [
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/prb01/box-ev"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/PRB01"
+     },
+     {
+      "name": "PRB-01 case-opening tally",
+      "url": "https://youtubetotranscript.com/transcript?v=tIrk4CHaHxI"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Confidence is moderate for the more common cards and very low for manga-style cards.",
+     "ja": "比較的出やすいカードの信頼度は中程度ですが、漫画柄カードの信頼度は非常に低いです。",
+     "es": "La fiabilidad es moderada para las cartas más comunes y muy baja para las cartas de estilo manga.",
+     "fr": "La fiabilité est moyenne pour les cartes les plus courantes et très faible pour les cartes de style manga."
+    },
+    "note": {
+     "en": "God pack estimates vary widely, so no god pack rate is shown.",
+     "ja": "ゴッドパックの推定値には大きなばらつきがあるため、封入率を掲載していません。",
+     "es": "Las estimaciones sobre los sobres «god pack» varían mucho, por lo que no se muestra una frecuencia.",
+     "fr": "Les estimations concernant les « god packs » varient fortement ; aucune fréquence n’est donc indiquée."
+    }
+   },
+   "packs_source": {
+    "url": "https://en.destocktcg.fr/product/one-piece-cg-prb01-the-best-boite-de-20-premium-boosters-en-653",
+    "checked": "2026-12-30",
+    "note": "English Premium Booster box: 20 packs, 10 cards per pack."
+   }
   },
   {
    "id": "op-premium-booster-2-booster-box",
@@ -11694,7 +12280,7 @@
    "year": 2025,
    "set": "Premium Booster 2",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat3-onepiece-sealed/sticker/C3-034-prb-02-one-piece-card-the-best-vol-2-english-booster-box-sticker.webp",
-   "packs": 10,
+   "packs": 20,
    "sealed_price_usd": 238.35,
    "msrp": null,
    "top_chase": {
@@ -11702,11 +12288,111 @@
     "value_usd": 1785.38,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community estimate: Sanji (OP06-119) Manga Rare (PRB-02), about 1 in 67–75 English boxes. Bandai does not publish official pull rates. The calculation uses the midpoint of this range, 1 in 1,420 packs.",
+    "specific_chase_odds": "community estimate, about 1 in 67–75 boxes",
+    "per_pack_denominator": 1420,
+    "per_pack_specific": 0.00070423,
+    "odds_basis": "community",
+    "box_range": [
+     67,
+     75
+    ],
+    "confidence": "very low",
+    "source": {
+     "name": "Community estimates: OnePiece Terminal, TCGTrading",
+     "url": "https://onepiece.app/set/PRB02",
+     "checked": "2026-12-30"
+    },
+    "sources": [
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/PRB02"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/prb02/box-ev"
+     },
+     {
+      "name": "Bandai",
+      "url": "https://en.onepiece-cardgame.com/products/boosters/prb02.php"
+     }
+    ]
+   },
    "ebay_query": "One Piece Premium Booster 2 Booster Box, English (2025) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 10,
+   "community_odds": {
+    "packs": 20,
+    "cards": 10,
+    "release": "2025-10-03",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "20"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "2"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "2–2.1"
+     },
+     "sp": {
+      "kind": "every",
+      "value": "6–10"
+     },
+     "manga": {
+      "kind": "every",
+      "value": "67–75"
+     },
+     "gold": {
+      "kind": "text",
+      "text": {
+       "en": "about 2 per case",
+       "ja": "1カートンあたり約2枚",
+       "es": "unas 2 por case",
+       "fr": "environ 2 par carton"
+      }
+     }
+    },
+    "code": "PRB02",
+    "sources": [
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/PRB02"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/prb02/box-ev"
+     },
+     {
+      "name": "Bandai",
+      "url": "https://en.onepiece-cardgame.com/products/boosters/prb02.php"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Confidence is moderate for the more common cards and very low for manga-style cards.",
+     "ja": "比較的出やすいカードの信頼度は中程度ですが、漫画柄カードの信頼度は非常に低いです。",
+     "es": "La fiabilidad es moderada para las cartas más comunes y muy baja para las cartas de estilo manga.",
+     "fr": "La fiabilité est moyenne pour les cartes les plus courantes et très faible pour les cartes de style manga."
+    },
+    "official": {
+     "en": "Official from Bandai: every PRB-02 pack contains at least one SR card or better.",
+     "ja": "バンダイ公式情報：PRB-02は1パックにSR以上のカードが最低1枚入っています。",
+     "es": "Información oficial de Bandai: cada sobre de PRB-02 contiene al menos una carta SR o superior.",
+     "fr": "Information officielle de Bandai : chaque booster PRB-02 contient au moins une carte SR ou supérieure."
+    }
+   },
+   "packs_source": {
+    "url": "https://en.onepiece-cardgame.com/products/boosters/prb02.php",
+    "checked": "2026-12-30",
+    "note": "English Premium Booster box: 20 packs, 10 cards per pack."
+   }
   },
   {
    "id": "op-starter-deck-5-film-edition-sealed-deck",
@@ -11750,7 +12436,107 @@
    "ebay_query": "One Piece Extra Booster Heroines Edition Booster Box, English (2026) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 12,
+   "community_odds": {
+    "packs": 24,
+    "cards": 12,
+    "release": "2026-02-20",
+    "rows": {
+     "sr": {
+      "kind": "box",
+      "value": "4–7"
+     },
+     "sec": {
+      "kind": "box",
+      "value": "0.5–0.75"
+     },
+     "alt": {
+      "kind": "box",
+      "value": "1.6–2"
+     },
+     "leader": {
+      "kind": "box",
+      "value": "0.3–0.4"
+     },
+     "sp": {
+      "kind": "every",
+      "value": "4–6"
+     },
+     "manga": {
+      "kind": "every",
+      "value": "48–60"
+     },
+     "gold": {
+      "kind": "text",
+      "text": {
+       "en": "about 2 per case",
+       "ja": "1カートンあたり約2枚",
+       "es": "unas 2 por caja grande (case)",
+       "fr": "environ 2 par carton"
+      }
+     }
+    },
+    "code": "EB03",
+    "sources": [
+     {
+      "name": "TCGVolt",
+      "url": "https://tcgvolt.com/one-piece-cards/sets/extra-booster-heroines-edition/pull-rates"
+     },
+     {
+      "name": "OnePiece Terminal",
+      "url": "https://onepiece.app/set/EB03"
+     },
+     {
+      "name": "TCGTrading",
+      "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/eb03/box-ev"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Community confidence is low or mixed, especially for manga cards.",
+     "ja": "コミュニティ推定の信頼度は低いか、項目によって異なります。特に漫画柄カードは不確かです。",
+     "es": "La fiabilidad de estas estimaciones es baja o desigual, sobre todo para las cartas de manga.",
+     "fr": "La fiabilité de ces estimations est faible ou variable, surtout pour les cartes manga."
+    }
+   },
+   "alternate_chase": {
+    "grade_id": "op-extra-booster-heroines-edition-uta-manga-eb03-061",
+    "name": "Uta (EB03-061) Manga Rare, raw",
+    "value_usd": 664.33,
+    "price_source": "cardmarket",
+    "pull_odds": {
+     "description": "Community estimate: Uta (EB03-061) Manga Rare, about 1 in 48–60 English boxes. Bandai does not publish official pull rates. The calculation uses the midpoint of this range, 1 in 1,296 packs.",
+     "specific_chase_odds": "community estimate, about 1 in 48–60 boxes",
+     "per_pack_denominator": 1296,
+     "per_pack_specific": 0.0007716,
+     "odds_basis": "community",
+     "box_range": [
+      48,
+      60
+     ],
+     "confidence": "very low",
+     "source": {
+      "name": "Community estimates: TCGVolt, OnePiece Terminal, TCGTrading",
+      "url": "https://tcgvolt.com/one-piece-cards/sets/extra-booster-heroines-edition/pull-rates",
+      "checked": "2026-12-30"
+     },
+     "sources": [
+      {
+       "name": "TCGVolt",
+       "url": "https://tcgvolt.com/one-piece-cards/sets/extra-booster-heroines-edition/pull-rates"
+      },
+      {
+       "name": "OnePiece Terminal",
+       "url": "https://onepiece.app/set/EB03"
+      },
+      {
+       "name": "TCGTrading",
+       "url": "https://www.tcgtrading.cards/one-piece-tcg/sets/eb03/box-ev"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "op-extra-booster-heroines-edition-vol-2-booster-box",
@@ -11774,7 +12560,97 @@
    "ebay_query": "One Piece Extra Booster Heroines Edition Vol. 2 Booster Box, English (2026) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "cards_per_pack": 12,
+   "community_odds": {
+    "packs": 24,
+    "cards": 12,
+    "release": "2026-10-30",
+    "rows": {
+     "sr": {
+      "kind": "text",
+      "text": {
+       "en": "3–9 per box (counted)",
+       "ja": "1ボックスあたり3–9枚（実測）",
+       "es": "3–9 por caja (recuento)",
+       "fr": "3–9 par boîte (relevé)"
+      }
+     },
+     "sec": {
+      "kind": "text",
+      "text": {
+       "en": "9 per case, including 1 alternate art",
+       "ja": "1カートンあたり9枚（うちパラレル1枚）",
+       "es": "9 por case, incluida 1 de arte alternativo",
+       "fr": "9 par carton, dont 1 illustration alternative"
+      }
+     },
+     "alt": {
+      "kind": "box",
+      "value": "1.6"
+     },
+     "leader": {
+      "kind": "text",
+      "text": {
+       "en": "5 per case",
+       "ja": "1カートンあたり5枚",
+       "es": "5 por case",
+       "fr": "5 par carton"
+      }
+     },
+     "sp": {
+      "kind": "text",
+      "text": {
+       "en": "3–5 per case",
+       "ja": "1カートンあたり3–5枚",
+       "es": "3–5 por case",
+       "fr": "3–5 par carton"
+      }
+     },
+     "manga": {
+      "kind": "text",
+      "text": {
+       "en": "None found in 370 packs counted; rate unknown",
+       "ja": "集計した370パックでは0枚。封入率は不明",
+       "es": "Ninguna en 370 sobres contados; frecuencia desconocida",
+       "fr": "Aucune sur 370 boosters relevés ; fréquence inconnue"
+      }
+     },
+     "gold": {
+      "kind": "text",
+      "text": {
+       "en": "2 per case",
+       "ja": "1カートンあたり2枚",
+       "es": "2 por case",
+       "fr": "2 par carton"
+      }
+     }
+    },
+    "code": "EB05",
+    "sources": [
+     {
+      "name": "Bounty (counted sample)",
+      "url": "https://www.bountytcg.app/en/blog/eb-05-pull-rates"
+     },
+     {
+      "name": "Bandai",
+      "url": "https://en.onepiece-cardgame.com/products/eb05.html"
+     }
+    ],
+    "checked": "2026-12-30",
+    "confidence": {
+     "en": "Community confidence is low or mixed, especially for manga cards.",
+     "ja": "コミュニティ推定の信頼度は低いか、項目によって異なります。特に漫画柄カードは不確かです。",
+     "es": "La fiabilidad de estas estimaciones es baja o desigual, sobre todo para las cartas de manga.",
+     "fr": "La fiabilité de ces estimations est faible ou variable, surtout pour les cartes manga."
+    },
+    "note": {
+     "en": "These figures come from a single counted case of 12 boxes. They do not establish a long-run average.",
+     "ja": "これらの数値は、集計された1カートン（12ボックス）のみに基づくものです。長期的な平均値を示すものではありません。",
+     "es": "Estas cifras proceden de un solo case de 12 cajas contabilizado. No establecen una media a largo plazo.",
+     "fr": "Ces chiffres proviennent d’un seul carton de 12 boîtes relevé. Ils ne représentent pas une moyenne à long terme."
+    }
+   }
   },
   {
    "id": "op-japanese-pillars-of-strength-booster-box",

@@ -363,7 +363,31 @@
    "product_type": "single_card",
    "origin": "existing",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-op01-luffy-alt-art-024.webp",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ]
+   }
   },
   {
    "id": "op-op02-ace-manga-013",
@@ -942,7 +966,31 @@
    "product_type": "single_card",
    "origin": "existing",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-romance-dawn-shanks-alternate-art-op01-120.webp",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ]
+   }
   },
   {
    "id": "op-romance-dawn-shanks-manga-alternate-art-op01-120",
@@ -962,7 +1010,31 @@
    "product_type": "single_card",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat6-onepiece-singles/stickers/C6-001-shanks-op01-120-manga-rare-sticker.webp",
    "origin": "existing",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ]
+   }
   },
   {
    "id": "op-romance-dawn-shanks-op01-120",
@@ -982,7 +1054,31 @@
    "product_type": "single_card",
    "origin": "existing",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-final62-2026-12-28/cleaned/op-romance-dawn-shanks-op01-120.webp",
-   "price_source": "cardmarket"
+   "price_source": "cardmarket",
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ]
+   }
   },
   {
    "id": "op-royal-blood-trafalgar-law-manga-op10-119",
@@ -4063,7 +4159,31 @@
    "caveat": null,
    "product_type": "single_card",
    "origin": "batch1",
-   "price_source": null
+   "price_source": null,
+   "product_note": {
+    "title": {
+     "en": "Print wave",
+     "ja": "印刷時期",
+     "es": "Tirada",
+     "fr": "Tirage"
+    },
+    "text": {
+     "en": "English OP-01 Romance Dawn: blue bottom is Wave 1, the first print. White bottom is the Wave 2 reprint. Packaging alone does not prove that a card has pre-errata text.",
+     "ja": "英語版OP-01 ROMANCE DAWN：底面が青（ブルーボトム）のものは初版のWave 1、白（ホワイトボトム）のものは再版のWave 2です。パッケージだけでは、カードがエラッタ前のテキストかどうかは判断できません。",
+     "es": "OP-01 Romance Dawn en inglés: la caja de fondo azul es la primera impresión (Wave 1). La de fondo blanco es la reedición (Wave 2). El embalaje por sí solo no demuestra que una carta tenga el texto anterior a la corrección.",
+     "fr": "OP-01 Romance Dawn en anglais : la boîte à fond bleu est le premier tirage (Wave 1). La boîte à fond blanc est la réimpression (Wave 2). L’emballage seul ne prouve pas qu’une carte porte le texte antérieur à l’errata."
+    },
+    "sources": [
+     {
+      "name": "Set Collector",
+      "url": "http://setcollector.com/guides/one-piece-romance-dawn-op01"
+     },
+     {
+      "name": "Assetra",
+      "url": "https://assetra.co/guides/one-piece-tcg-rarity-pull-rates-and-special-cards"
+     }
+    ]
+   }
   },
   {
    "id": "op-dominance-of-god-nico-robin-manga-op18-031",

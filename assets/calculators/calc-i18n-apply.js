@@ -235,6 +235,7 @@
 
   function walk(node) {
     if (!node) return;
+    if (node.nodeType === 1 && node.hasAttribute("data-ctc-localized")) return; /* jack-pack-i18n */
     if (node.nodeType === 3) {
       var cur = node.nodeValue;
       var rec = textState.get(node);
