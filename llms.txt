@@ -676,6 +676,7 @@
 - [Grail Auctions](https://cardtimecapsule.com/ctc-staging-preview/watch/): Live public collector auctions across Goldin, Heritage Auctions, Fanatics Collect, and eBay.
 - [Trending This Week](https://cardtimecapsule.com/ctc-staging-preview/trending/): Active collector spotlights and matching live public auctions.
 - [Franchise Anniversary Calendar](https://cardtimecapsule.com/ctc-staging-preview/calendar/): Verified original debut dates and live anniversary countdowns across classic gaming, manga, anime, and TCG franchises.
+- [Record Sales by Franchise](https://cardtimecapsule.com/ctc-staging-preview/records/): Record and notable dated sales of cards, games, comics and props, grouped by franchise with price, venue, date and sale type.
 
 ## Localized Editions (EN, JA, ES, FR)
 
