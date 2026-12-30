@@ -9,6 +9,8 @@
 
 ## Collector Guides
 
+- [Panini Fortnite Series 1 Cards (2019): Parallels, Values & Fakes](https://cardtimecapsule.com/ctc-staging-preview/guides/panini-fortnite-series-1-2019-guide/): Panini Fortnite Series 1 (2019) guide: Hobby and Mega Box parallels, Crystal Shard and Holofoil, P1 to P9 promos, auction values and fake checks.
+- [First Minecraft Collectibles: 2015 JINX Cards, LEGO & MINECON](https://cardtimecapsule.com/ctc-staging-preview/guides/first-minecraft-collectibles-guide/): First Minecraft collectibles guide: 2015 JINX sticker cards, Mattel DJY41, LEGO CUUSOO 21102, 2014 minifigure sets, MINECON mousepad and fake spotting.
 - [Soccer & Football Rookie Cards: Messi, Ronaldo, Pelé & Yamal](https://cardtimecapsule.com/ctc-staging-preview/guides/football-rookie-cards-messi-ronaldo-yamal-guide/): Football and soccer rookie cards guide: 1958 Pelé #635, Ronaldo Mega Craques #137, Messi Megacracks #71bis, Mbappé & Lamine Yamal #108bis PSA values.
 - [How to Spot Fake Sports Cards: Real vs Fake Checklist](https://cardtimecapsule.com/ctc-staging-preview/guides/sports-cards-fake-spotting-guide/): How to spot fake sports cards across baseball, NBA, NFL, soccer and F1: CMYK print dots, trimmed edges, fake autographs, patch swaps, tampered slabs and key rookie checklists.
 - [Formula 1 Cards: Verstappen, Hamilton, Antonelli & Topps Chrome](https://cardtimecapsule.com/ctc-staging-preview/guides/formula-1-cards-verstappen-hamilton-topps-chrome-guide/): Formula 1 cards guide: 2020 Topps Chrome F1 Verstappen #6, Hamilton #1, Kimi Antonelli #8 and $878,400 SuperFractor, 1992 Grid Schumacher #51 PSA values.
@@ -113,6 +115,8 @@
 
 ## Localized Collector Guides (JA / ES / FR)
 
+- [JA] [Panini Fortnite Series 1カード（2019年）：パラレル・相場・偽物](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/panini-fortnite-series-1-2019-guide/)
+- [JA] [最初のマインクラフト コレクティブル：2015年JINXカード、レゴ、MINECON](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/first-minecraft-collectibles-guide/)
 - [JA] [サッカールーキーカード完全ガイド：ペレ・メッシ・ロナウド・ヤマル相場](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/football-rookie-cards-messi-ronaldo-yamal-guide/)
 - [JA] [スポーツカード偽物見分け方：本物と偽物の完全チェックガイド](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/sports-cards-fake-spotting-guide/)
 - [JA] [F1カード：フェルスタッペン・ハミルトン・アントネッリ・Topps Chrome](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/formula-1-cards-verstappen-hamilton-topps-chrome-guide/)
@@ -214,6 +218,8 @@
 - [JA] [アーカイブ・ショップ：ヴィンテージカード、テレカ、VHS、レコード、ゲーム機](https://cardtimecapsule.com/ctc-staging-preview/ja/shop/)
 - [JA] [ヴィンテージ・レトロゲーム & VHS未開封・初版チェックガイド](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/vintage-retro-game-vhs-collector-guide/)
 - [JA] [Time Capsule コレクター用語集・リファレンスハブ](https://cardtimecapsule.com/ctc-staging-preview/ja/guides/collector-glossary-reference-hub/)
+- [ES] [Cartas Panini Fortnite Series 1 (2019): Paralelas, Valores y Falsas](https://cardtimecapsule.com/ctc-staging-preview/es/guides/panini-fortnite-series-1-2019-guide/)
+- [ES] [Primeros coleccionables de Minecraft: JINX 2015, LEGO y MINECON](https://cardtimecapsule.com/ctc-staging-preview/es/guides/first-minecraft-collectibles-guide/)
 - [ES] [Guía Rookies de Fútbol: Pelé, Messi, Ronaldo y Lamine Yamal](https://cardtimecapsule.com/ctc-staging-preview/es/guides/football-rookie-cards-messi-ronaldo-yamal-guide/)
 - [ES] [Detectar Cartas Deportivas Falsas: Guía Real vs Fake](https://cardtimecapsule.com/ctc-staging-preview/es/guides/sports-cards-fake-spotting-guide/)
 - [ES] [Cartas Fórmula 1: Verstappen, Hamilton, Antonelli y Topps Chrome](https://cardtimecapsule.com/ctc-staging-preview/es/guides/formula-1-cards-verstappen-hamilton-topps-chrome-guide/)
@@ -315,6 +321,8 @@
 - [ES] [La Tienda del Archivo: cartas vintage, tarjetas telefónicas, VHS, vinilos y consolas](https://cardtimecapsule.com/ctc-staging-preview/es/shop/)
 - [ES] [Guía rápida de juegos retro y VHS vintage: precintos de fábrica y primeras ediciones](https://cardtimecapsule.com/ctc-staging-preview/es/guides/vintage-retro-game-vhs-collector-guide/)
 - [ES] [Glosario y centro de referencia para coleccionistas Time Capsule](https://cardtimecapsule.com/ctc-staging-preview/es/guides/collector-glossary-reference-hub/)
+- [FR] [Cartes Panini Fortnite Series 1 (2019) : Parallèles, Cotes et Faux](https://cardtimecapsule.com/ctc-staging-preview/fr/guides/panini-fortnite-series-1-2019-guide/)
+- [FR] [Premiers objets Minecraft : cartes JINX 2015, LEGO et MINECON](https://cardtimecapsule.com/ctc-staging-preview/fr/guides/first-minecraft-collectibles-guide/)
 - [FR] [Guide Rookies Football : Pelé, Messi, Ronaldo & Lamine Yamal](https://cardtimecapsule.com/ctc-staging-preview/fr/guides/football-rookie-cards-messi-ronaldo-yamal-guide/)
 - [FR] [Anti-Contrefaçon Cartes de Sport : Vrai vs Faux Guide](https://cardtimecapsule.com/ctc-staging-preview/fr/guides/sports-cards-fake-spotting-guide/)
 - [FR] [Cartes Formule 1 : Verstappen, Hamilton, Antonelli & Topps Chrome](https://cardtimecapsule.com/ctc-staging-preview/fr/guides/formula-1-cards-verstappen-hamilton-topps-chrome-guide/)
