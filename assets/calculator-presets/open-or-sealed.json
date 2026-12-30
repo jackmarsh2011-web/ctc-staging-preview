@@ -699,7 +699,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each blaster box contains 5 blaster-exclusive Lazer Prizms. With 6 packs per box, that averages about 1 in 1.2 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 1.2 packs (blaster-exclusive Lazer Prizm)",
+    "per_pack_denominator": 1.2,
+    "per_pack_specific": 0.83333333,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2025 Panini Prizm Football blaster box",
+     "url": "/assets/calculator-presets/stickers/spt-2025-prizm-football-blaster-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2025 Panini Prizm football blaster box sealed",
    "product_type": "blaster_box",
    "origin": "existing",
@@ -749,7 +760,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 1 autograph on average. With 12 packs per box, that averages about 1 in 12 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 12 packs (autograph)",
+    "per_pack_denominator": 12,
+    "per_pack_specific": 0.08333333,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2025 Panini Prizm FIFA soccer hobby box",
+     "url": "https://blog.paniniamerica.net/top-notch-form-2025-panini-prizm-fifa-club-world-cup/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2025 Panini Prizm FIFA hobby box sealed",
    "product_type": "hobby_box",
    "origin": "existing",
@@ -1525,7 +1547,18 @@
     "value_usd": 278.27,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "One collector recorded 3 alternate-art Charizard V cards in 1,034 Brilliant Stars packs, about 1 in 345 packs. With only 3 pulls, this community estimate has a wide margin of error.",
+    "specific_chase_odds": "about 1 in 345 packs",
+    "per_pack_denominator": 345,
+    "per_pack_specific": 0.00289855,
+    "odds_basis": "study",
+    "source": {
+     "name": "Reddit r/PokemonTCG, Brilliant Stars pull tally (1,034 packs)",
+     "url": "https://www.reddit.com/r/PokemonTCG/comments/t4m1sh/pull_rate_data_for_brilliant_stars_out_of_26/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Brilliant Stars booster box (2022) sealed",
    "product_type": "booster_box",
    "sticker_path": "/home/box/agent-data/company/assets/calculator-presets/pack-465-2026-12-28/cat2-pokemon-modern/stickers/C2-18-brilliant-stars-booster-box-sticker.webp",
@@ -1547,7 +1580,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Ultra-Premium Collection sealed",
    "product_type": "upc_collection_box",
    "sticker_path": "/home/box/agent-data/company/assets/jack-upload-2026-12-28-1037/batch-c/01-celebrations-25th/stickers/C03-celebrations-ultra-premium-collection-sticker.png",
@@ -2859,7 +2903,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each blaster box contains 1 autograph or memorabilia card on average. With 6 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph or memorabilia card)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2018 Panini Prizm Basketball blaster box",
+     "url": "/assets/calculator-presets/stickers/spt-basketball-2018-panini-prizm-blaster-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2018 Panini Prizm Basketball blaster box sealed",
    "sport": "NBA",
    "product_type": "blaster_box",
@@ -2878,7 +2933,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 2 autographs on average. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2018 Panini Prizm Basketball hobby box",
+     "url": "https://blog.paniniamerica.net/panini-america-provides-detailed-first-look-at-2018-19-prizm-basketball-gallery/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2018 Panini Prizm Basketball hobby box sealed",
    "sport": "NBA",
    "product_type": "hobby_box",
@@ -2935,7 +3001,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each hobby box contains 2 autographs on average. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2024 Panini Prizm Basketball hobby box",
+     "url": "/assets/calculator-presets/stickers/spt-basketball-2024-panini-prizm-hobby-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2024 Panini Prizm Basketball hobby box sealed",
    "sport": "NBA",
    "product_type": "hobby_box",
@@ -3014,7 +3091,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each blaster box contains 5 blaster-exclusive Disco Prizms on average. With 6 packs per box, that averages about 1 in 1.2 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 1.2 packs (blaster-exclusive Disco Prizm)",
+    "per_pack_denominator": 1.2,
+    "per_pack_specific": 0.83333333,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2024 Panini Prizm Football blaster box",
+     "url": "/assets/calculator-presets/stickers/spt-football-2024-panini-prizm-blaster-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2024 Panini Prizm Football blaster box sealed",
    "sport": "NFL",
    "product_type": "blaster_box",
@@ -4304,7 +4392,18 @@
     "value_usd": 87.62,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 2 cards in this group; assuming each is equally likely, Zekrom #114/114 is about 1 in 72 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 72 packs",
+    "per_pack_denominator": 72,
+    "per_pack_specific": 0.01388889,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Black & White Booster Pack (2011) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -4328,7 +4427,18 @@
     "value_usd": 278.27,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "One collector recorded 3 alternate-art Charizard V cards in 1,034 Brilliant Stars packs, about 1 in 345 packs. With only 3 pulls, this community estimate has a wide margin of error.",
+    "specific_chase_odds": "about 1 in 345 packs",
+    "per_pack_denominator": 345,
+    "per_pack_specific": 0.00289855,
+    "odds_basis": "study",
+    "source": {
+     "name": "Reddit r/PokemonTCG, Brilliant Stars pull tally (1,034 packs)",
+     "url": "https://www.reddit.com/r/PokemonTCG/comments/t4m1sh/pull_rate_data_for_brilliant_stars_out_of_26/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Brilliant Stars Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -4352,7 +4462,18 @@
     "value_usd": 278.27,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "One collector recorded 3 alternate-art Charizard V cards in 1,034 Brilliant Stars packs, about 1 in 345 packs. With only 3 pulls, this community estimate has a wide margin of error.",
+    "specific_chase_odds": "about 1 in 345 packs",
+    "per_pack_denominator": 345,
+    "per_pack_specific": 0.00289855,
+    "odds_basis": "study",
+    "source": {
+     "name": "Reddit r/PokemonTCG, Brilliant Stars pull tally (1,034 packs)",
+     "url": "https://www.reddit.com/r/PokemonTCG/comments/t4m1sh/pull_rate_data_for_brilliant_stars_out_of_26/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Brilliant Stars Elite Trainer Box (2022) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -4376,7 +4497,18 @@
     "value_usd": 278.27,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "One collector recorded 3 alternate-art Charizard V cards in 1,034 Brilliant Stars packs, about 1 in 345 packs. With only 3 pulls, this community estimate has a wide margin of error.",
+    "specific_chase_odds": "about 1 in 345 packs",
+    "per_pack_denominator": 345,
+    "per_pack_specific": 0.00289855,
+    "odds_basis": "study",
+    "source": {
+     "name": "Reddit r/PokemonTCG, Brilliant Stars pull tally (1,034 packs)",
+     "url": "https://www.reddit.com/r/PokemonTCG/comments/t4m1sh/pull_rate_data_for_brilliant_stars_out_of_26/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Brilliant Stars Elite Trainer Box [Pokemon Center] (2022) sealed",
    "product_type": "pokemon_center_etb",
    "origin": "batch2",
@@ -4470,7 +4602,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Booster Pack sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -4494,7 +4637,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Dark Sylveon V Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4518,7 +4672,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Dragapult Prime Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4542,7 +4707,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Lance's Charizard V Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4566,7 +4742,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Collector Chest (2021) sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4590,7 +4777,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Deluxe Pin Collection Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4614,7 +4812,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Elite Trainer Box (2021) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -4638,7 +4847,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Mini Tin: Kanto sealed",
    "product_type": "tin",
    "origin": "batch2",
@@ -4662,7 +4882,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Elite Trainer Box [Pokemon Center] (2021) sealed",
    "product_type": "pokemon_center_etb",
    "origin": "batch2",
@@ -4686,7 +4917,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Premium Figure Collection Pikachu VMAX Box (2021) sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -4710,7 +4952,18 @@
     "value_usd": 196.79,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "CardSupply opened more than 778 Celebrations packs from various sealed products and reported the Classic Collection Base Set Charizard at about 1 in 97.3 packs. This was a community shop's opening sample, not an official rate.",
+    "specific_chase_odds": "about 1 in 97.3 packs",
+    "per_pack_denominator": 97.3,
+    "per_pack_specific": 0.01027749,
+    "odds_basis": "study",
+    "source": {
+     "name": "Dexerto, reporting CardSupply's Celebrations pull rates",
+     "url": "https://www.dexerto.com/pokemon/pokemon-celebrations-card-pull-rates-exposed-shiny-mew-charizard-odds-1671965/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Celebrations Special Collection: Pikachu V-UNION Box sealed",
    "product_type": "upc_collection_box",
    "origin": "batch2",
@@ -5688,7 +5941,18 @@
     "value_usd": 299.64,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Secret Rare in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, Gardevoir #109/108 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Dark Explorers Booster Pack (2012) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -6088,7 +6352,18 @@
     "value_usd": 601.39,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 6 cards in this group; assuming each is equally likely, Mew EX #120/124 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Dragons Exalted Booster Pack (2012) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -6501,7 +6776,18 @@
     "value_usd": 1068.57,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Gold Star in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, Regice Gold Star #90/92 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://www.flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Legend Maker Booster Box (2006) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6772,7 +7058,18 @@
     "value_usd": 279.58,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Secret Rare in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, M Charizard EX #108/106 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Flashfire Booster Box (2014) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -6796,7 +7093,18 @@
     "value_usd": 279.58,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Secret Rare in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, M Charizard EX #108/106 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Flashfire Booster Pack (2014) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -7864,7 +8172,18 @@
     "value_usd": 360.39,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any main-set Secret Rare in this set at about 1 in 72 packs. There are 2 cards in this group; assuming each is equally likely, Zekrom #115/113 is about 1 in 144 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 144 packs",
+    "per_pack_denominator": 144,
+    "per_pack_specific": 0.00694444,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Legendary Treasures Booster Pack (2013) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -8234,7 +8553,18 @@
     "value_usd": 142.16,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 6 cards in this group; assuming each is equally likely, Mewtwo EX #98/99 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Next Destinies Booster Pack (2012) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -9045,7 +9375,18 @@
     "value_usd": 809.91,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any Secret Rare in this set at about 1 in 72 packs. There are 3 cards in this group; assuming each is equally likely, Charizard #136/135 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon Plasma Storm Booster Pack (2013) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -10602,7 +10943,18 @@
     "value_usd": 105.01,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 6 cards in this group; assuming each is equally likely, Venusaur EX #141/146 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon XY Booster Box (2014) sealed",
    "product_type": "booster_box",
    "origin": "batch2",
@@ -10626,7 +10978,18 @@
     "value_usd": 105.01,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 6 cards in this group; assuming each is equally likely, Venusaur EX #141/146 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon XY Booster Pack (2014) sealed",
    "product_type": "single_booster_pack",
    "origin": "batch2",
@@ -10650,7 +11013,18 @@
     "value_usd": 105.01,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 6 cards in this group; assuming each is equally likely, Venusaur EX #141/146 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon XY Elite Trainer Box [Xerneas] (2014) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -10674,7 +11048,18 @@
     "value_usd": 105.01,
     "price_source": "cardmarket"
    },
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Community reports put any full-art Ultra Rare in this set at about 1 in 36 packs. There are 6 cards in this group; assuming each is equally likely, Venusaur EX #141/146 is about 1 in 216 packs. Approximate historical estimate, not an official rate.",
+    "specific_chase_odds": "about 1 in 216 packs",
+    "per_pack_denominator": 216,
+    "per_pack_specific": 0.00462963,
+    "odds_basis": "published_pool",
+    "source": {
+     "name": "Flipside Gaming, historical review of Pokémon TCG rarity",
+     "url": "https://flipsidegaming.com/blogs/pokemon-blog/a-comprehensive-review-of-rarity-in-the-pokemon-tcg-part-two",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "Pokemon XY Elite Trainer Box [Yveltal] (2014) sealed",
    "product_type": "etb",
    "origin": "batch2",
@@ -11523,7 +11908,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 2 autographs. With 20 packs per box, that averages about 1 in 10 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 10 packs (autograph)",
+    "per_pack_denominator": 10,
+    "per_pack_specific": 0.1,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2012 Panini Prizm Football hobby box",
+     "url": "https://blog.paniniamerica.net/panini-americas-halloween-treat-to-you-a-sneak-peek-at-the-new-2012-prizm-football/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2012 Panini Prizm Football Hobby Box sealed",
    "sport": "NFL",
    "product_type": "hobby_box",
@@ -11544,7 +11940,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 2 autographs. With 20 packs per box, that averages about 1 in 10 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 10 packs (autograph)",
+    "per_pack_denominator": 10,
+    "per_pack_specific": 0.1,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2012 Panini Prizm Basketball hobby box",
+     "url": "https://blog.paniniamerica.net/panini-america-teases-the-stunning-debut-of-2012-13-prizm-basketball-gallery/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2012 Panini Prizm Basketball Hobby Box sealed",
    "sport": "NBA",
    "product_type": "hobby_box",
@@ -11565,7 +11972,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 8 Prizm inserts. With 24 packs per box, that averages about 1 in 3 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 3 packs (Prizm insert)",
+    "per_pack_denominator": 3,
+    "per_pack_specific": 0.33333333,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2014 Panini Prizm World Cup Soccer hobby box",
+     "url": "https://blog.paniniamerica.net/breaking-news-panini-america-announces-2014-fifa-world-cup-brazil-prizm-set/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2014 Panini Prizm World Cup Soccer Hobby Box sealed",
    "sport": "Football/Soccer",
    "product_type": "hobby_box",
@@ -11586,7 +12004,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 3 autographs on average. With 12 packs per box, that averages about 1 in 4 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 4 packs (autograph)",
+    "per_pack_denominator": 4,
+    "per_pack_specific": 0.25,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2017 Panini Prizm Football hobby box",
+     "url": "https://blog.paniniamerica.net/panini-america-offers-detailed-first-look-at-2017-prizm-football-preview-gallery/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2017 Panini Prizm Football Hobby Box sealed",
    "sport": "NFL",
    "product_type": "hobby_box",
@@ -11607,7 +12036,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each hobby box contains 1 Chrome autograph. With 18 packs per box, that averages about 1 in 18 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 18 packs (Chrome autograph)",
+    "per_pack_denominator": 18,
+    "per_pack_specific": 0.05555556,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps packaging, 2017 Topps Chrome UEFA Champions League Soccer hobby box",
+     "url": "/assets/calculator-presets/stickers/spt-soccer-2017-topps-chrome-uefa-champions-league-hobby-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2017 Topps Chrome UEFA Champions League Soccer Hobby Box sealed",
    "sport": "Football/Soccer",
    "product_type": "hobby_box",
@@ -11628,7 +12068,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 3 numbered Prizms (/199 or less) on average. With 24 packs per box, that averages about 1 in 8 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 8 packs (numbered Prizm (/199 or less))",
+    "per_pack_denominator": 8,
+    "per_pack_specific": 0.125,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2018 Panini Prizm World Cup Soccer hobby box",
+     "url": "https://blog.paniniamerica.net/panini-america-provides-detailed-first-look-at-2018-fifa-world-cup-prizm-gallery/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2018 Panini Prizm World Cup Soccer Hobby Box sealed",
    "sport": "Football/Soccer",
    "product_type": "hobby_box",
@@ -11691,7 +12142,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's product information sheet, each hobby box (called a Hobby Jumbo Box on Panini's sheet) contains 2 autographs. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2019 Panini Prizm Basketball hobby box",
+     "url": "https://blog.paniniamerica.net/wp-content/uploads/2019/10/19-20-Prizm-BK-Hobby-PIS.pdf",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2019 Panini Prizm Basketball Hobby Box sealed",
    "sport": "NBA",
    "product_type": "hobby_box",
@@ -11712,7 +12174,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "Official Topps Hobby odds: Autographs 1 in 28 packs; Refractors 1 in 3 packs. This is the rate for the listed Autographs category, not a specific card.",
+    "specific_chase_odds": "about 1 in 28 packs (Autograph)",
+    "per_pack_denominator": 28,
+    "per_pack_specific": 0.03571429,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps official odds sheet, 2019-20 Topps Chrome UEFA Champions League (hosted by Beckett)",
+     "url": "https://beckett-www.s3.amazonaws.com/news/news-content/uploads/2020/12/2019-20-Topps-Chrome-UEFA-Champions-League-Soccer-Pack-Odds.pdf",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2019 Topps Chrome UEFA Champions League Soccer Hobby Box sealed",
    "sport": "Football/Soccer",
    "product_type": "hobby_box",
@@ -11733,7 +12206,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each hobby master box contains 2 Chrome autographs. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (Chrome autograph)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps packaging, 2020 Bowman Chrome Baseball hobby box",
+     "url": "/assets/calculator-presets/stickers/spt-baseball-2020-bowman-chrome-hobby-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2020 Bowman Chrome Baseball Hobby Box sealed",
    "sport": "MLB",
    "product_type": "hobby_box",
@@ -11754,7 +12238,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 2 autographs. With 12 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2020 Panini Prizm Football hobby box",
+     "url": "https://blog.paniniamerica.net/panini-america-unpacks-a-most-extensive-preview-of-the-highly-anticipated-2020-prizm-football/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2020 Panini Prizm Football Hobby Box sealed",
    "sport": "NFL",
    "product_type": "hobby_box",
@@ -11796,7 +12291,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each hobby box contains 4 parallels or short prints. With 8 packs per box, that averages about 1 in 2 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 2 packs (parallel or short print)",
+    "per_pack_denominator": 2,
+    "per_pack_specific": 0.5,
+    "odds_basis": "official",
+    "source": {
+     "name": "Topps packaging, 2020 Topps Chrome Formula 1 hobby box Sapphire",
+     "url": "/assets/calculator-presets/stickers/spt-f1-2020-topps-chrome-formula-1-hobby-box-sapphire.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2020 Topps Chrome Formula 1 Hobby Box [Sapphire] sealed",
    "sport": "F1",
    "product_type": "hobby_box",
@@ -11817,7 +12323,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each blaster box contains 1 autograph or memorabilia card on average. With 6 packs per box, that averages about 1 in 6 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 6 packs (autograph or memorabilia card)",
+    "per_pack_denominator": 6,
+    "per_pack_specific": 0.16666667,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2020 Panini Prizm Basketball blaster box",
+     "url": "/assets/calculator-presets/stickers/spt-basketball-2020-panini-prizm-blaster-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2020 Panini Prizm Basketball Blaster Box sealed",
    "sport": "NBA",
    "product_type": "blaster_box",
@@ -11838,7 +12355,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 1 autograph on average. With 20 packs per box, that averages about 1 in 20 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 20 packs (autograph)",
+    "per_pack_denominator": 20,
+    "per_pack_specific": 0.05,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2021 Panini Donruss Optic Football hobby box",
+     "url": "https://blog.paniniamerica.net/available-friday-7-22-2021-donruss-optic-nfl-football-hobby/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2021 Panini Donruss Optic Football Hobby Box sealed",
    "sport": "NFL",
    "product_type": "hobby_box",
@@ -11880,7 +12408,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to Panini's announcement, each hobby box contains 1 autograph on average. With 12 packs per box, that averages about 1 in 12 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 12 packs (autograph)",
+    "per_pack_denominator": 12,
+    "per_pack_specific": 0.08333333,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini official product information, 2022 Panini Prizm World Cup Soccer hobby box",
+     "url": "https://blog.paniniamerica.net/dropping-tomorrow-11-9-2022-prizm-fifa-world-cup-soccer-hobby/",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2022 Panini Prizm World Cup Soccer Hobby Box sealed",
    "sport": "Football/Soccer",
    "product_type": "hobby_box",
@@ -11954,7 +12493,18 @@
    "sealed_price_usd": null,
    "msrp": null,
    "top_chase": null,
-   "pull_odds": null,
+   "pull_odds": {
+    "description": "According to the packaging, each blaster box contains 5 blaster-exclusive Lazer Prizms on average. With 6 packs per box, that averages about 1 in 1.2 packs. This is a category rate, not the odds of a specific card.",
+    "specific_chase_odds": "about 1 in 1.2 packs (blaster-exclusive Lazer Prizm)",
+    "per_pack_denominator": 1.2,
+    "per_pack_specific": 0.83333333,
+    "odds_basis": "official",
+    "source": {
+     "name": "Panini packaging, 2023 Panini Prizm Football blaster box",
+     "url": "/assets/calculator-presets/stickers/spt-football-2023-panini-prizm-blaster-box.webp",
+     "checked": "2026-12-30"
+    }
+   },
    "ebay_query": "2023 Panini Prizm Football Blaster Box sealed",
    "sport": "NFL",
    "product_type": "blaster_box",
