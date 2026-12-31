@@ -1,0 +1,4 @@
+.arena-grail-callout{display:flex;align-items:center;gap:12px;border:1px solid #f2b632;border-radius:12px;padding:10px 14px;margin:14px 0;background:#0a0b10;text-decoration:none;color:#fff;max-width:520px}
+.arena-grail-callout img{width:36px!important;height:36px!important;max-width:36px!important;border-radius:6px;flex:none;margin:0!important}
+.arena-grail-callout b{color:#f2b632}
+.arena-grail-callout span.go{margin-left:auto;background:#ff7a1a;color:#fff;border-radius:8px;padding:6px 12px;font-weight:800;font-size:.85rem;white-space:nowrap}
