@@ -84,3 +84,36 @@
  .arena-page .arena-levels{grid-template-columns:repeat(2,minmax(0,1fr))}
  .arena-page .arena-actions .btn{flex:1 1 auto;justify-content:center}
 }
+
+/* v3 additions (31 Dec 2026): end card, level-up list, figures, blocks, season cards */
+.arena-page .arena-endcard{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(5,6,10,.42)}
+.arena-page .arena-endcard[hidden]{display:none}
+.arena-page .arena-endcard .btn{font-size:1.05rem;padding:12px 22px}
+.arena-page .arena-replay{width:44px;height:44px;border-radius:999px;border:1px solid rgba(255,255,255,.7);background:rgba(5,6,10,.85);color:#fff;font-size:1.35rem;line-height:1;cursor:pointer}
+.arena-page .arena-replay:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.arena-page .arena-levelup{margin:0 0 18px;padding-left:1.2em}
+.arena-page .arena-levelup li{margin:0 0 4px}
+.arena-page .arena-figure{margin:8px 0 22px}
+.arena-page .arena-figure img,.arena-page .arena-block-media img,.arena-page .arena-season-media img{display:block;width:100%;height:auto;margin:0}
+.arena-page .arena-figure-arcade{max-width:420px}
+.arena-page .arena-faq-stripe{margin:8px 0 16px}
+.arena-page .arena-block{margin:8px 0 28px}
+.arena-page .arena-block-media{display:block;max-width:420px;color:inherit;text-decoration:none}
+.arena-page .arena-block-media figure{margin:0}
+.arena-page .arena-block-media img{border-radius:var(--radius);border:1px solid var(--border);background:#12151f}
+.arena-page .arena-block-media figcaption{margin:8px 0 0;font-weight:700;color:var(--gold)}
+.arena-page .arena-lb-top{margin-top:14px}
+.arena-page .arena-seasons-line{font-weight:700;margin:0 0 14px}
+.arena-page .arena-season-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:0 0 26px}
+.arena-page .arena-season-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.arena-page .arena-season-media{aspect-ratio:1 / 1;background:#12151f}
+.arena-page .arena-season-media img{width:100%;height:100%;object-fit:cover}
+.arena-page .arena-season-body{padding:12px 14px 14px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.arena-page .arena-season-body h3{margin:0;font-size:1.05rem}
+@media (max-width:860px){
+ .arena-page .arena-season-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+ .arena-page .arena-season-grid{grid-template-columns:1fr}
+ .arena-page .arena-figure-arcade,.arena-page .arena-block-media{max-width:100%}
+}

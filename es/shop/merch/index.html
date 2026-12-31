@@ -103,6 +103,14 @@
   v.defaultMuted=true;v.muted=true;
   var start=function(){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});};
   start();
+  var ec=document.getElementById('arena-endcard');
+  var rp=document.getElementById('arena-replay');
+  if(ec){
+   v.loop=false;v.removeAttribute('loop');
+   v.addEventListener('ended',function(){ec.hidden=false;});
+   v.addEventListener('play',function(){ec.hidden=true;});
+   if(rp)rp.addEventListener('click',function(){ec.hidden=true;v.currentTime=0;start();});
+  }
   sb.addEventListener('click',function(){
    v.muted=!v.muted;
    if(!v.muted)v.volume=1;

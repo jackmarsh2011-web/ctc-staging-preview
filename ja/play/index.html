@@ -5,8 +5,8 @@
 <meta name="robots" content="noindex, nofollow">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Time Capsule Arena：無料でプレイ | Card Time Capsule</title>
-  <meta name="description" content="倉庫を守れ。接客し、雇い、生き残れ。Time Capsule Arena をスマホ、iPad、パソコンのブラウザで無料プレイ。">
+  <title>Time Capsule Arena：ブラウザで無料プレイ | Card Time Capsule</title>
+  <meta name="description" content="倉庫を守れ。接客し、雇い、生き残れ。Time Capsule Arena でパックラットを止めよう。スマホ、iPad、パソコンで無料。広告なし、課金の壁なし。">
   <link rel="canonical" href="https://cardtimecapsule.com/ja/play/">
   <link rel="alternate" hreflang="en" href="https://cardtimecapsule.com/play/">
   <link rel="alternate" hreflang="ja" href="https://cardtimecapsule.com/ja/play/">
@@ -15,14 +15,14 @@
   <link rel="alternate" hreflang="x-default" href="https://cardtimecapsule.com/play/">
   <meta property="og:site_name" content="Card Time Capsule">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Time Capsule Arena：無料でプレイ | Card Time Capsule">
-  <meta property="og:description" content="倉庫を守れ。接客し、雇い、生き残れ。Time Capsule Arena をスマホ、iPad、パソコンのブラウザで無料プレイ。">
+  <meta property="og:title" content="Time Capsule Arena：ブラウザで無料プレイ | Card Time Capsule">
+  <meta property="og:description" content="倉庫を守れ。接客し、雇い、生き残れ。Time Capsule Arena でパックラットを止めよう。スマホ、iPad、パソコンで無料。広告なし、課金の壁なし。">
   <meta property="og:url" content="https://cardtimecapsule.com/ja/play/">
   <meta property="og:image" content="https://cardtimecapsule.com/assets/arena/advert-16x9.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@cardtimecapsule">
-  <meta name="twitter:title" content="Time Capsule Arena：無料でプレイ | Card Time Capsule">
-  <meta name="twitter:description" content="倉庫を守れ。接客し、雇い、生き残れ。Time Capsule Arena をスマホ、iPad、パソコンのブラウザで無料プレイ。">
+  <meta name="twitter:title" content="Time Capsule Arena：ブラウザで無料プレイ | Card Time Capsule">
+  <meta name="twitter:description" content="倉庫を守れ。接客し、雇い、生き残れ。Time Capsule Arena でパックラットを止めよう。スマホ、iPad、パソコンで無料。広告なし、課金の壁なし。">
   <meta name="twitter:image" content="https://cardtimecapsule.com/assets/arena/advert-16x9.webp">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="/ctc-staging-preview/favicon.ico" sizes="any">
@@ -62,47 +62,48 @@
     <span class="card-tag">Time Capsule Arena</span>
     <h1>Time Capsule Arena</h1>
     <p class="arena-hook"><span>倉庫を守れ。</span> <span class="arena-hook-2">接客し、雇い、生き残れ。</span></p>
-    <p>パックラットからコレクションを守り、お客さんにも対応しよう。</p>
-    <p>無料ブラウザゲーム。スマホ、iPad、パソコンで。5歳以上。</p>
+    <p>スマホ、iPad、パソコンで無料。</p>
     <div class="arena-actions">
       <a class="btn btn-primary arena-play" id="play-free" href="https://muse.ai/s/playable-fps-demo-xnxd7txwxqqxhwqxd/tv2pNFzo3cXyRDyyoV3aXQSCVUSL80IvYnQ0DLs9juY" target="_blank" rel="noopener">無料でプレイ<span class="sr-only"> (新しいタブで開きます)</span></a>
-      <a class="btn btn-secondary" id="how-to-play" href="#how">遊び方</a>
     </div>
-    <div class="origin-history-box arena-daily"><h3>デイリーチャレンジ</h3><p>今日の倉庫をクリアして、スコアをシェアしよう。 <a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">@cardtimecapsule をフォロー</a></p></div>
   </header>
   <figure class="arena-hero-video">
   <div class="arena-hero-video-frame">
-    <video id="arena-hero-video" autoplay muted loop playsinline preload="metadata" poster="/ctc-staging-preview/assets/arena/arena-hero-poster.webp" width="720" height="1280" aria-label="Time Capsule Arena のゲームプレイ動画">
+    <video id="arena-hero-video" autoplay muted playsinline preload="metadata" poster="/ctc-staging-preview/assets/arena/arena-hero-poster.webp" width="720" height="1280" aria-label="Time Capsule Arena のゲームプレイ動画">
       <source src="/ctc-staging-preview/assets/arena/arena-hero.webm" type="video/webm">
       <source src="/ctc-staging-preview/assets/arena/arena-hero.mp4" type="video/mp4">
     </video>
     <button type="button" class="arena-sound" id="arena-sound" aria-controls="arena-hero-video" aria-pressed="false" data-on="タップして音声をオン" data-off="音声をオフ"><span aria-hidden="true">&#9834; </span><span class="sound-label">タップして音声をオン</span></button>
+    <div class="arena-endcard" id="arena-endcard" hidden>
+      <a class="btn btn-primary arena-play" id="play-free-end" href="https://muse.ai/s/playable-fps-demo-xnxd7txwxqqxhwqxd/tv2pNFzo3cXyRDyyoV3aXQSCVUSL80IvYnQ0DLs9juY" target="_blank" rel="noopener">無料でプレイ<span class="sr-only"> (新しいタブで開きます)</span></a>
+      <button type="button" class="arena-replay" id="arena-replay" aria-label="動画をもう一度再生" title="動画をもう一度再生"><span aria-hidden="true">&#8635;</span></button>
+    </div>
   </div>
   <figcaption>ゲームプレイ：Time Capsule Arena</figcaption>
 </figure>
 </div>
 <div class="prose">
-<h2 id="how">遊び方</h2>
-<div class="pillars-grid arena-3col"><div class="pillar-card"><span class="pillar-num">01</span><h3>接客</h3><p>お客さんに対応しよう。</p></div><div class="pillar-card pillar-cyan"><span class="pillar-num">02</span><h3>雇う</h3><p>スタッフを雇って手伝ってもらおう。</p></div><div class="pillar-card pillar-red"><span class="pillar-num">03</span><h3>生き残る</h3><p>パックラットを止めよう。</p></div></div>
-<h2 id="levels">レベル1〜50</h2>
-<div class="milestones-timeline arena-levels"><div class="milestone-card"><span class="milestone-date">レベル 5</span><strong>5つのエリアとレジ2</strong></div><div class="milestone-card"><span class="milestone-date">レベル 10</span><strong>キングラット</strong></div><div class="milestone-card"><span class="milestone-date">レベル 11</span><strong>搬入口とフォークリフト</strong></div><div class="milestone-card"><span class="milestone-date">レベル 15</span><strong>駐車場とカフェ</strong></div><div class="milestone-card"><span class="milestone-date">レベル 20</span><strong>屋上テラス</strong></div><div class="milestone-card"><span class="milestone-date">レベル 25</span><strong>金庫室</strong></div><div class="milestone-card"><span class="milestone-date">レベル 30</span><strong>第2倉庫</strong></div><div class="milestone-card"><span class="milestone-date">レベル 35</span><strong>夜勤</strong></div><div class="milestone-card"><span class="milestone-date">レベル 40</span><strong>コンベンション</strong></div><div class="milestone-card"><span class="milestone-date">レベル 45</span><strong>クイーンとプリンス</strong></div><div class="milestone-card"><span class="milestone-date">レベル 50</span><strong>フィナーレ</strong></div></div>
-<h2 id="daily">デイリーチャレンジ</h2>
-<p>今日の倉庫をクリアして、スコアをシェアしよう。</p>
-<div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/ja/play/leaderboard/">ランキング</a></div>
+<section class="arena-daily-sec" id="daily">
+<h2 id="daily-h">デイリーチャレンジ</h2>
+<p>倉庫を守ろう。<br>スコアをシェアしよう。<br><a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">@cardtimecapsule をフォロー</a></p>
+</section>
+<h2 id="level-up">レベル50までレベルアップ</h2>
+<p>ステージごとに新しい要素が登場：</p>
+<ul class="arena-levelup"><li>倉庫を拡張</li><li>金庫室を開放</li><li>夜勤を生き残る</li><li>ボスを倒す</li><li>まだまだある</li></ul>
 <h2 id="arcade">アーケード筐体とサイドゲーム</h2>
-<p>ゲーム内のXとYouTubeの筐体から、私たちのチャンネルへ移動できます。</p>
-<ul><li>サイドゲーム：Rat Pack Invaders と Pack Catcher。</li></ul>
-<div class="arena-actions"><a class="btn btn-secondary" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">Xでフォロー</a> <a class="btn btn-secondary" href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer">YouTubeで見る</a></div>
-<h2 id="faq">よくある質問</h2>
+<p>アーケードの中に隠れたゲーム、もう見つけた？<br>Rat Pack Invaders と Pack Catcher で遊ぼう。</p>
+<figure class="arena-figure arena-figure-arcade" data-arena-slot="play-arcade"><img src="/ctc-staging-preview/assets/arena/arcade-rat-pack-invaders.webp" alt="Time Capsule Arena の Rat Pack Invaders アーケード筐体" width="800" height="800" loading="lazy" decoding="async"></figure>
+<h2 id="faq" class="arena-faq-h">よくある質問</h2>
+<div class="tri-stripe tri-stripe-sm arena-faq-stripe" aria-hidden="true"></div>
 <h3 id="faq-1">Time Capsule Arena は無料ですか？</h3>
 <p>はい。広告も課金の壁もない無料のブラウザゲームです。</p>
 <h3 id="faq-2">Time Capsule Arena はどこで遊べますか？</h3>
 <p>スマホ、iPad、パソコンで遊べます。「無料でプレイ」を押すとゲームが新しいタブで開きます。</p>
 <h3 id="faq-3">Time Capsule Arena の対象年齢は？</h3>
 <p>5歳以上。カートゥーン調の暴力表現で、流血はありません。購入は18歳以上のアカウント所有者のみです。</p>
-<p class="arena-note">5歳以上。カートゥーン調の暴力表現、流血なし。購入は18歳以上のアカウント所有者のみ。 広告なし。課金の壁なし。</p>
+<p class="arena-note">広告なし。課金の壁なし。</p>
+<section class="arena-block arena-block-leaderboard" aria-labelledby="blk-leaderboard"><h2 id="blk-leaderboard">ランキング</h2><a class="arena-block-media" href="/ctc-staging-preview/ja/play/leaderboard/" data-arena-slot="play-leaderboard"><figure><img src="/ctc-staging-preview/assets/arena/leaderboard-graphic.webp" alt="トロフィーを持つキングパックラットが描かれた Time Capsule Arena のランキング画像" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/ja/play/leaderboard/">ランキングを見る</a></div></section><section class="arena-block arena-block-season" aria-labelledby="blk-season"><h2 id="blk-season">Time Capsule Arena シーズンパス</h2><a class="arena-block-media" href="/ctc-staging-preview/ja/play/season/" data-arena-slot="play-season"><figure><img src="/ctc-staging-preview/assets/arena/season-seaside-arcade-seagull.webp" alt="海辺のアーケードのシーズン画像：桟橋のアーケードに群がるカモメ" width="800" height="800" loading="lazy" decoding="async"><figcaption>次のシーズン：海辺のアーケード</figcaption></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/ja/play/season/">シーズンパスを見る</a></div></section><section class="arena-block arena-block-merch" aria-labelledby="blk-merch"><h2 id="blk-merch">TCグッズ</h2><a class="arena-block-media" href="/ctc-staging-preview/ja/shop/merch/" data-arena-slot="play-merch"><figure><img src="/ctc-staging-preview/assets/arena/merch-hoodie.webp" alt="Time Capsuleの白いロゴと金・青・赤のラインが入った黒いTCパーカー" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/ja/shop/merch/">グッズを見る</a></div></section>
 </div>
-<section class="hub-guides-section" aria-labelledby="arena-more"><h2 id="arena-more">Time Capsule Arena のその他のページ</h2><div class="hub-guides-grid"><a class="guide-card" href="/ctc-staging-preview/ja/play/leaderboard/"><span class="guide-card-media"><img src="/ctc-staging-preview/assets/arena/flyer-07-square-arcade-cards.webp" alt="Rat Pack Invaders の筐体とカードテーブルのプレイヤーが描かれた Time Capsule Arena のアーケードフライヤー" decoding="async"></span><span class="guide-card-body"><span class="card-tag">Time Capsule Arena</span><span class="guide-card-title">ランキング</span></span></a><a class="guide-card" href="/ctc-staging-preview/ja/shop/merch/"><span class="guide-card-media"><img src="/ctc-staging-preview/assets/arena/merch-hoodie.webp" alt="Time Capsuleの白いロゴと金・青・赤のラインが入った黒いTCパーカー" decoding="async"></span><span class="guide-card-body"><span class="card-tag">Time Capsule Arena</span><span class="guide-card-title">TCグッズ</span></span></a><a class="guide-card" href="/ctc-staging-preview/ja/play/season/"><span class="guide-card-media"><img src="/ctc-staging-preview/assets/arena/flyer-02-landscape-warehouse.webp" alt="カウンターのお客さんとパックラットが描かれた Time Capsule Arena のショップフライヤー" decoding="async"></span><span class="guide-card-body"><span class="card-tag">Time Capsule Arena</span><span class="guide-card-title">シーズンパス</span></span></a></div></section>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Time Capsule Arena は無料ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。広告も課金の壁もない無料のブラウザゲームです。"}}, {"@type": "Question", "name": "Time Capsule Arena はどこで遊べますか？", "acceptedAnswer": {"@type": "Answer", "text": "スマホ、iPad、パソコンで遊べます。「無料でプレイ」を押すとゲームが新しいタブで開きます。"}}, {"@type": "Question", "name": "Time Capsule Arena の対象年齢は？", "acceptedAnswer": {"@type": "Answer", "text": "5歳以上。カートゥーン調の暴力表現で、流血はありません。購入は18歳以上のアカウント所有者のみです。"}}]}</script>
   </main>
   <footer class="site-footer">
@@ -140,6 +141,14 @@
   v.defaultMuted=true;v.muted=true;
   var start=function(){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});};
   start();
+  var ec=document.getElementById('arena-endcard');
+  var rp=document.getElementById('arena-replay');
+  if(ec){
+   v.loop=false;v.removeAttribute('loop');
+   v.addEventListener('ended',function(){ec.hidden=false;});
+   v.addEventListener('play',function(){ec.hidden=true;});
+   if(rp)rp.addEventListener('click',function(){ec.hidden=true;v.currentTime=0;start();});
+  }
   sb.addEventListener('click',function(){
    v.muted=!v.muted;
    if(!v.muted)v.volume=1;

@@ -5,8 +5,8 @@
 <meta name="robots" content="noindex, nofollow">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Time Capsule Arena: Juega gratis | Card Time Capsule</title>
-  <meta name="description" content="Defiende tu almacén. Atiende, contrata, sobrevive. Juega gratis a Time Capsule Arena en el navegador del móvil, iPad u ordenador.">
+  <title>Time Capsule Arena: Juega gratis en tu navegador | Card Time Capsule</title>
+  <meta name="description" content="Defiende tu almacén. Atiende, contrata, sobrevive. Detén a las Pack Rats en Time Capsule Arena, gratis en móvil, iPad u ordenador. Sin anuncios, sin muros de pago.">
   <link rel="canonical" href="https://cardtimecapsule.com/es/play/">
   <link rel="alternate" hreflang="en" href="https://cardtimecapsule.com/play/">
   <link rel="alternate" hreflang="ja" href="https://cardtimecapsule.com/ja/play/">
@@ -15,14 +15,14 @@
   <link rel="alternate" hreflang="x-default" href="https://cardtimecapsule.com/play/">
   <meta property="og:site_name" content="Card Time Capsule">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Time Capsule Arena: Juega gratis | Card Time Capsule">
-  <meta property="og:description" content="Defiende tu almacén. Atiende, contrata, sobrevive. Juega gratis a Time Capsule Arena en el navegador del móvil, iPad u ordenador.">
+  <meta property="og:title" content="Time Capsule Arena: Juega gratis en tu navegador | Card Time Capsule">
+  <meta property="og:description" content="Defiende tu almacén. Atiende, contrata, sobrevive. Detén a las Pack Rats en Time Capsule Arena, gratis en móvil, iPad u ordenador. Sin anuncios, sin muros de pago.">
   <meta property="og:url" content="https://cardtimecapsule.com/es/play/">
   <meta property="og:image" content="https://cardtimecapsule.com/assets/arena/advert-16x9.webp">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@cardtimecapsule">
-  <meta name="twitter:title" content="Time Capsule Arena: Juega gratis | Card Time Capsule">
-  <meta name="twitter:description" content="Defiende tu almacén. Atiende, contrata, sobrevive. Juega gratis a Time Capsule Arena en el navegador del móvil, iPad u ordenador.">
+  <meta name="twitter:title" content="Time Capsule Arena: Juega gratis en tu navegador | Card Time Capsule">
+  <meta name="twitter:description" content="Defiende tu almacén. Atiende, contrata, sobrevive. Detén a las Pack Rats en Time Capsule Arena, gratis en móvil, iPad u ordenador. Sin anuncios, sin muros de pago.">
   <meta name="twitter:image" content="https://cardtimecapsule.com/assets/arena/advert-16x9.webp">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="/ctc-staging-preview/favicon.ico" sizes="any">
@@ -62,47 +62,48 @@
     <span class="card-tag">Time Capsule Arena</span>
     <h1>Time Capsule Arena</h1>
     <p class="arena-hook"><span>Defiende tu almacén.</span> <span class="arena-hook-2">Atiende, contrata, sobrevive.</span></p>
-    <p>Evita que las Pack Rats se coman la colección y atiende a los clientes.</p>
-    <p>Juego gratis en el navegador. Móvil, iPad u ordenador. Desde 5 años.</p>
+    <p>Gratis en móvil, iPad u ordenador.</p>
     <div class="arena-actions">
       <a class="btn btn-primary arena-play" id="play-free" href="https://muse.ai/s/playable-fps-demo-xnxd7txwxqqxhwqxd/tv2pNFzo3cXyRDyyoV3aXQSCVUSL80IvYnQ0DLs9juY" target="_blank" rel="noopener">JUGAR GRATIS<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
-      <a class="btn btn-secondary" id="how-to-play" href="#how">Cómo jugar</a>
     </div>
-    <div class="origin-history-box arena-daily"><h3>Reto diario</h3><p>Supera el almacén de hoy. Comparte tu puntuación. <a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">Sigue a @cardtimecapsule</a></p></div>
   </header>
   <figure class="arena-hero-video">
   <div class="arena-hero-video-frame">
-    <video id="arena-hero-video" autoplay muted loop playsinline preload="metadata" poster="/ctc-staging-preview/assets/arena/arena-hero-poster.webp" width="720" height="1280" aria-label="Vídeo de juego de Time Capsule Arena">
+    <video id="arena-hero-video" autoplay muted playsinline preload="metadata" poster="/ctc-staging-preview/assets/arena/arena-hero-poster.webp" width="720" height="1280" aria-label="Vídeo de juego de Time Capsule Arena">
       <source src="/ctc-staging-preview/assets/arena/arena-hero.webm" type="video/webm">
       <source src="/ctc-staging-preview/assets/arena/arena-hero.mp4" type="video/mp4">
     </video>
     <button type="button" class="arena-sound" id="arena-sound" aria-controls="arena-hero-video" aria-pressed="false" data-on="Toca para activar el sonido" data-off="Silenciar"><span aria-hidden="true">&#9834; </span><span class="sound-label">Toca para activar el sonido</span></button>
+    <div class="arena-endcard" id="arena-endcard" hidden>
+      <a class="btn btn-primary arena-play" id="play-free-end" href="https://muse.ai/s/playable-fps-demo-xnxd7txwxqqxhwqxd/tv2pNFzo3cXyRDyyoV3aXQSCVUSL80IvYnQ0DLs9juY" target="_blank" rel="noopener">JUGAR GRATIS<span class="sr-only"> (se abre en una pestaña nueva)</span></a>
+      <button type="button" class="arena-replay" id="arena-replay" aria-label="Repetir vídeo" title="Repetir vídeo"><span aria-hidden="true">&#8635;</span></button>
+    </div>
   </div>
   <figcaption>Juego: Time Capsule Arena</figcaption>
 </figure>
 </div>
 <div class="prose">
-<h2 id="how">Cómo funciona</h2>
-<div class="pillars-grid arena-3col"><div class="pillar-card"><span class="pillar-num">01</span><h3>Atiende</h3><p>Atiende a los clientes.</p></div><div class="pillar-card pillar-cyan"><span class="pillar-num">02</span><h3>Contrata</h3><p>Contrata personal que te ayude.</p></div><div class="pillar-card pillar-red"><span class="pillar-num">03</span><h3>Sobrevive</h3><p>Detén a las Pack Rats.</p></div></div>
-<h2 id="levels">Niveles 1 a 50</h2>
-<div class="milestones-timeline arena-levels"><div class="milestone-card"><span class="milestone-date">Nivel 5</span><strong>5 alas y caja 2</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 10</span><strong>King Rat</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 11</span><strong>Muelle de carga y carretilla</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 15</span><strong>Aparcamiento y cafetería</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 20</span><strong>Terraza</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 25</span><strong>Cámara acorazada</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 30</span><strong>Segundo almacén</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 35</span><strong>Turno de noche</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 40</span><strong>Convención</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 45</span><strong>Reina y Príncipes</strong></div><div class="milestone-card"><span class="milestone-date">Nivel 50</span><strong>Final</strong></div></div>
-<h2 id="daily">Reto diario</h2>
-<p>Supera el almacén de hoy. Comparte tu puntuación.</p>
-<div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/es/play/leaderboard/">Clasificación</a></div>
+<section class="arena-daily-sec" id="daily">
+<h2 id="daily-h">Reto diario</h2>
+<p>Salva el almacén.<br>Comparte tu puntuación.<br><a href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">Sigue a @cardtimecapsule</a></p>
+</section>
+<h2 id="level-up">Sube hasta el nivel 50</h2>
+<p>Algo nuevo en cada etapa:</p>
+<ul class="arena-levelup"><li>Amplía tu almacén</li><li>Abre la cámara acorazada</li><li>Sobrevive al turno de noche</li><li>Vence al jefe</li><li>Y mucho más</li></ul>
 <h2 id="arcade">Máquinas Arcade y Minijuegos</h2>
-<p>Las máquinas de X y YouTube dentro del juego enlazan con nuestros canales.</p>
-<ul><li>Minijuegos: Rat Pack Invaders y Pack Catcher.</li></ul>
-<div class="arena-actions"><a class="btn btn-secondary" href="https://x.com/cardtimecapsule" target="_blank" rel="noopener noreferrer">Seguir en X</a> <a class="btn btn-secondary" href="https://www.youtube.com/@cardtimecapsuletv" target="_blank" rel="noopener noreferrer">Ver en YouTube</a></div>
-<h2 id="faq">Preguntas frecuentes</h2>
+<p>¿Ya encontraste los juegos ocultos dentro de las máquinas arcade?<br>Juega a Rat Pack Invaders y Pack Catcher.</p>
+<figure class="arena-figure arena-figure-arcade" data-arena-slot="play-arcade"><img src="/ctc-staging-preview/assets/arena/arcade-rat-pack-invaders.webp" alt="Máquina arcade Rat Pack Invaders de Time Capsule Arena" width="800" height="800" loading="lazy" decoding="async"></figure>
+<h2 id="faq" class="arena-faq-h">Preguntas frecuentes</h2>
+<div class="tri-stripe tri-stripe-sm arena-faq-stripe" aria-hidden="true"></div>
 <h3 id="faq-1">¿Time Capsule Arena es gratis?</h3>
 <p>Sí. Es un juego gratis en el navegador, sin anuncios y sin muros de pago.</p>
 <h3 id="faq-2">¿Dónde puedo jugar a Time Capsule Arena?</h3>
 <p>En el móvil, iPad u ordenador. JUGAR GRATIS abre el juego en una pestaña nueva.</p>
 <h3 id="faq-3">¿Para qué edad es Time Capsule Arena?</h3>
 <p>Desde 5 años. Violencia de dibujos animados, sin sangre. Cualquier compra requiere un titular de cuenta mayor de 18 años.</p>
-<p class="arena-note">Desde 5 años. Violencia de dibujos animados, sin sangre. Las compras requieren un titular de cuenta mayor de 18 años. Sin anuncios. Sin muros de pago.</p>
+<p class="arena-note">Sin anuncios. Sin muros de pago.</p>
+<section class="arena-block arena-block-leaderboard" aria-labelledby="blk-leaderboard"><h2 id="blk-leaderboard">Clasificación</h2><a class="arena-block-media" href="/ctc-staging-preview/es/play/leaderboard/" data-arena-slot="play-leaderboard"><figure><img src="/ctc-staging-preview/assets/arena/leaderboard-graphic.webp" alt="Imagen de la clasificación de Time Capsule Arena con el King Pack Rat sosteniendo un trofeo" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/es/play/leaderboard/">Ver la clasificación</a></div></section><section class="arena-block arena-block-season" aria-labelledby="blk-season"><h2 id="blk-season">Pase de Temporada de Time Capsule Arena</h2><a class="arena-block-media" href="/ctc-staging-preview/es/play/season/" data-arena-slot="play-season"><figure><img src="/ctc-staging-preview/assets/arena/season-seaside-arcade-seagull.webp" alt="Imagen de la temporada Arcade junto al mar: gaviotas sobrevolando el arcade del muelle" width="800" height="800" loading="lazy" decoding="async"><figcaption>Próxima temporada: Arcade junto al mar</figcaption></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/es/play/season/">Ver el pase de temporada</a></div></section><section class="arena-block arena-block-merch" aria-labelledby="blk-merch"><h2 id="blk-merch">Merch TC</h2><a class="arena-block-media" href="/ctc-staging-preview/es/shop/merch/" data-arena-slot="play-merch"><figure><img src="/ctc-staging-preview/assets/arena/merch-hoodie.webp" alt="Sudadera negra TC con el logo blanco de Time Capsule y franjas dorada, azul y roja" width="800" height="800" loading="lazy" decoding="async"></figure></a><div class="arena-actions"><a class="btn btn-secondary" href="/ctc-staging-preview/es/shop/merch/">Ver el merch</a></div></section>
 </div>
-<section class="hub-guides-section" aria-labelledby="arena-more"><h2 id="arena-more">Más de Time Capsule Arena</h2><div class="hub-guides-grid"><a class="guide-card" href="/ctc-staging-preview/es/play/leaderboard/"><span class="guide-card-media"><img src="/ctc-staging-preview/assets/arena/flyer-07-square-arcade-cards.webp" alt="Folleto arcade de Time Capsule Arena con máquinas Rat Pack Invaders y jugadores en una mesa de cartas" decoding="async"></span><span class="guide-card-body"><span class="card-tag">Time Capsule Arena</span><span class="guide-card-title">Clasificación</span></span></a><a class="guide-card" href="/ctc-staging-preview/es/shop/merch/"><span class="guide-card-media"><img src="/ctc-staging-preview/assets/arena/merch-hoodie.webp" alt="Sudadera negra TC con el logo blanco de Time Capsule y franjas dorada, azul y roja" decoding="async"></span><span class="guide-card-body"><span class="card-tag">Time Capsule Arena</span><span class="guide-card-title">Merch TC</span></span></a><a class="guide-card" href="/ctc-staging-preview/es/play/season/"><span class="guide-card-media"><img src="/ctc-staging-preview/assets/arena/flyer-02-landscape-warehouse.webp" alt="Folleto de la tienda de Time Capsule Arena con clientes en el mostrador y una Pack Rat" decoding="async"></span><span class="guide-card-body"><span class="card-tag">Time Capsule Arena</span><span class="guide-card-title">Pase de temporada</span></span></a></div></section>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Time Capsule Arena es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Es un juego gratis en el navegador, sin anuncios y sin muros de pago."}}, {"@type": "Question", "name": "¿Dónde puedo jugar a Time Capsule Arena?", "acceptedAnswer": {"@type": "Answer", "text": "En el móvil, iPad u ordenador. JUGAR GRATIS abre el juego en una pestaña nueva."}}, {"@type": "Question", "name": "¿Para qué edad es Time Capsule Arena?", "acceptedAnswer": {"@type": "Answer", "text": "Desde 5 años. Violencia de dibujos animados, sin sangre. Cualquier compra requiere un titular de cuenta mayor de 18 años."}}]}</script>
   </main>
   <footer class="site-footer">
@@ -140,6 +141,14 @@
   v.defaultMuted=true;v.muted=true;
   var start=function(){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});};
   start();
+  var ec=document.getElementById('arena-endcard');
+  var rp=document.getElementById('arena-replay');
+  if(ec){
+   v.loop=false;v.removeAttribute('loop');
+   v.addEventListener('ended',function(){ec.hidden=false;});
+   v.addEventListener('play',function(){ec.hidden=true;});
+   if(rp)rp.addEventListener('click',function(){ec.hidden=true;v.currentTime=0;start();});
+  }
   sb.addEventListener('click',function(){
    v.muted=!v.muted;
    if(!v.muted)v.volume=1;
