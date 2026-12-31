@@ -85,9 +85,11 @@
 .arena-side .arena-btn{width:100%}
 .arena-merch{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .arena-prod{border:1px solid var(--gold);border-radius:14px;background:#07080c;padding:18px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
-.arena-prod .pic{height:170px;display:flex;align-items:center;justify-content:center;gap:8px;width:100%}
-.arena-prod .pic img{max-height:150px;width:auto;border-radius:10px}
-.arena-prod .pic.cap img{max-height:110px}
+.arena-prod .pic{width:100%;max-width:400px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:10px;background:#17181b}
+.arena-prod .pic img{display:block;width:100%;height:100%;max-height:100%;object-fit:contain;border-radius:10px;margin:0}
+.arena-prod .pic.bundle{position:relative;display:block}
+.arena-prod .pic.bundle img{position:absolute;top:0;left:0;width:78%;height:78%}
+.arena-prod .pic.bundle img+img{top:auto;left:auto;right:0;bottom:0;width:48%;height:48%;border-radius:12px;box-shadow:0 0 0 3px #f2b632,0 8px 20px rgba(0,0,0,.6)}
 .arena-prod h3{margin:4px 0 0;text-transform:uppercase}
 .arena-prod .price{color:var(--gold);font-size:1.15rem;margin:0}
 .arena-prod .arena-btn{width:100%;margin-top:6px}
@@ -135,6 +137,30 @@
  .arena-front .in{padding:14px 14px}
  .arena-daily{margin-top:12px;padding:10px 14px}
  .arena-sub .arena-brand img{width:34px;height:34px}
+}
+.arena-front#arena-front{grid-template-columns:minmax(0,1fr) auto;justify-items:stretch;padding-right:18px}
+.arena-video{position:relative;height:min(590px,calc(100svh - 305px));min-height:380px;aspect-ratio:9/16;margin:16px 0;justify-self:end;border:1px solid var(--gold);border-radius:12px;overflow:hidden;background:#05060a}
+.arena-video video{display:block;width:100%;height:100%;object-fit:contain;margin:0;background:#05060a}
+.arena-sound{position:absolute;right:8px;bottom:8px;z-index:2;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(5,6,10,.85);color:#fff;font:inherit;font-size:.85rem;font-weight:700;line-height:1.2;padding:9px 13px;cursor:pointer;max-width:calc(100% - 16px)}
+.arena-sound:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(min-width:521px) and (max-width:860px){
+ .arena-video{height:540px}
+}
+@media(max-width:520px){
+ .arena-front#arena-front{display:flex;flex-direction:column;align-items:stretch;gap:0;padding:0}
+ .arena-video{order:-1;width:100%;height:190px;min-height:0;aspect-ratio:auto;margin:0;border:0;border-radius:0}
+ .arena-video video{object-fit:cover;object-position:center 35%}
+ .arena-sound{right:8px;bottom:8px;font-size:.78rem;padding:8px 11px}
+ .arena-front#arena-front .in{padding:12px 14px;background:#05060a}
+ #arena-front .arena-title{font-size:1.05rem;margin-bottom:5px}
+ #arena-front .hook{font-size:1.45rem}
+ #arena-front .subline{font-size:.88rem;line-height:1.3;margin-top:7px}
+ #arena-front .metaline{font-size:.82rem;line-height:1.3;margin-top:5px}
+ #arena-front .arena-cta{margin-top:10px}
+ #arena-front .arena-cta .arena-btn{padding:11px 8px}
+ #arena-front .arena-daily{display:flex;align-items:center;gap:14px;margin-top:10px;padding:8px 11px;max-width:none}
+ #arena-front .arena-daily b{font-size:.88rem;flex:0 0 auto;max-width:38%}
+ #arena-front .arena-daily p{font-size:.8rem;line-height:1.3}
 }
 </style>
 </head>
@@ -221,6 +247,20 @@
    if(navigator.share){navigator.share({title:document.title,url:u}).catch(function(){});}
    else if(navigator.clipboard){navigator.clipboard.writeText(u).then(done,done);} else {done();}
  });});
+ var v=document.getElementById('arena-hero-video');
+ if(v){
+  var sb=document.getElementById('arena-sound');
+  v.defaultMuted=true;v.muted=true;
+  var start=function(){var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});};
+  start();
+  sb.addEventListener('click',function(){
+   v.muted=!v.muted;
+   if(!v.muted)v.volume=1;
+   sb.querySelector('.sound-label').textContent=sb.getAttribute(v.muted?'data-on':'data-off');
+   sb.setAttribute('aria-pressed',v.muted?'false':'true');
+   if(v.paused)start();
+  });
+ }
 })();
 </script>
 </body>
