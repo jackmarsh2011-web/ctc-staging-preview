@@ -37,6 +37,13 @@
 .arena-page .table-wrap.arena-lb table{min-width:0}
 .arena-page .table-wrap.arena-lb td.n,.arena-page .table-wrap.arena-lb th.n{text-align:right;font-variant-numeric:tabular-nums}
 .arena-page .table-wrap.arena-lb tr.you td{color:var(--gold);font-weight:800}
+.arena-page .arena-lb-panel[hidden]{display:none}
+.arena-page .arena-lb-panel .table-wrap.arena-lb{margin-bottom:8px}
+.arena-page .arena-lb-panel{margin-bottom:24px}
+.arena-page .arena-lb-best{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:0 0 24px;padding:11px 14px;border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:var(--radius);background:var(--surface);color:var(--gold);font-size:.92rem;font-weight:800;overflow-wrap:anywhere}
+.arena-page .arena-lb-best-label{flex:1 1 auto;min-width:0;display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 4px}
+.arena-page .arena-lb-best-label .arena-draft{margin-left:2px}
+.arena-page .arena-lb-best-score{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums}
 .arena-page .arena-lb-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}
 .arena-page .arena-side{display:flex;flex-direction:column;gap:12px}
 .arena-page .arena-side .btn{justify-content:center}
