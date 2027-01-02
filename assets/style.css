@@ -3274,3 +3274,15 @@ a.guide-card .card-meta{display:flex}
   nav.site-nav > .nav-drop { gap: 0; }
   nav.site-nav > .nav-drop summary { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; padding: 0; }
 }
+
+/* Slim sources line */
+p.sources-slim{display:block;margin:20px 0 8px;padding:0;border:0;border-radius:0;background:none;font-size:.82rem;line-height:1.6;color:#b8b8b8;overflow-wrap:anywhere;max-width:100%;box-sizing:border-box}
+p.sources-slim .sources-slim-label{font-size:.76rem;color:#999;font-weight:400}
+p.sources-slim a{overflow-wrap:anywhere}
+.accent-row:has(img[src*="harry-potter-bloomsbury-1997-first-printing-copyright-page.webp"]), .prose .accent-row:has(img[src*="harry-potter-bloomsbury-1997-first-printing-copyright-page.webp"]){flex-direction:column;align-items:stretch;gap:8px}
+.section-accent img[src*="harry-potter-bloomsbury-1997-first-printing-copyright-page.webp"], .prose .section-accent img[src*="harry-potter-bloomsbury-1997-first-printing-copyright-page.webp"]{width:100%;max-width:694px;height:auto;max-height:none;object-fit:contain;margin:0 auto}
+.thumb-table img[src*="harry-potter-marks-spencer-2001-8-card-set-fronts.webp"], .prose .thumb-table img[src*="harry-potter-marks-spencer-2001-8-card-set-fronts.webp"]{width:200px;max-width:100%;height:auto;max-height:none}
+@media (max-width:640px){
+ .table-wrap.thumb-stack td:last-child:has(img[src*="harry-potter-marks-spencer-2001-8-card-set-fronts.webp"]){grid-column:1 / -1;grid-row:auto;justify-self:stretch;padding-top:8px}
+ .thumb-stack img[src*="harry-potter-marks-spencer-2001-8-card-set-fronts.webp"], .prose .thumb-stack img[src*="harry-potter-marks-spencer-2001-8-card-set-fronts.webp"]{width:100%;max-width:100%;height:auto;margin:0 auto}
+}
